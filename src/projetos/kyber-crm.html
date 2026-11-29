@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="pt" data-desc-pt="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP de 70 ferramentas e RLS no Postgres." data-desc-en="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with a 70-tool MCP server and authorization enforced in Postgres." data-ogalt-pt="Central do dia do Kyber CRM, com dados de cliente borrados" data-ogalt-en="Kyber CRM's daily hub, with client data redacted" data-title-pt="Kyber CRM · Estudo de caso · Pedro Lourençoni Lima" data-title-en="Kyber CRM · Case study · Pedro Lourençoni Lima">
+<html lang="pt" data-desc-pt="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP para agentes de IA e RLS no Postgres." data-desc-en="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with an MCP server for AI agents and authorization enforced in Postgres." data-ogalt-pt="Central do dia do Kyber CRM, com dados de cliente borrados" data-ogalt-en="Kyber CRM's daily hub, with client data redacted" data-title-pt="Kyber CRM · Estudo de caso · Pedro Lourençoni Lima" data-title-en="Kyber CRM · Case study · Pedro Lourençoni Lima">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Kyber CRM · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP de 70 ferramentas e RLS no Postgres." />
+<meta name="description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP para agentes de IA e RLS no Postgres." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#F2EADC" />
+<meta name="theme-color" content="#080808" />
 <link rel="canonical" href="https://www.pedrolou.dev/projetos/kyber-crm" />
-<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
 
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Pedro Lourençoni Lima" />
@@ -27,6 +27,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
 <link rel="stylesheet" href="../assets/fonts.css" />
 <link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
 
 <script type="application/ld+json" data-lang="pt">
 {
@@ -158,9 +159,10 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
 </head>
 <body>
-<a class="skip-link" href="#problema">
+<a class="skip-link" href="#resumo">
   <span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en" lang="en">Skip to content</span>
 </a>
 
@@ -178,6 +180,16 @@
       </div>
     </div>
 
+  <figure class="case-cover">
+    <img src="../uploads/kyber-crm.webp"
+         srcset="../uploads/kyber-crm-640.webp 640w, ../uploads/kyber-crm-1000.webp 1000w, ../uploads/kyber-crm.webp 1901w"
+         sizes="(max-width: 70rem) 92vw, 1040px"
+         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
+    <figcaption>
+      <span data-i18n="pt">Central do dia. Nomes de cliente e valores estão borrados de propósito.</span>
+      <span data-i18n="en" lang="en">The daily hub. Client names and figures are deliberately redacted.</span>
+    </figcaption>
+  </figure>
     <h1 class="doc__title doc__title--kyber">Kyber CRM</h1>
 
     <p class="doc__lede">
@@ -205,18 +217,42 @@
     </dl>
   </header>
 
-  <figure class="doc__shot shell">
-    <img src="../uploads/kyber-crm.webp"
-         srcset="../uploads/kyber-crm-640.webp 640w, ../uploads/kyber-crm-1000.webp 1000w, ../uploads/kyber-crm.webp 1901w"
-         sizes="(max-width: 70rem) 92vw, 1040px"
-         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
-    <figcaption>
-      <span data-i18n="pt">Central do dia. Nomes de cliente e valores estão borrados de propósito.</span>
-      <span data-i18n="en" lang="en">The daily hub. Client names and figures are deliberately redacted.</span>
-    </figcaption>
-  </figure>
+
 
   <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        <span data-i18n="pt">O case em um minuto</span><span data-i18n="en" lang="en">The case in one minute</span>
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt><span data-i18n="pt">Problema</span><span data-i18n="en" lang="en">Problem</span></dt>
+        <dd><span data-i18n="pt">Vendas, propostas, entregas, cobrança e suporte espalhados entre planilhas, arquivos e memória, sem uma regra única de quem pode ver o quê.</span><span data-i18n="en" lang="en">Sales, proposals, delivery, billing and support scattered across spreadsheets, files and memory, with no single rule for who can see what.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Solução</span><span data-i18n="en" lang="en">Solution</span></dt>
+        <dd><span data-i18n="pt">Uma aplicação Next.js com quatro superfícies sobre o mesmo modelo de dados: painel web, servidor MCP para agentes de IA, páginas públicas por token e rotinas agendadas.</span><span data-i18n="en" lang="en">One Next.js application with four surfaces over one data model: a web dashboard, an MCP server for AI agents, token-based public pages and scheduled jobs.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Minha contribuição</span><span data-i18n="en" lang="en">My contribution</span></dt>
+        <dd><span data-i18n="pt">Autor único, do modelo de dados ao deploy, incluindo o servidor MCP e as automações.</span><span data-i18n="en" lang="en">Sole author, from data model to deploy, including the MCP server and the automations.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Decisões técnicas</span><span data-i18n="en" lang="en">Technical decisions</span></dt>
+        <dd><span data-i18n="pt">Autorização no Postgres com RLS, não na aplicação. Identidade por token no MCP, propagada por <code>AsyncLocalStorage</code>, para que o agente opere com as mesmas regras do painel. IA aplicada em usos estreitos, com revisão que sinaliza afirmações sem base no sistema. Integração de e-commerce com ERP com fila, retentativas e modos de simulação e rascunho.</span><span data-i18n="en" lang="en">Authorisation in Postgres with RLS, not in the app. Per-token identity in the MCP server, propagated through <code>AsyncLocalStorage</code>, so the agent operates under the same rules as the dashboard. AI applied to narrow uses, with a review step that flags claims the system does not support. An e-commerce to ERP integration with a queue, retries and dry-run and draft modes.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Resultados verificáveis</span><span data-i18n="en" lang="en">Verifiable results</span></dt>
+        <dd><span data-i18n="pt">Em produção como sistema interno da Kyber Tech, com acesso por login. Contagem estática no código em 28 de setembro de 2026: 99 ferramentas MCP registradas, 56 migrations SQL e 30 arquivos de teste.</span><span data-i18n="en" lang="en">In production as Kyber Tech's internal system, behind a login. Static count in the code on 28 September 2026: 99 registered MCP tools, 56 SQL migrations and 30 test files.</span>
+          <small><span data-i18n="pt">A contagem vem do código, não de um inventário do servidor ao vivo. Os números mais abaixo são de agosto. Dados de clientes e financeiros não são publicados.</span><span data-i18n="en" lang="en">The count comes from the code, not from an inventory of the live server. The figures further down are from August. Client and financial data are not published.</span></small></dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- ===================== I · O PROBLEMA ===================== -->
   <section id="problema" class="section shell">

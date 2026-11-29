@@ -7,6 +7,7 @@
    ========================================================= */
 (function () {
   'use strict';
+  try { document.documentElement.classList.toggle('motion-off', sessionStorage.getItem('portfolio-motion-paused') === 'true'); } catch (_) {}
 
   var pillnav = document.getElementById('pillnav');
   var hero = document.getElementById('top');

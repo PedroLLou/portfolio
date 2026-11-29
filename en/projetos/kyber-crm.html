@@ -4,21 +4,21 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Kyber CRM · Case study · Pedro Lourençoni Lima</title>
-<meta name="description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with a 70-tool MCP server and authorization enforced in Postgres." />
+<meta name="description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with an MCP server for AI agents and authorization enforced in Postgres." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#F2EADC" />
+<meta name="theme-color" content="#080808" />
 <link rel="canonical" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />
 <link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-crm" />
 <link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />
 <link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-crm" />
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../../favicon.svg?v=20260912" type="image/svg+xml" />
 
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Pedro Lourençoni Lima" />
 <meta property="og:url" content="https://www.pedrolou.dev/en/projetos/kyber-crm" />
 <meta property="og:title" content="Kyber CRM · Case study · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with a 70-tool MCP server and authorization enforced in Postgres." />
+<meta property="og:description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with an MCP server for AI agents and authorization enforced in Postgres." />
 <meta property="og:image" content="https://www.pedrolou.dev/uploads/og-kyber-crm.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -31,6 +31,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
 <link rel="stylesheet" href="../../assets/fonts.css" />
 <link rel="stylesheet" href="../../assets/styles.css" />
+<link rel="stylesheet" href="../../assets/cinematic.css" />
 
 <script type="application/ld+json">
 {
@@ -97,9 +98,10 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
 </head>
 <body>
-<a class="skip-link" href="#problema">
+<a class="skip-link" href="#resumo">
   Skip to content
 </a>
 
@@ -117,6 +119,16 @@
       </div>
     </div>
 
+  <figure class="case-cover">
+    <img src="../../uploads/kyber-crm.webp"
+         srcset="../../uploads/kyber-crm-640.webp 640w, ../../uploads/kyber-crm-1000.webp 1000w, ../../uploads/kyber-crm.webp 1901w"
+         sizes="(max-width: 70rem) 92vw, 1040px"
+         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
+    <figcaption>
+
+      The daily hub. Client names and figures are deliberately redacted.
+    </figcaption>
+  </figure>
     <h1 class="doc__title doc__title--kyber">Kyber CRM</h1>
 
     <p class="doc__lede">
@@ -144,18 +156,40 @@
     </dl>
   </header>
 
-  <figure class="doc__shot shell">
-    <img src="../../uploads/kyber-crm.webp"
-         srcset="../../uploads/kyber-crm-640.webp 640w, ../../uploads/kyber-crm-1000.webp 1000w, ../../uploads/kyber-crm.webp 1901w"
-         sizes="(max-width: 70rem) 92vw, 1040px"
-         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
-    <figcaption>
-
-      The daily hub. Client names and figures are deliberately redacted.
-    </figcaption>
-  </figure>
-
   <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        The case in one minute
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt>Problem</dt>
+        <dd>Sales, proposals, delivery, billing and support scattered across spreadsheets, files and memory, with no single rule for who can see what.</dd>
+      </div>
+      <div>
+        <dt>Solution</dt>
+        <dd>One Next.js application with four surfaces over one data model: a web dashboard, an MCP server for AI agents, token-based public pages and scheduled jobs.</dd>
+      </div>
+      <div>
+        <dt>My contribution</dt>
+        <dd>Sole author, from data model to deploy, including the MCP server and the automations.</dd>
+      </div>
+      <div>
+        <dt>Technical decisions</dt>
+        <dd>Authorisation in Postgres with RLS, not in the app. Per-token identity in the MCP server, propagated through <code>AsyncLocalStorage</code>, so the agent operates under the same rules as the dashboard. AI applied to narrow uses, with a review step that flags claims the system does not support. An e-commerce to ERP integration with a queue, retries and dry-run and draft modes.</dd>
+      </div>
+      <div>
+        <dt>Verifiable results</dt>
+        <dd>In production as Kyber Tech's internal system, behind a login. Static count in the code on 28 September 2026: 99 registered MCP tools, 56 SQL migrations and 30 test files.
+          <small>The count comes from the code, not from an inventory of the live server. The figures further down are from August. Client and financial data are not published.</small></dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- ===================== I · O PROBLEMA ===================== -->
   <section id="problema" class="section shell">

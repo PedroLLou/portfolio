@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TCC · Estudo de caso · Pedro Lourençoni Lima</title>
+<meta name="description" content="Trabalho de conclusão de curso em equipe: API NestJS, React e PostgreSQL para processos de feedback e avaliação de competências, com minha parte em processo de colaboração e correções de segurança." />
+<meta name="author" content="Pedro Lourençoni Lima" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="theme-color" content="#080808" />
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/tcc" />
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/tcc" />
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/tcc" />
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/tcc" />
+<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Pedro Lourençoni Lima" />
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/tcc" />
+<meta property="og:title" content="TCC · Estudo de caso · Pedro Lourençoni Lima" />
+<meta property="og:description" content="Trabalho de conclusão de curso em equipe: API NestJS, React e PostgreSQL para processos de feedback e avaliação de competências, com minha parte em processo de colaboração e correções de segurança." />
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Pedro Lourençoni Lima, desenvolvedor full stack" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
+<link rel="stylesheet" href="../assets/fonts.css" />
+<link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.pedrolou.dev/projetos/tcc#artigo",
+      "headline": "TCC de avaliação de competências, estudo de caso",
+      "description": "Sistema acadêmico feito em equipe, com API NestJS, React e PostgreSQL. Minha parte: processo de colaboração e correções de segurança.",
+      "url": "https://www.pedrolou.dev/projetos/tcc",
+      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "publisher": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.pedrolou.dev/projetos/tcc"},
+      "isPartOf": {"@id": "https://www.pedrolou.dev/#site"},
+      "keywords": "NestJS, React, TypeScript, Prisma, PostgreSQL, JWT, GitHub Flow, gerência de configuração, trabalho de conclusão de curso"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Portfólio", "item": "https://www.pedrolou.dev/"},
+        {"@type": "ListItem", "position": 2, "name": "Projetos", "item": "https://www.pedrolou.dev/#projetos"},
+        {"@type": "ListItem", "position": 3, "name": "TCC"}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
+</head>
+<body>
+<a class="skip-link" href="#resumo">
+  Pular para o conteúdo
+</a>
+
+<div class="page page--doc">
+
+  <header class="doc__top shell">
+    <div class="doc__nav">
+      <a class="doc__back" href="/#projetos">
+        <span aria-hidden="true">←</span>
+        Portfólio
+      </a>
+      <div class="langswitch" role="group" aria-label="Idioma / Language">
+        <a class="langswitch__btn" href="/projetos/tcc" aria-current="true">PT</a>
+        <a class="langswitch__btn" href="/en/projetos/tcc">EN</a>
+      </div>
+    </div>
+
+    <h1 class="doc__title">TCC: avaliação de competências</h1>
+
+    <p class="doc__lede">
+      Trabalho de conclusão de curso em Ciência da Computação: um sistema para planejar e validar processos de feedback e avaliação de competências em equipes de software. É um projeto de equipe, com código público. Esta página separa o que é do grupo e o que é meu.
+
+    </p>
+
+    <dl class="doc__meta">
+      <div>
+        <dt>Papel</dt>
+        <dd>Processo de colaboração e correções de segurança</dd>
+      </div>
+      <div>
+        <dt>Contexto</dt>
+        <dd>PUC Goiás, equipe de cinco pessoas</dd>
+      </div>
+      <div>
+        <dt>Situação</dt>
+        <dd>Em desenvolvimento, sem deploy público</dd>
+      </div>
+      <div>
+        <dt>Acesso</dt>
+        <dd><a href="https://github.com/PedroLLou/tcc20261" target="_blank" rel="noreferrer">github.com/PedroLLou/tcc20261 ↗</a></dd>
+      </div>
+    </dl>
+  </header>
+
+  <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        O case em um minuto
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt>Problema</dt>
+        <dd>Um ciclo de feedback em equipe precisa de dono, participante, critérios, prazo e alguém que valide o plano antes de ele começar.</dd>
+      </div>
+      <div>
+        <dt>Solução</dt>
+        <dd>Monorepo com API NestJS e interface React, PostgreSQL via Prisma, autenticação JWT e três papéis: líder, membro e RH. Cada processo passa por rascunho, envio para validação e planejado.</dd>
+      </div>
+      <div>
+        <dt>Minha contribuição</dt>
+        <dd>O processo de colaboração do repositório (GitHub Flow, template de pull request, guia de contribuição e documento de estrutura) e duas correções de segurança mescladas no back-end. A maior parte da API e da interface foi escrita por colegas.</dd>
+      </div>
+      <div>
+        <dt>Decisões técnicas</dt>
+        <dd>Autorização em duas camadas: papel por rota e regra de dono no serviço. O servidor se recusa a subir sem segredo JWT, em vez de assinar tokens com uma chave conhecida. Toda mudança entra por pull request.</dd>
+      </div>
+      <div>
+        <dt>Resultados verificáveis</dt>
+        <dd>Código e histórico públicos. As pull requests <a href="https://github.com/PedroLLou/tcc20261/pull/123" target="_blank" rel="noreferrer">#123</a> e <a href="https://github.com/PedroLLou/tcc20261/pull/125" target="_blank" rel="noreferrer">#125</a> foram mescladas em outubro de 2026. O CI roda build, testes, CodeQL e ESLint.
+          <small>Sem deploy público e sem usuários: é um trabalho acadêmico em andamento. O CI não está todo verde; na consulta de setembro, o ESLint falhava.</small></dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ===================== I · O SISTEMA ===================== -->
+  <section id="sistema" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">I</span>
+      <h2 class="head__title">
+        O sistema, que é do grupo
+      </h2>
+    </div>
+    <div class="doc__body">
+      <p>
+        O modelo tem usuários, equipes e processos de feedback. Um líder cria o processo em rascunho, com objetivo, critérios, datas e o membro avaliado. O RH aprova o que foi enviado para validação, e só então o processo vira planejado.
+
+      </p>
+      <p>
+        As regras ficam no serviço, não na tela: só rascunho pode ser editado ou enviado, o objetivo é obrigatório, e só um processo enviado para validação pode ser aprovado. As rotas declaram os papéis permitidos, e a API é documentada com Swagger.
+
+      </p>
+      <ul class="stack stack--lg">
+        <li>NestJS 11</li><li>React 19</li><li>TypeScript</li><li>Prisma</li>
+        <li>PostgreSQL</li><li>JWT / Passport</li><li>Swagger</li><li>Jest</li><li>GitHub Actions</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== II · MINHA PARTE ===================== -->
+  <section id="minha-parte" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">II</span>
+      <h2 class="head__title">
+        O que é meu
+      </h2>
+    </div>
+    <div class="doc__body">
+      <p>
+        Antes do código, montei a forma de trabalhar: GitHub Flow, template de pull request, guia de contribuição e um documento que descreve a estrutura do repositório. Com cinco pessoas no mesmo monorepo, isso define o que entra, como é revisado e onde cada coisa mora.
+
+      </p>
+      <p>
+        Depois, duas correções no back-end. A primeira removeu a chave padrão do JWT: sem a variável de ambiente, a API não sobe, em vez de assinar tokens com um segredo que está no próprio código. A segunda fechou uma brecha de autorização: um líder podia excluir o processo de outro líder, e passou a não poder.
+
+      </p>
+      <p class="doc__caveat">
+        A modelagem do banco, os módulos de autenticação e feedback, a interface e os workflows de CI são trabalho coletivo, com a maior parte dos commits feita por colegas. Não apresento esse código como meu.
+
+      </p>
+    </div>
+  </section>
+
+  </main>
+
+  <section class="doc__end shell">
+    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
+    <p class="doc__endnote">
+      Quer ver o resto do trabalho, ou conversar sobre uma vaga?
+
+    </p>
+    <div class="doc__endcta">
+      <a class="btn btn--solid" href="https://github.com/PedroLLou/tcc20261" target="_blank" rel="noreferrer">
+        Ver o repositório
+      </a>
+      <a class="btn btn--ghost" href="/#contato">
+        Falar comigo
+      </a>
+    </div>
+    <p class="doc__date">
+      Atualizado em 29 de novembro de 2026
+
+    </p>
+  </section>
+
+</div>
+
+<script src="../assets/main.js" defer></script>
+</body>
+</html>

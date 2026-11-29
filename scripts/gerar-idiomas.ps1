@@ -12,7 +12,7 @@
 #   pt  ->  /index.html            /projetos/<nome>.html
 #   en  ->  /en/index.html         /en/projetos/<nome>.html
 
-$raiz = "E:\portfolio"
+$raiz = Split-Path $PSScriptRoot -Parent
 $enc  = New-Object System.Text.UTF8Encoding($false)
 
 $paginas = @(
@@ -21,12 +21,15 @@ $paginas = @(
   @{ src = "src\projetos\didata.html";     pt = "projetos\didata.html";     en = "en\projetos\didata.html";     rota = "projetos/didata";         prof = 1 },
   @{ src = "src\projetos\kyber-crm.html";  pt = "projetos\kyber-crm.html";  en = "en\projetos\kyber-crm.html";  rota = "projetos/kyber-crm";      prof = 1 },
   @{ src = "src\projetos\brava.html";      pt = "projetos\brava.html";      en = "en\projetos\brava.html";      rota = "projetos/brava";          prof = 1 },
+  @{ src = "src\projetos\tcc.html";        pt = "projetos\tcc.html";        en = "en\projetos\tcc.html";        rota = "projetos/tcc";            prof = 1 },
   @{ src = "src\notas\index.html";         pt = "notas\index.html";         en = "en\notas\index.html";         rota = "notas";                   prof = 1 }
 )
 
 # rotulos acessiveis: o seletor de idioma nao trocava atributo, entao ficavam em portugues no ingles
 $aria = @{
   'Principal'                          = 'Primary'
+  'Projetos' = 'Projects'
+  'Depoimentos / Testimonials' = 'Testimonials'
   'Seções'                             = 'Sections'
   'Idioma / Language'                  = 'Idioma / Language'
   'LinkedIn de Pedro Lourençoni Lima'  = "Pedro Lourençoni Lima's LinkedIn"
@@ -61,6 +64,17 @@ function Gerar($origem, $lang) {
   $htmlLang = if ($lang -eq 'pt') { 'pt-BR' } else { 'en' }
   $s = [regex]::Replace($s, '<html lang="[^"]*"[^>]*>', "<html lang=""$htmlLang"">")
 
+  # Textos alternativos adicionados pela galeria experimental.
+  if ($lang -eq 'en') {
+    $alternativos = @{
+      'Página do Didata, plataforma de IA para professores' = 'Didata homepage, an AI platform for teachers'
+      'Central do Kyber CRM com informações sensíveis ocultadas' = 'Kyber CRM dashboard with sensitive information redacted'
+      'Dashboard Brava.gg em modo demonstração' = 'Brava.gg dashboard in demo mode'
+      'Página do Didata' = 'Didata homepage'
+      'Painel Brava.gg em modo demonstração' = 'Brava.gg dashboard in demo mode'
+    }
+    foreach ($k in $alternativos.Keys) { $s = $s.Replace('alt="' + $k + '"', 'alt="' + $alternativos[$k] + '"') }
+  }
   # 3. rotulos acessiveis
   if ($lang -eq 'en') {
     foreach ($k in $aria.Keys) { $s = $s.Replace("aria-label=""$k""", "aria-label=""$($aria[$k])""") }
@@ -245,3 +259,7 @@ foreach ($p in $paginas) {
 
 ""
 "geradas: $total paginas, mais o sitemap com $($paginas.Count * 2) urls"
+
+# Render the React experience into both generated home pages.
+& node (Join-Path $PSScriptRoot "build-experience.mjs")
+if ($LASTEXITCODE -ne 0) { throw "Experience build failed" }

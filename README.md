@@ -1,6 +1,6 @@
 # pedrolou.dev - portfólio
 
-Site estático bilíngue (PT/EN), sem build e sem dependências.
+Site bilíngue (PT/EN), com páginas estáticas e experiência React pré-renderizada. O HTML gerado pode ser servido diretamente; o build de desenvolvimento usa React, Motion, Three.js e esbuild.
 Implementado a partir do design `Portfolio Pedro.dc.html` (Claude Design)
 e depois reconstruído sobre um sistema de design próprio.
 
@@ -36,7 +36,7 @@ scripts/                    geração de idiomas, imagens, fontes e card social
 .\scripts\gerar-idiomas.ps1
 ```
 
-Ele produz as seis páginas. Um arquivo gerado que você editar à mão é
+Ele produz as sete páginas em cada idioma (14 no total). Um arquivo gerado que você editar à mão é
 sobrescrito na próxima execução.
 
 Cada fonte declara título, descrição e texto alternativo social nos dois
@@ -373,3 +373,58 @@ Eles eram a peça que mais contradizia o site: diziam "Fundador, Didata",
 não citavam a Kyber, listavam o EduPlay e afirmavam ter validado o MVP com
 usuários, que o estudo de caso do Didata desmente por escrito. Corrigidos
 em 05/08/2026.
+
+## Redesign de setembro de 2026
+
+A direção atual é cinematográfica: preto, branco e tons de pedra, com a escultura de `imagens/hero-nova.jpeg` na hero. A cópia publicada fica em `uploads/hero-nova.jpeg`; os demais originais continuam ignorados pelo Git.
+
+`assets/cinematic.css`, carregado depois de `assets/styles.css`, define a nova composição, tipografia, superfícies e adaptações para celular das 12 páginas. As descrições anteriores de papel e gravura documentam a versão antiga. Edite a fonte bilíngue em `src/` e regenere com `scripts/gerar-idiomas.ps1`, que agora resolve a raiz pela localização do próprio script.
+
+Prévia somente neste computador: `python -m http.server 4322 --bind 127.0.0.1`.
+
+## Interação experimental
+
+A home usa `assets/experimental.css` e `assets/experimental.js`. A hero mostra a imagem original e sobrepõe uma superfície WebGL que revela pontos e contornos por cursor ou pelo botão **Revelar estrutura**. O efeito é derivado da luminosidade da imagem: não é reconstrução 3D nem mapa de profundidade.
+
+O renderizador limita o buffer, interrompe a atualização quando a interação estabiliza e quando sai da tela, e conserva a imagem estática se WebGL falhar. A máscara de preenchimento das sombras está no shader e depende da imagem hero-nova; uma troca de imagem exige revisão.
+
+Em telas largas, a galeria usa perspectiva e rolagem com área fixa. Em telas pequenas, sem JavaScript ou com movimento pausado/reduzido, os três projetos aparecem em sequência. **Pausar movimento** persiste na sessão. As imagens dos cases participam de uma transição nativa onde suportada; os links permanecem convencionais.
+
+Para editar, continue usando `src/` e execute o gerador de idiomas. Os novos efeitos não exigem dependências externas.
+
+## Redesign das seções (12/09/2026)
+
+A home usa `assets/story.css` e `assets/story.js` abaixo da hero preservada: painéis de projetos, código aberto, apresentação clara, esfera SVG com competências expansíveis, depoimentos, trajetória expansível e contato. Movimento acompanha a rolagem e a abertura dos controles; observa reduced-motion e interrompe cálculos fora da tela. Conteúdo permanece acessível sem JavaScript.
+
+Conferência de conteúdo: perfil público github.com/PedroLLou e manifests privados de didata, kyber-crm e brava-dashboard/web. A tecnologia exibida do dashboard Brava foi atualizada para React / TypeScript / Supabase conforme seu manifest. Dados operacionais e conteúdo confidencial não foram incorporados. Os projetos públicos gerador-curriculo e tcc20261 têm links para seus repositórios.
+
+## Histórico: Atelier
+
+A reconstrução integral abaixo da hero usa somente `assets/atelier.css` e `assets/atelier.js` como camada própria. As versões story/compact/visual-motion foram retiradas da página. A hero foi comparada antes/depois e mantida integralmente.
+
+Interações: seleção de produtos com transição de perspectiva; escultura de 1.296 pontos com transformação entre fita, estrutura e onda; desenho de linhas no contato. As animações da escultura param após 4,5 segundos e voltam por interação; pausa fora da tela e em abas ocultas. A preferência de movimento reduzido é respeitada.
+
+Conteúdo consultado: https://somoskyber.com.br/ e https://github.com/PedroLLou, além da listagem autenticada de repositórios. Aura, BRUMA e Casa Umbra são trabalhos do sócio de Pedro. Foram removidos do portfólio pessoal após correção de autoria pelo Pedro. Projetos comerciais privados usam apenas descrições apropriadas para o portfólio; nenhum dado operacional foi copiado.
+
+## Histórico: continuidade com a hero
+
+A home agora carrega `assets/stone.css` e `assets/stone.js` como sua camada própria. A versão Atelier foi retirada da página. A nova composição usa a mesma imagem, base preta e tons minerais da hero, que foi preservada literalmente durante a edição.
+
+Pesquisa e comparação: `docs/pesquisa-continuidade-hero.md`. Inclui oito fontes primárias/documentais, dez alternativas de movimento e justificativas de seleção. Foram adotados capítulos de projetos com imagem fixa no desktop, revelação de granulação via WebGL, recuperação localizada da cor pelo cursor e recortes da escultura com iluminação interativa. No celular, cada projeto apresenta a própria imagem no fluxo natural.
+
+O canvas tem fallback para a imagem HTML, para com a interação estabilizada e não desenha fora da tela ou em aba oculta. Respeita reduced-motion. Não há dependências externas novas. A imagem da hero é uma fotografia; o tratamento não deve ser descrito como reconstrução 3D.
+
+### Imagens e foco profissional — setembro de 2026
+
+A home em português e inglês apresenta perfil, experiência, competências e contato para recrutamento. Os projetos demonstram contribuições técnicas; Brava mantém a atribuição de trabalho em equipe. A hero original foi preservada visualmente. Os fundos stone-origin-v1.webp, stone-layers-v1.webp e stone-passage-v1.webp foram gerados por IA como imagens decorativas, sem representar trabalhos físicos de Pedro.
+
+
+## Redesign para recrutadores — 12/09/2026
+
+A composição atual está em `src/experience/App.jsx` e `src/experience/experience.css`. Hero preservada; galeria com imagens ampliáveis, competências em camadas Three.js, trajetória e contato. O arquivo, os cases e as notas seguem `assets/casebook.css`.
+
+Execute `npm ci` e `npm run build` para compilar a home PT/EN e conferir a hero, as páginas e os links. Para regenerar todas as páginas a partir das fontes bilíngues, use PowerShell 7 (`pwsh -File scripts/gerar-idiomas.ps1`).
+
+## Atualização profissional — 29/11/2026
+
+Os estudos de caso incluem Didata, Kyber CRM, TCC em equipe e Brava. O foco é explicar a contribuição individual e separar resultados datados de métricas atuais. Os currículos PT/EN são versões de uma página, atualizadas nesta data.

@@ -14,3 +14,5 @@ desktop.ini
 # Dependencias e build, caso um dia existam
 node_modules/
 .vercel/
+
+.experience-build/

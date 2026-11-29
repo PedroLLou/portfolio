@@ -4,21 +4,21 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Kyber CRM · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP de 70 ferramentas e RLS no Postgres." />
+<meta name="description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP para agentes de IA e RLS no Postgres." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#F2EADC" />
+<meta name="theme-color" content="#080808" />
 <link rel="canonical" href="https://www.pedrolou.dev/projetos/kyber-crm" />
 <link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-crm" />
 <link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />
 <link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-crm" />
-<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
 
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Pedro Lourençoni Lima" />
 <meta property="og:url" content="https://www.pedrolou.dev/projetos/kyber-crm" />
 <meta property="og:title" content="Kyber CRM · Estudo de caso · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP de 70 ferramentas e RLS no Postgres." />
+<meta property="og:description" content="Sistema interno da Kyber Tech: um app Next.js servindo quatro superfícies sobre o mesmo modelo, com servidor MCP para agentes de IA e RLS no Postgres." />
 <meta property="og:image" content="https://www.pedrolou.dev/uploads/og-kyber-crm.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -31,6 +31,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
 <link rel="stylesheet" href="../assets/fonts.css" />
 <link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
 
 <script type="application/ld+json">
 {
@@ -97,9 +98,10 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
 </head>
 <body>
-<a class="skip-link" href="#problema">
+<a class="skip-link" href="#resumo">
   Pular para o conteúdo
 </a>
 
@@ -117,6 +119,16 @@
       </div>
     </div>
 
+  <figure class="case-cover">
+    <img src="../uploads/kyber-crm.webp"
+         srcset="../uploads/kyber-crm-640.webp 640w, ../uploads/kyber-crm-1000.webp 1000w, ../uploads/kyber-crm.webp 1901w"
+         sizes="(max-width: 70rem) 92vw, 1040px"
+         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
+    <figcaption>
+      Central do dia. Nomes de cliente e valores estão borrados de propósito.
+
+    </figcaption>
+  </figure>
     <h1 class="doc__title doc__title--kyber">Kyber CRM</h1>
 
     <p class="doc__lede">
@@ -144,18 +156,40 @@
     </dl>
   </header>
 
-  <figure class="doc__shot shell">
-    <img src="../uploads/kyber-crm.webp"
-         srcset="../uploads/kyber-crm-640.webp 640w, ../uploads/kyber-crm-1000.webp 1000w, ../uploads/kyber-crm.webp 1901w"
-         sizes="(max-width: 70rem) 92vw, 1040px"
-         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
-    <figcaption>
-      Central do dia. Nomes de cliente e valores estão borrados de propósito.
-
-    </figcaption>
-  </figure>
-
   <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        O case em um minuto
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt>Problema</dt>
+        <dd>Vendas, propostas, entregas, cobrança e suporte espalhados entre planilhas, arquivos e memória, sem uma regra única de quem pode ver o quê.</dd>
+      </div>
+      <div>
+        <dt>Solução</dt>
+        <dd>Uma aplicação Next.js com quatro superfícies sobre o mesmo modelo de dados: painel web, servidor MCP para agentes de IA, páginas públicas por token e rotinas agendadas.</dd>
+      </div>
+      <div>
+        <dt>Minha contribuição</dt>
+        <dd>Autor único, do modelo de dados ao deploy, incluindo o servidor MCP e as automações.</dd>
+      </div>
+      <div>
+        <dt>Decisões técnicas</dt>
+        <dd>Autorização no Postgres com RLS, não na aplicação. Identidade por token no MCP, propagada por <code>AsyncLocalStorage</code>, para que o agente opere com as mesmas regras do painel. IA aplicada em usos estreitos, com revisão que sinaliza afirmações sem base no sistema. Integração de e-commerce com ERP com fila, retentativas e modos de simulação e rascunho.</dd>
+      </div>
+      <div>
+        <dt>Resultados verificáveis</dt>
+        <dd>Em produção como sistema interno da Kyber Tech, com acesso por login. Contagem estática no código em 28 de setembro de 2026: 99 ferramentas MCP registradas, 56 migrations SQL e 30 arquivos de teste.
+          <small>A contagem vem do código, não de um inventário do servidor ao vivo. Os números mais abaixo são de agosto. Dados de clientes e financeiros não são publicados.</small></dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- ===================== I · O PROBLEMA ===================== -->
   <section id="problema" class="section shell">

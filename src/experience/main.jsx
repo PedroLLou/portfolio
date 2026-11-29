@@ -1,0 +1,1 @@
+import React from 'react';import {hydrateRoot} from 'react-dom/client';import {App} from './App.jsx';hydrateRoot(document.getElementById('experience-root'),<App lang={document.documentElement.lang==='en'?'en':'pt'}/>);

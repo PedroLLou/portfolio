@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt" data-desc-pt="Trabalho de conclusão de curso em equipe: API NestJS, React e PostgreSQL para processos de feedback e avaliação de competências, com minha parte em processo de colaboração e correções de segurança." data-desc-en="Team capstone project: a NestJS, React and PostgreSQL system for feedback and competency review processes, with my part in the collaboration process and security fixes." data-ogalt-pt="Pedro Lourençoni Lima, desenvolvedor full stack" data-ogalt-en="Pedro Lourençoni Lima, full-stack developer" data-title-pt="TCC · Estudo de caso · Pedro Lourençoni Lima" data-title-en="Capstone · Case study · Pedro Lourençoni Lima">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TCC · Estudo de caso · Pedro Lourençoni Lima</title>
+<meta name="description" content="Trabalho de conclusão de curso em equipe: API NestJS, React e PostgreSQL para processos de feedback e avaliação de competências, com minha parte em processo de colaboração e correções de segurança." />
+<meta name="author" content="Pedro Lourençoni Lima" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="theme-color" content="#080808" />
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/tcc" />
+<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Pedro Lourençoni Lima" />
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/tcc" />
+<meta property="og:title" content="TCC · Estudo de caso" />
+<meta property="og:description" content="Um sistema acadêmico feito em equipe, e o que é meu nele: processo de colaboração e duas correções de segurança." />
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Pedro Lourençoni Lima, desenvolvedor full stack" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
+<link rel="stylesheet" href="../assets/fonts.css" />
+<link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
+
+<script type="application/ld+json" data-lang="pt">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.pedrolou.dev/projetos/tcc#artigo",
+      "headline": "TCC de avaliação de competências, estudo de caso",
+      "description": "Sistema acadêmico feito em equipe, com API NestJS, React e PostgreSQL. Minha parte: processo de colaboração e correções de segurança.",
+      "url": "https://www.pedrolou.dev/projetos/tcc",
+      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "publisher": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.pedrolou.dev/projetos/tcc"},
+      "isPartOf": {"@id": "https://www.pedrolou.dev/#site"},
+      "keywords": "NestJS, React, TypeScript, Prisma, PostgreSQL, JWT, GitHub Flow, gerência de configuração, trabalho de conclusão de curso"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Portfólio", "item": "https://www.pedrolou.dev/"},
+        {"@type": "ListItem", "position": 2, "name": "Projetos", "item": "https://www.pedrolou.dev/#projetos"},
+        {"@type": "ListItem", "position": 3, "name": "TCC"}
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json" data-lang="en">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.pedrolou.dev/projetos/tcc#artigo",
+      "headline": "Competency review capstone, a case study",
+      "description": "An academic system built by a team, with a NestJS API, React and PostgreSQL. My part: the collaboration process and security fixes.",
+      "url": "https://www.pedrolou.dev/projetos/tcc",
+      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
+      "inLanguage": "en",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "publisher": {"@type": "Person", "@id": "https://www.pedrolou.dev/#pedro", "name": "Pedro Lourençoni Lima", "url": "https://www.pedrolou.dev/"},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.pedrolou.dev/projetos/tcc"},
+      "isPartOf": {"@id": "https://www.pedrolou.dev/#site"},
+      "keywords": "NestJS, React, TypeScript, Prisma, PostgreSQL, JWT, GitHub Flow, configuration management, capstone project"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://www.pedrolou.dev/"},
+        {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.pedrolou.dev/#projetos"},
+        {"@type": "ListItem", "position": 3, "name": "Capstone"}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
+</head>
+<body>
+<a class="skip-link" href="#resumo">
+  <span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en" lang="en">Skip to content</span>
+</a>
+
+<div class="page page--doc">
+
+  <header class="doc__top shell">
+    <div class="doc__nav">
+      <a class="doc__back" href="/#projetos">
+        <span aria-hidden="true">←</span>
+        <span data-i18n="pt">Portfólio</span><span data-i18n="en" lang="en">Portfolio</span>
+      </a>
+      <div class="langswitch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="langswitch__btn" data-setlang="pt" title="Português" aria-pressed="true">PT</button>
+        <button type="button" class="langswitch__btn" data-setlang="en" title="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+
+    <h1 class="doc__title"><span data-i18n="pt">TCC: avaliação de competências</span><span data-i18n="en" lang="en">Capstone: competency review</span></h1>
+
+    <p class="doc__lede">
+      <span data-i18n="pt">Trabalho de conclusão de curso em Ciência da Computação: um sistema para planejar e validar processos de feedback e avaliação de competências em equipes de software. É um projeto de equipe, com código público. Esta página separa o que é do grupo e o que é meu.</span>
+      <span data-i18n="en" lang="en">My Computer Science capstone: a system for planning and validating feedback and competency review processes in software teams. It is a team project with public code. This page separates what belongs to the group from what is mine.</span>
+    </p>
+
+    <dl class="doc__meta">
+      <div>
+        <dt><span data-i18n="pt">Papel</span><span data-i18n="en" lang="en">Role</span></dt>
+        <dd><span data-i18n="pt">Processo de colaboração e correções de segurança</span><span data-i18n="en" lang="en">Collaboration process and security fixes</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Contexto</span><span data-i18n="en" lang="en">Context</span></dt>
+        <dd><span data-i18n="pt">PUC Goiás, equipe de cinco pessoas</span><span data-i18n="en" lang="en">PUC Goiás, team of five</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Situação</span><span data-i18n="en" lang="en">Status</span></dt>
+        <dd><span data-i18n="pt">Em desenvolvimento, sem deploy público</span><span data-i18n="en" lang="en">In development, no public deploy</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Acesso</span><span data-i18n="en" lang="en">Access</span></dt>
+        <dd><a href="https://github.com/PedroLLou/tcc20261" target="_blank" rel="noreferrer">github.com/PedroLLou/tcc20261 ↗</a></dd>
+      </div>
+    </dl>
+  </header>
+
+  <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        <span data-i18n="pt">O case em um minuto</span><span data-i18n="en" lang="en">The case in one minute</span>
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt><span data-i18n="pt">Problema</span><span data-i18n="en" lang="en">Problem</span></dt>
+        <dd><span data-i18n="pt">Um ciclo de feedback em equipe precisa de dono, participante, critérios, prazo e alguém que valide o plano antes de ele começar.</span><span data-i18n="en" lang="en">A team feedback cycle needs an owner, a participant, criteria, dates and someone who validates the plan before it starts.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Solução</span><span data-i18n="en" lang="en">Solution</span></dt>
+        <dd><span data-i18n="pt">Monorepo com API NestJS e interface React, PostgreSQL via Prisma, autenticação JWT e três papéis: líder, membro e RH. Cada processo passa por rascunho, envio para validação e planejado.</span><span data-i18n="en" lang="en">A monorepo with a NestJS API and a React interface, PostgreSQL through Prisma, JWT authentication and three roles: leader, member and HR. Each process moves from draft to sent for validation to planned.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Minha contribuição</span><span data-i18n="en" lang="en">My contribution</span></dt>
+        <dd><span data-i18n="pt">O processo de colaboração do repositório (GitHub Flow, template de pull request, guia de contribuição e documento de estrutura) e duas correções de segurança mescladas no back-end. A maior parte da API e da interface foi escrita por colegas.</span><span data-i18n="en" lang="en">The repository's collaboration process (GitHub Flow, pull request template, contribution guide and structure document) and two merged security fixes in the back end. Most of the API and interface was written by teammates.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Decisões técnicas</span><span data-i18n="en" lang="en">Technical decisions</span></dt>
+        <dd><span data-i18n="pt">Autorização em duas camadas: papel por rota e regra de dono no serviço. O servidor se recusa a subir sem segredo JWT, em vez de assinar tokens com uma chave conhecida. Toda mudança entra por pull request.</span><span data-i18n="en" lang="en">Two-layer authorisation: role per route and ownership rules in the service. The server refuses to start without a JWT secret instead of signing tokens with a known key. Every change goes in through a pull request.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Resultados verificáveis</span><span data-i18n="en" lang="en">Verifiable results</span></dt>
+        <dd><span data-i18n="pt">Código e histórico públicos. As pull requests <a href="https://github.com/PedroLLou/tcc20261/pull/123" target="_blank" rel="noreferrer">#123</a> e <a href="https://github.com/PedroLLou/tcc20261/pull/125" target="_blank" rel="noreferrer">#125</a> foram mescladas em outubro de 2026. O CI roda build, testes, CodeQL e ESLint.</span><span data-i18n="en" lang="en">Public code and history. Pull requests <a href="https://github.com/PedroLLou/tcc20261/pull/123" target="_blank" rel="noreferrer">#123</a> and <a href="https://github.com/PedroLLou/tcc20261/pull/125" target="_blank" rel="noreferrer">#125</a> were merged in October 2026. CI runs build, tests, CodeQL and ESLint.</span>
+          <small><span data-i18n="pt">Sem deploy público e sem usuários: é um trabalho acadêmico em andamento. O CI não está todo verde; na consulta de setembro, o ESLint falhava.</span><span data-i18n="en" lang="en">No public deploy and no users: it is academic work in progress. CI is not fully green; at the September check, ESLint was failing.</span></small></dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ===================== I · O SISTEMA ===================== -->
+  <section id="sistema" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">I</span>
+      <h2 class="head__title">
+        <span data-i18n="pt">O sistema, que é do grupo</span><span data-i18n="en" lang="en">The system, which is the group's</span>
+      </h2>
+    </div>
+    <div class="doc__body">
+      <p>
+        <span data-i18n="pt">O modelo tem usuários, equipes e processos de feedback. Um líder cria o processo em rascunho, com objetivo, critérios, datas e o membro avaliado. O RH aprova o que foi enviado para validação, e só então o processo vira planejado.</span>
+        <span data-i18n="en" lang="en">The model has users, teams and feedback processes. A leader creates the process as a draft, with an objective, criteria, dates and the member being reviewed. HR approves what was sent for validation, and only then does the process become planned.</span>
+      </p>
+      <p>
+        <span data-i18n="pt">As regras ficam no serviço, não na tela: só rascunho pode ser editado ou enviado, o objetivo é obrigatório, e só um processo enviado para validação pode ser aprovado. As rotas declaram os papéis permitidos, e a API é documentada com Swagger.</span>
+        <span data-i18n="en" lang="en">The rules live in the service, not the screen: only drafts can be edited or sent, the objective is required, and only a process sent for validation can be approved. Routes declare the roles they allow, and the API is documented with Swagger.</span>
+      </p>
+      <ul class="stack stack--lg">
+        <li>NestJS 11</li><li>React 19</li><li>TypeScript</li><li>Prisma</li>
+        <li>PostgreSQL</li><li>JWT / Passport</li><li>Swagger</li><li>Jest</li><li>GitHub Actions</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== II · MINHA PARTE ===================== -->
+  <section id="minha-parte" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">II</span>
+      <h2 class="head__title">
+        <span data-i18n="pt">O que é meu</span><span data-i18n="en" lang="en">What is mine</span>
+      </h2>
+    </div>
+    <div class="doc__body">
+      <p>
+        <span data-i18n="pt">Antes do código, montei a forma de trabalhar: GitHub Flow, template de pull request, guia de contribuição e um documento que descreve a estrutura do repositório. Com cinco pessoas no mesmo monorepo, isso define o que entra, como é revisado e onde cada coisa mora.</span>
+        <span data-i18n="en" lang="en">Before the code, I set up how we work: GitHub Flow, a pull request template, a contribution guide and a document describing the repository structure. With five people in one monorepo, that decides what goes in, how it is reviewed and where each thing lives.</span>
+      </p>
+      <p>
+        <span data-i18n="pt">Depois, duas correções no back-end. A primeira removeu a chave padrão do JWT: sem a variável de ambiente, a API não sobe, em vez de assinar tokens com um segredo que está no próprio código. A segunda fechou uma brecha de autorização: um líder podia excluir o processo de outro líder, e passou a não poder.</span>
+        <span data-i18n="en" lang="en">Then, two back-end fixes. The first removed the default JWT key: without the environment variable, the API does not start, instead of signing tokens with a secret that sits in the code. The second closed an authorisation gap: a leader could delete another leader's process, and now cannot.</span>
+      </p>
+      <p class="doc__caveat">
+        <span data-i18n="pt">A modelagem do banco, os módulos de autenticação e feedback, a interface e os workflows de CI são trabalho coletivo, com a maior parte dos commits feita por colegas. Não apresento esse código como meu.</span>
+        <span data-i18n="en" lang="en">The database model, the authentication and feedback modules, the interface and the CI workflows are collective work, with most commits made by teammates. I do not present that code as mine.</span>
+      </p>
+    </div>
+  </section>
+
+  </main>
+
+  <section class="doc__end shell">
+    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
+    <p class="doc__endnote">
+      <span data-i18n="pt">Quer ver o resto do trabalho, ou conversar sobre uma vaga?</span>
+      <span data-i18n="en" lang="en">Want to see the rest of the work, or talk about a role?</span>
+    </p>
+    <div class="doc__endcta">
+      <a class="btn btn--solid" href="https://github.com/PedroLLou/tcc20261" target="_blank" rel="noreferrer">
+        <span data-i18n="pt">Ver o repositório</span><span data-i18n="en" lang="en">See the repository</span>
+      </a>
+      <a class="btn btn--ghost" href="/#contato">
+        <span data-i18n="pt">Falar comigo</span><span data-i18n="en" lang="en">Get in touch</span>
+      </a>
+    </div>
+    <p class="doc__date">
+      <span data-i18n="pt">Atualizado em 29 de novembro de 2026</span>
+      <span data-i18n="en" lang="en">Updated 29 November 2026</span>
+    </p>
+  </section>
+
+</div>
+
+<script src="../assets/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Preserve the exact bytes used by the protected hero check.
+/index.html -text
+/en/index.html -text
+/src/index.html -text
+/assets/styles.css -text
+/assets/experimental.css -text
+/assets/experimental.js -text
+/assets/cinematic.css -text

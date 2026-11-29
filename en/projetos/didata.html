@@ -7,12 +7,12 @@
 <meta name="description" content="AI SaaS for teachers: material anchored in the Brazilian curriculum, photo-based exam grading with Vision, and the rule that no grade is closed by machine." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#F2EADC" />
+<meta name="theme-color" content="#080808" />
 <link rel="canonical" href="https://www.pedrolou.dev/en/projetos/didata" />
 <link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/didata" />
 <link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/didata" />
 <link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../../favicon.svg?v=20260912" type="image/svg+xml" />
 
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Pedro Lourençoni Lima" />
@@ -31,6 +31,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
 <link rel="stylesheet" href="../../assets/fonts.css" />
 <link rel="stylesheet" href="../../assets/styles.css" />
+<link rel="stylesheet" href="../../assets/cinematic.css" />
 
 <script type="application/ld+json">
 {
@@ -98,9 +99,10 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
 </head>
 <body>
-<a class="skip-link" href="#problema">
+<a class="skip-link" href="#resumo">
   Skip to content
 </a>
 
@@ -118,6 +120,7 @@
       </div>
     </div>
 
+<figure class="case-cover"><img src="../../uploads/didata.webp" alt="Didata homepage" width="1120" height="840" fetchpriority="high"></figure>
     <h1 class="doc__title doc__title--didata">Didata</h1>
 
     <p class="doc__lede">
@@ -146,6 +149,39 @@
   </header>
 
   <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        The case in one minute
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt>Problem</dt>
+        <dd>Teachers prepare lessons, activities and exams, and grade them, outside class hours, with little time and little technical familiarity.</dd>
+      </div>
+      <div>
+        <dt>Solution</dt>
+        <dd>A SaaS that generates material anchored in the Brazilian curriculum, reads exams from photos and organises grades by class, with a free and a paid plan.</dd>
+      </div>
+      <div>
+        <dt>My contribution</dt>
+        <dd>Sole author: product, interface, back end, AI integrations, billing, tests and deploy.</dd>
+      </div>
+      <div>
+        <dt>Technical decisions</dt>
+        <dd>The AI suggests and the teacher confirms: no grade is closed by the machine. Embedding-based retrieval (RAG) over curriculum sources. Product invariants become tests that fail CI, such as quota reserved on every AI route and prompt-injection neutralisation.</dd>
+      </div>
+      <div>
+        <dt>Verifiable results</dt>
+        <dd>Live at <a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br</a>. CI run of 28 September 2026: 2,837 tests passing across 281 files, with lint, type checks and build in the same workflow.
+          <small>No user, revenue or accuracy figures: they have not been reliably measured, so they do not appear here.</small></dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- ===================== I · O PROBLEMA ===================== -->
   <section id="problema" class="section shell">
@@ -429,7 +465,7 @@
     <div class="doc__body doc__body--tight">
       <p>
 
-        Also: 111 pages, 32 route handlers, 60 Server Action files, 906 TypeScript files, 33 end-to-end test blocks across 9 specs, 33 production dependencies and 798 commits since May 2026. Test coverage does not exist: no script collects it, so quoting a percentage would be inventing one.
+        Counts as of 5 August 2026; the test figure in the summary comes from the 28 September CI run. Also: 111 pages, 32 route handlers, 60 Server Action files, 906 TypeScript files, 33 end-to-end test blocks across 9 specs, 33 production dependencies and 798 commits since May 2026. Test coverage does not exist: no script collects it, so quoting a percentage would be inventing one.
       </p>
       <p class="doc__caveat">
 

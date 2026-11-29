@@ -7,9 +7,9 @@
 <meta name="description" content="SaaS com IA para professores: material ancorado na BNCC, correção de prova por foto com Vision, e a regra de que nenhuma nota é fechada pela máquina." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#F2EADC" />
+<meta name="theme-color" content="#080808" />
 <link rel="canonical" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
 
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Pedro Lourençoni Lima" />
@@ -27,6 +27,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
 <link rel="stylesheet" href="../assets/fonts.css" />
 <link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
 
 <script type="application/ld+json" data-lang="pt">
 {
@@ -160,9 +161,10 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/casebook.css?v=recruiters-2" />
 </head>
 <body>
-<a class="skip-link" href="#problema">
+<a class="skip-link" href="#resumo">
   <span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en" lang="en">Skip to content</span>
 </a>
 
@@ -180,6 +182,7 @@
       </div>
     </div>
 
+<figure class="case-cover"><img src="../uploads/didata.webp" alt="Página do Didata" width="1120" height="840" fetchpriority="high"></figure>
     <h1 class="doc__title doc__title--didata">Didata</h1>
 
     <p class="doc__lede">
@@ -208,6 +211,39 @@
   </header>
 
   <main>
+
+  <!-- ===================== 0 · EM UM MINUTO ===================== -->
+  <section id="resumo" class="section shell">
+    <div class="head">
+      <span class="head__folio" aria-hidden="true">0</span>
+      <h2 class="head__title">
+        <span data-i18n="pt">O case em um minuto</span><span data-i18n="en" lang="en">The case in one minute</span>
+      </h2>
+    </div>
+    <dl class="glance">
+      <div>
+        <dt><span data-i18n="pt">Problema</span><span data-i18n="en" lang="en">Problem</span></dt>
+        <dd><span data-i18n="pt">Professores preparam aula, atividade e prova e corrigem provas fora do horário de aula, com pouco tempo e pouca familiaridade técnica.</span><span data-i18n="en" lang="en">Teachers prepare lessons, activities and exams, and grade them, outside class hours, with little time and little technical familiarity.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Solução</span><span data-i18n="en" lang="en">Solution</span></dt>
+        <dd><span data-i18n="pt">Um SaaS que gera material ancorado no currículo brasileiro, lê provas por foto e organiza notas por turma, com plano gratuito e pago.</span><span data-i18n="en" lang="en">A SaaS that generates material anchored in the Brazilian curriculum, reads exams from photos and organises grades by class, with a free and a paid plan.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Minha contribuição</span><span data-i18n="en" lang="en">My contribution</span></dt>
+        <dd><span data-i18n="pt">Autor único: produto, interface, back-end, integrações de IA, cobrança, testes e deploy.</span><span data-i18n="en" lang="en">Sole author: product, interface, back end, AI integrations, billing, tests and deploy.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Decisões técnicas</span><span data-i18n="en" lang="en">Technical decisions</span></dt>
+        <dd><span data-i18n="pt">A IA sugere e o professor confirma: nenhuma nota é fechada pela máquina. Recuperação com embeddings (RAG) sobre as fontes curriculares. Invariantes de produto viram testes que quebram o CI, como cota reservada em toda rota de IA e neutralização de injeção nos prompts.</span><span data-i18n="en" lang="en">The AI suggests and the teacher confirms: no grade is closed by the machine. Embedding-based retrieval (RAG) over curriculum sources. Product invariants become tests that fail CI, such as quota reserved on every AI route and prompt-injection neutralisation.</span></dd>
+      </div>
+      <div>
+        <dt><span data-i18n="pt">Resultados verificáveis</span><span data-i18n="en" lang="en">Verifiable results</span></dt>
+        <dd><span data-i18n="pt">Em produção em <a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br</a>. CI de 28 de setembro de 2026: 2.837 testes aprovados em 281 arquivos, com lint, tipos e build no mesmo fluxo.</span><span data-i18n="en" lang="en">Live at <a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br</a>. CI run of 28 September 2026: 2,837 tests passing across 281 files, with lint, type checks and build in the same workflow.</span>
+          <small><span data-i18n="pt">Sem números de usuários, receita ou acurácia: eles não foram apurados de forma confiável, então não aparecem aqui.</span><span data-i18n="en" lang="en">No user, revenue or accuracy figures: they have not been reliably measured, so they do not appear here.</span></small></dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- ===================== I · O PROBLEMA ===================== -->
   <section id="problema" class="section shell">
@@ -490,8 +526,8 @@
 
     <div class="doc__body doc__body--tight">
       <p>
-        <span data-i18n="pt">Também: 111 páginas, 32 route handlers, 60 arquivos de Server Action, 906 arquivos TypeScript, 33 blocos de teste end to end em 9 specs, 33 dependências de produção e 798 commits desde maio de 2026. Cobertura de testes não existe: nenhum script coleta, então citar percentual seria inventar.</span>
-        <span data-i18n="en" lang="en">Also: 111 pages, 32 route handlers, 60 Server Action files, 906 TypeScript files, 33 end-to-end test blocks across 9 specs, 33 production dependencies and 798 commits since May 2026. Test coverage does not exist: no script collects it, so quoting a percentage would be inventing one.</span>
+        <span data-i18n="pt">Contagens de 5 de agosto de 2026; o número de testes do resumo vem do CI de 28 de setembro. Também: 111 páginas, 32 route handlers, 60 arquivos de Server Action, 906 arquivos TypeScript, 33 blocos de teste end to end em 9 specs, 33 dependências de produção e 798 commits desde maio de 2026. Cobertura de testes não existe: nenhum script coleta, então citar percentual seria inventar.</span>
+        <span data-i18n="en" lang="en">Counts as of 5 August 2026; the test figure in the summary comes from the 28 September CI run. Also: 111 pages, 32 route handlers, 60 Server Action files, 906 TypeScript files, 33 end-to-end test blocks across 9 specs, 33 production dependencies and 798 commits since May 2026. Test coverage does not exist: no script collects it, so quoting a percentage would be inventing one.</span>
       </p>
       <p class="doc__caveat">
         <span data-i18n="pt">Números de uso não existem, e este case não publica nenhum. Não há contagem de professores ativos, materiais gerados, escolas ou receita. O produto está no ar com plano gratuito e pago, mas não teve lançamento divulgado. O medidor de custo de Vision e a instrumentação de divergência já estão implementados: a escolha é medir em uso, não publicar estimativa. O documento de produto do Didata proíbe prova social fabricada, e a mesma regra vale aqui.</span>
