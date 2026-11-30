@@ -4,7 +4,7 @@
     "scripts":  {
                     "build:experience":  "node scripts/build-experience.mjs",
                     "check":  "node scripts/check-portfolio.mjs",
-                    "build":  "npm run build:experience \u0026\u0026 npm run check \u0026\u0026 node scripts/build-public.mjs"
+                    "build":  "npm run check \u0026\u0026 node scripts/build-public.mjs"
                 },
     "dependencies":  {
                          "react":  "19.2.4",

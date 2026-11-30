@@ -1,9 +1,17 @@
-# pedrolou.dev - portfólio
+# pedrolou.dev — portfólio
 
-Site bilíngue (PT/EN), com páginas estáticas e experiência React pré-renderizada. O HTML gerado pode ser servido diretamente; o build de desenvolvimento usa React, Motion, Three.js e esbuild.
-Implementado a partir do design `Portfolio Pedro.dc.html` (Claude Design)
-e depois reconstruído sobre um sistema de design próprio.
+## Versão atual: redesign profissional (29/11/2026)
 
+Portfólio bilíngue voltado a recrutadores, clientes e parceiros. A página inicial é HTML estático, com uma identidade em azul-marinho, azul-cobalto e branco, tipografia Space Grotesk, fotografia real, projetos com resumos concisos, contribuições individuais, trajetória profissional e contato. Os estudos de caso e o arquivo de projetos usam a mesma identidade. FiveM Optimizer, Kyber Copilot e Estúdio Motion têm cases próprios bilíngues, com capturas de desenvolvimento/demonstração e reel de exemplo.
+
+- Fonte bilíngue: src/index.html, src/projetos/ e src/notas/.
+- Estilos: assets/professional.css para a home, assets/casebook.css para os detalhes.
+- Movimento: Lenis 1.3.26 local e assets/professional-motion.js; entradas discretas, profundidade nas imagens e progresso de leitura. Toque nativo e preferência de movimento reduzido respeitados.
+- Gerar as 20 páginas e sitemap: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/gerar-idiomas.ps1 (ou pwsh -File scripts/gerar-idiomas.ps1).
+- Validar e montar a saída pública: npm run build (no Windows, npm.cmd run build).
+- A experiência React/Three.js e a hero anterior foram substituídas; seu código permanece como histórico, sem ser carregado pela home. O build publica apenas os arquivos necessários à versão atual.
+
+O conteúdo histórico abaixo documenta versões anteriores; não é a arquitetura da home atual.
 ## Estrutura
 
 ```

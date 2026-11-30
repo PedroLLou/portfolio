@@ -7,7 +7,7 @@
 <meta name="description" content="Pedro Lourençoni Lima, desenvolvedor full stack. Produtos web, IA aplicada, agentes via MCP e automação, com estudos de caso, currículo e contato." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
+<meta name="theme-color" content="#14243a" />
 <link rel="canonical" href="https://www.pedrolou.dev/" />
 <link rel="icon" href="favicon.svg?v=20260912" type="image/svg+xml" />
 
@@ -27,13 +27,7 @@
 
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="preload" as="image" href="uploads/hero-nova.jpeg" />
 <link rel="stylesheet" href="assets/fonts.css" />
-<link rel="stylesheet" href="assets/styles.css" />
-<link rel="stylesheet" href="assets/cinematic.css" />
-<link rel="stylesheet" href="assets/experimental.css?v=hero-position-4" />
-<link rel="stylesheet" href="assets/vendor/lenis-1.3.26.css" />
-<link rel="stylesheet" href="assets/experience/app.css?v=recruiters-1" />
 <script type="application/ld+json" data-lang="pt">
 {
   "@context": "https://schema.org",
@@ -119,6 +113,12 @@
             "@id": "https://www.pedrolou.dev/projetos/didata#artigo"
           },
           {
+            "@id": "https://www.pedrolou.dev/projetos/fivem-optimizer#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/projetos/kyber-copilot#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/projetos/estudio-motion#artigo"
+          },{
             "@id": "https://www.pedrolou.dev/projetos/kyber-crm#artigo"
           },
           {
@@ -215,6 +215,12 @@
             "@id": "https://www.pedrolou.dev/projetos/didata#artigo"
           },
           {
+            "@id": "https://www.pedrolou.dev/projetos/fivem-optimizer#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/projetos/kyber-copilot#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/projetos/estudio-motion#artigo"
+          },{
             "@id": "https://www.pedrolou.dev/projetos/kyber-crm#artigo"
           },
           {
@@ -226,59 +232,195 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="assets/vendor/lenis-1.3.26.css" />
+<link rel="stylesheet" href="assets/professional.css?v=professional-6" />
 </head>
-<body>
-<a class="skip-link" href="#sobre">
-  <span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en" lang="en">Skip to content</span>
-</a>
-
-<div class="page experimental-home">
-
-  <!-- ============================ HERO ============================ -->
-  <header id="top" class="hero hero--experimental">
-    <canvas class="hero-surface" aria-hidden="true" data-image="/uploads/hero-nova.jpeg"></canvas>
-    <div class="hero-title-window" aria-hidden="true"><div class="hero-art">PEDRO</div></div>
-    <div class="hero__bar">
-      <a class="hero__brand" href="#top" aria-label="Pedro Lourençoni Lima">pl<span>•</span></a>
-      <nav class="hero__links" aria-label="Principal">
-        <a href="#projetos"><span data-i18n="pt">Projetos</span><span data-i18n="en" lang="en">Projects</span></a>
-        <a href="#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en" lang="en">About</span></a>
-        <a href="#contato"><span data-i18n="pt">Contato</span><span data-i18n="en" lang="en">Contact</span></a>
-      </nav>
-      <div class="hero-tools">
-        <div class="langswitch" role="group" aria-label="Idioma / Language">
-          <button type="button" class="langswitch__btn" data-setlang="pt" title="Português" aria-pressed="true">PT</button>
-          <button type="button" class="langswitch__btn" data-setlang="en" title="English" aria-pressed="false">EN</button>
+<body class="professional-home" id="top">
+<a class="skip-link" href="#sobre"><span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="site-wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Pedro Lourençoni Lima"><span class="brand-mark">pl.</span><span>Pedro Lourençoni</span></a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="#projetos"><span data-i18n="pt">Projetos</span><span data-i18n="en">Projects</span></a>
+      <a href="#experiencia"><span data-i18n="pt">Experiência</span><span data-i18n="en">Experience</span></a>
+      <a href="#competencias"><span data-i18n="pt">Competências</span><span data-i18n="en">Skills</span></a>
+      <a href="#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
+    </nav>
+    <div class="nav-actions">
+      <div class="langswitch" role="group" aria-label="Idioma / Language"><button type="button" class="langswitch__btn" data-setlang="pt">PT</button><button type="button" class="langswitch__btn" data-setlang="en">EN</button></div>
+      <a class="nav-cv" id="cv-link" href="uploads/curriculo-pt.pdf" download><span data-i18n="pt">Currículo</span><span data-i18n="en">Resume</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="sobre" class="intro">
+    <div class="site-wrap intro-grid">
+      <div class="intro-copy">
+        <h1><span class="given-name">Pedro</span> <span class="family-name">Lourençoni Lima<span class="name-dot">.</span></span></h1>
+        <p class="intro-position"><span data-i18n="pt">Desenvolvedor full stack.</span><span data-i18n="en">Full-stack developer.</span></p>
+        <p class="intro-description"><span data-i18n="pt">Produtos digitais, IA aplicada e automação.</span><span data-i18n="en">Digital products, applied AI and automation.</span></p>
+        <div class="intro-actions">
+          <a class="button button-primary" href="#projetos"><span data-i18n="pt">Ver projetos</span><span data-i18n="en">View projects</span><span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
         </div>
+        <div class="intro-social"><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a><span><span data-i18n="pt">Goiânia, Brasil</span><span data-i18n="en">Goiânia, Brazil</span></span></div>
+      </div>
+      <div class="portrait-panel">
+        <img src="uploads/pedro.webp" width="640" height="636" alt="Pedro Lourençoni Lima" fetchpriority="high">
+        <div class="portrait-corner" aria-hidden="true"><span>pl.</span></div>
       </div>
     </div>
-    <div class="hero__body">
-      <h1 class="hero__name"><span class="sr-only">Pedro </span>Lourençoni Lima</h1>
-      <p class="hero__tagline"><span data-i18n="pt">Desenvolvimento full stack.<br>Aplicações web, integrações e IA aplicada.</span><span data-i18n="en" lang="en">Full-stack development.<br>Web applications, integrations and applied AI.</span></p>
-      <div class="hero__cta">
-        <a class="btn btn--solid" href="#experiencia"><span data-i18n="pt">Ver experiência</span><span data-i18n="en" lang="en">View experience</span><span aria-hidden="true">↗</span></a>
-        <a class="hero-cv" id="cv-link" href="uploads/curriculo-pt.pdf" download><span data-i18n="pt">Currículo</span><span data-i18n="en" lang="en">Resume</span><span aria-hidden="true">↓</span></a>
+  </section>
+  <section id="projetos" class="site-wrap work-section">
+    <div class="section-heading"><h2><span data-i18n="pt">Projetos</span><span data-i18n="en">Projects</span></h2><a class="section-index" href="/projetos"><span data-i18n="pt">Todos os projetos</span><span data-i18n="en">All projects</span> <span aria-hidden="true">↗</span></a></div>
+    <article class="project-feature">
+      <a class="project-media media-didata" href="/projetos/didata" aria-label="Didata"><img src="uploads/didata.webp" alt="Página do Didata" width="1080" height="676" loading="lazy"></a>
+      <div class="project-copy">
+        <div class="project-type"><span class="project-category"><span data-i18n="pt">Produto próprio · EdTech</span><span data-i18n="en">Independent product · EdTech</span></span><span class="project-state"><span data-i18n="pt">Em produção</span><span data-i18n="en">In production</span></span></div>
+        <h3><a href="/projetos/didata">Didata</a></h3>
+        <p class="project-summary"><span data-i18n="pt">SaaS para professores: materiais didáticos e transcrição de provas.</span><span data-i18n="en">SaaS for teachers: teaching materials and exam transcription.</span></p>
+        <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">Produto e desenvolvimento full stack.</span><span data-i18n="en">Product and full-stack development.</span></p></div>
+        <div class="project-evidence"><strong><span data-i18n="pt">2.837 testes aprovados</span><span data-i18n="en">2,837 passing tests</span></strong><small><span data-i18n="pt">CI de 28/09/2026</span><span data-i18n="en">CI run on Sep 28, 2026</span></small></div><ul class="tech-list"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>RAG</li></ul>
+        <div class="project-links"><a class="case-link" href="/projetos/didata"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a><a class="secondary-link" href="https://usedidata.com.br" target="_blank" rel="noreferrer"><span data-i18n="pt">Acessar produto</span><span data-i18n="en">Visit product</span> ↗</a></div>
+      </div>
+    </article>
+    <div class="featured-development" id="em-desenvolvimento">
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-media media-fivem" href="/projetos/fivem-optimizer" aria-label="FiveM Optimizer"><img src="uploads/fivem-optimizer.png" width="1750" height="1010" alt="FiveM Optimizer" loading="lazy"></a>
+          <div class="project-copy">
+            <div class="project-type"><span class="project-category"><span data-i18n="pt">Produto próprio · Desktop</span><span data-i18n="en">Independent product · Desktop</span></span><span class="private-status"><span data-i18n="pt">Beta em preparação</span><span data-i18n="en">Beta in preparation</span></span></div>
+            <h3><a href="/projetos/fivem-optimizer">FiveM Optimizer</a></h3>
+            <p class="project-summary"><span data-i18n="pt">Diagnóstico de desempenho e ajustes reversíveis para FiveM.</span><span data-i18n="en">Performance diagnostics and reversible adjustments for FiveM.</span></p>
+            <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">Aplicativo nativo, coletor, worker e back-end.</span><span data-i18n="en">Native app, collector, worker and back end.</span></p></div>
+            <ul class="tech-list"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul>
+            <a class="case-link" href="/projetos/fivem-optimizer"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-media media-copilot" href="/projetos/kyber-copilot" aria-label="Kyber Copilot"><img src="uploads/kyber-copilot.png" width="1910" height="1008" alt="Kyber Copilot" loading="lazy"></a>
+          <div class="project-copy">
+            <div class="project-type"><span class="project-category">SaaS</span><span class="private-status"><span data-i18n="pt">Em desenvolvimento</span><span data-i18n="en">In development</span></span></div>
+            <h3><a href="/projetos/kyber-copilot">Kyber Copilot</a></h3>
+            <p class="project-summary"><span data-i18n="pt">Plataforma de aprendizado e operação comercial de sites com IA.</span><span data-i18n="en">Learning and commercial workflow platform for AI-assisted websites.</span></p>
+            <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">Produto, arquitetura full stack e integração de IA.</span><span data-i18n="en">Product, full-stack architecture and AI integration.</span></p></div>
+            <div class="project-evidence"><small><span data-i18n="pt">Imagem com dados de demonstração</span><span data-i18n="en">Image uses demo data</span></small></div>
+            <ul class="tech-list"><li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li></ul>
+            <a class="case-link" href="/projetos/kyber-copilot"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a>
+          </div>
+        </article>
+      </div>
+      <article class="project-feature motion-feature">
+        <a class="project-media media-motion" href="/projetos/estudio-motion" aria-label="Estúdio Motion"><img src="uploads/estudio-motion.jpg" width="1920" height="1080" alt="Reel HyperFrames" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category"><span data-i18n="pt">Automação de mídia</span><span data-i18n="en">Media automation</span></span><span class="private-status"><span data-i18n="pt">Ferramenta interna</span><span data-i18n="en">Internal tool</span></span></div>
+          <h3><a href="/projetos/estudio-motion"><span data-i18n="pt">Estúdio Motion</span><span data-i18n="en">Motion Studio</span></a></h3>
+          <p class="project-summary"><span data-i18n="pt">Estúdio para produzir vídeos de motion graphics em código.</span><span data-i18n="en">Studio for code-driven motion graphics production.</span></p>
+          <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">CLI, painel desktop, fluxo de revisão e renderização.</span><span data-i18n="en">CLI, desktop dashboard, review and rendering workflow.</span></p></div>
+          <div class="project-evidence"><strong>15 s · 1080p · 60 fps</strong><small><span data-i18n="pt">Reel de exemplo em HyperFrames</span><span data-i18n="en">Example HyperFrames reel</span></small></div>
+          <ul class="tech-list"><li>JavaScript</li><li>C#</li><li>HyperFrames</li><li>FFmpeg</li></ul>
+          <a class="case-link" href="/projetos/estudio-motion"><span data-i18n="pt">Estudo de caso e vídeo</span><span data-i18n="en">Case study and video</span> ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="project-grid">
+      <article class="project-card">
+        <a class="project-media media-kyber" href="/projetos/kyber-crm" aria-label="Kyber CRM"><img src="uploads/kyber-crm.webp" width="1901" height="790" alt="Central do Kyber CRM com informações sensíveis ocultadas" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category"><span data-i18n="pt">Sistema interno · B2B</span><span data-i18n="en">Internal system · B2B</span></span><span class="project-state"><span data-i18n="pt">Em produção</span><span data-i18n="en">In production</span></span></div>
+          <h3><a href="/projetos/kyber-crm">Kyber CRM</a></h3>
+          <p class="project-summary"><span data-i18n="pt">CRM com agentes de IA para vendas, financeiro e suporte.</span><span data-i18n="en">CRM with AI agents for sales, finance and support.</span></p>
+          <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">Arquitetura, full stack e automação.</span><span data-i18n="en">Architecture, full stack and automation.</span></p></div>
+          <div class="project-evidence"><strong><span data-i18n="pt">99 ferramentas MCP</span><span data-i18n="en">99 MCP tools</span></strong><small><span data-i18n="pt">Registradas no código em 28/09/2026</span><span data-i18n="en">Registered in source on Sep 28, 2026</span></small></div><ul class="tech-list"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li><li>MCP</li></ul>
+          <a class="case-link" href="/projetos/kyber-crm"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <a class="project-media media-dictation" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer" aria-label="Codex Dictation"><img src="uploads/codex-dictation.png" width="460" height="540" alt="Codex Dictation" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category"><span data-i18n="pt">Código aberto · Desktop</span><span data-i18n="en">Open source · Desktop</span></span><span class="project-state"><span data-i18n="pt">Release v0.3.0</span><span data-i18n="en">Release v0.3.0</span></span></div>
+          <h3><a href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">Codex Dictation</a></h3>
+          <p class="project-summary"><span data-i18n="pt">Ditado por voz para Windows integrado ao Codex e T3 Code.</span><span data-i18n="en">Windows voice dictation companion for Codex and T3 Code.</span></p>
+          <div class="project-role"><strong><span data-i18n="pt">Minha contribuição</span><span data-i18n="en">My contribution</span></strong><p><span data-i18n="pt">Aplicativo experimental independente, interface e integração de voz.</span><span data-i18n="en">Independent experimental app, interface and voice integration.</span></p></div>
+          <div class="project-evidence"><strong><span data-i18n="pt">Versão portátil Windows</span><span data-i18n="en">Windows portable release</span></strong><a class="ci-link" href="https://github.com/PedroLLou/codex-dictation/actions/runs/37687353058" target="_blank" rel="noreferrer">CI ↗</a></div>
+          <ul class="tech-list"><li>Python</li><li>Rust</li><li>Windows</li></ul>
+          <div class="project-links"><a class="case-link" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">GitHub ↗</a><a class="secondary-link" href="https://github.com/PedroLLou/codex-dictation/releases/tag/v0.3.0" target="_blank" rel="noreferrer">Release ↗</a></div>
+        </div>
+      </article>
+    </div>
+    <article class="academic-project compact-project">
+      <a class="compact-preview" href="/projetos/brava" aria-label="Brava.gg"><img src="uploads/brava-dashboard.webp" width="950" height="488" alt="Dashboard Brava.gg em modo demonstração" loading="lazy"></a>
+      <div><p class="project-category"><span data-i18n="pt">Projeto em equipe · Games</span><span data-i18n="en">Team project · Games</span></p><h3>Brava.gg</h3><p><span data-i18n="pt">Painel web, API e integração FiveM. Imagem com dados de demonstração.</span><span data-i18n="en">Web dashboard, API and FiveM integration. Demo data in the image.</span></p><ul class="tech-list"><li>React</li><li>TypeScript</li><li>Lua</li><li>MariaDB</li></ul></div>
+      <a class="case-link" href="/projetos/brava"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a>
+    </article>
+    <article class="academic-project">
+      <div class="academic-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="8" width="34" height="32" rx="3"/><path d="M7 17h34M16 24l5 5-5 5m10 0h8"/></svg></div>
+      <div><p class="project-category"><span data-i18n="pt">Projeto acadêmico em equipe</span><span data-i18n="en">Academic team project</span></p><h3><span data-i18n="pt">Sistema de avaliação de competências</span><span data-i18n="en">Competency assessment system</span></h3><p><span data-i18n="pt">TCC: GitHub Flow, revisão de PRs e segurança na API.</span><span data-i18n="en">Capstone: GitHub Flow, PR reviews and API security.</span></p><ul class="tech-list"><li>NestJS</li><li>React</li><li>PostgreSQL</li></ul></div>
+      <a class="case-link" href="/projetos/tcc"><span data-i18n="pt">Estudo de caso</span><span data-i18n="en">Case study</span> ↗</a>
+    </article>
+    <div class="client-highlight"><div><p class="section-label"><span data-i18n="pt">Trabalho para empresas</span><span data-i18n="en">Client work</span></p><h3>Premium Construções</h3><p><span data-i18n="pt">Dashboard, bot de WhatsApp e leitura de notas fiscais com IA.</span><span data-i18n="en">Dashboard, WhatsApp bot and AI invoice reading.</span></p></div><a class="case-link" href="/projetos#clientes"><span data-i18n="pt">Ver entregas para empresas</span><span data-i18n="en">Explore client work</span> ↗</a></div>
+    <section id="codigo-aberto" class="repo-section" aria-labelledby="repo-heading">
+      <div class="section-heading"><h2 id="repo-heading"><span data-i18n="pt">Código aberto</span><span data-i18n="en">Open source</span></h2><a class="section-index" href="https://github.com/PedroLLou?tab=repositories" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+      <div class="repo-grid">
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind"><span data-i18n="pt">Engenharia de agentes</span><span data-i18n="en">Agent engineering</span></span><a class="repo-arrow" href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer" aria-label="agent-handoff — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer">agent-handoff</a></h3>
+          <p><span data-i18n="pt">CLI para transferência de contexto entre agentes, com evidências, validação e controle de validade temporal.</span><span data-i18n="en">CLI for agent handoffs, with evidence, validation and freshness checks.</span></p>
+          <div class="repo-meta"><span>Node.js</span><span>JSON Schema</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/agent-handoff/actions/runs/42252522115" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind"><span data-i18n="pt">Back-end / Pagamentos</span><span data-i18n="en">Back end / Payments</span></span><a class="repo-arrow" href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer" aria-label="asaas-webhook-kit — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer">asaas-webhook-kit</a></h3>
+          <p><span data-i18n="pt">Toolkit de webhooks de pagamento com persistência, idempotência e retentativas.</span><span data-i18n="en">Payment webhook toolkit with persistence, idempotency and retries.</span></p>
+          <div class="repo-meta"><span>Node.js</span><span>SQLite</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/asaas-webhook-kit/actions/runs/42252513488" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind"><span data-i18n="pt">Ferramentas / Dados</span><span data-i18n="en">Tools / Data</span></span><a class="repo-arrow" href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer" aria-label="numeros-ptbr — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer">numeros-ptbr</a></h3>
+          <p><span data-i18n="pt">Linter de números em português que compara textos, legendas e transcrições com fatos registrados.</span><span data-i18n="en">Portuguese numeric-reference linter for text, subtitles and transcripts against recorded facts.</span></p>
+          <div class="repo-meta"><span>Node.js</span><span>CLI</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/numeros-ptbr/actions/runs/42256061228" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+      </div>
+    </section>
+  </section>
+  <section class="career-section" id="experiencia">
+    <div class="site-wrap">
+      <div class="section-heading"><h2><span data-i18n="pt">Experiência</span><span data-i18n="en">Experience</span></h2></div>
+      <div class="career-grid">
+        <div class="career-timeline">
+          <article><time><span data-i18n="pt">Mar 2026 — atual</span><span data-i18n="en">Mar 2026 — present</span></time><div><h3>Kyber Tech <a href="https://somoskyber.com.br" target="_blank" rel="noreferrer" aria-label="Kyber Tech">↗</a></h3><p class="career-role"><span data-i18n="pt">Fundador e desenvolvedor full stack</span><span data-i18n="en">Founder and full-stack developer</span></p><p><span data-i18n="pt">Produtos próprios, sites e sistemas para empresas.</span><span data-i18n="en">Independent products, websites and business systems.</span></p></div></article>
+          <article><time><span data-i18n="pt">Ago 2025 — Jul 2026</span><span data-i18n="en">Aug 2025 — Jul 2026</span></time><div><h3>Premium Construções</h3><p class="career-role"><span data-i18n="pt">Desenvolvedor de sistemas internos</span><span data-i18n="en">Internal systems developer</span></p><p><span data-i18n="pt">Dashboard, IA para notas fiscais e automação.</span><span data-i18n="en">Dashboard, AI invoice reading and automation.</span></p></div></article>
+          <article><time><span data-i18n="pt">Jun 2023 — Jan 2026</span><span data-i18n="en">Jun 2023 — Jan 2026</span></time><div><h3>Freelance</h3><p class="career-role"><span data-i18n="pt">Desenvolvimento FiveM e integrações</span><span data-i18n="en">FiveM development and integrations</span></p><p><span data-i18n="pt">Scripts e integrações para comunidades de roleplay.</span><span data-i18n="en">Scripts and integrations for roleplay communities.</span></p></div></article>
+          <article><time><span data-i18n="pt">2021 — atual</span><span data-i18n="en">2021 — present</span></time><div><h3>Sal da Terra</h3><p class="career-role"><span data-i18n="pt">Transmissão e suporte técnico · Voluntariado</span><span data-i18n="en">Broadcasting and technical support · Volunteer</span></p><p><span data-i18n="pt">Transmissões, redes e treinamento.</span><span data-i18n="en">Broadcasting, networks and training.</span></p></div></article>
+        </div>
+        <aside class="education-panel">
+          <p class="section-label"><span data-i18n="pt">Formação acadêmica</span><span data-i18n="en">Education</span></p>
+          <h3><span data-i18n="pt">Ciência da Computação</span><span data-i18n="en">Computer Science</span></h3><p>PUC Goiás<br>2022 — 2027</p>
+          <hr><p class="section-label"><span data-i18n="pt">Idiomas</span><span data-i18n="en">Languages</span></p>
+          <dl class="language-list"><div><dt><span data-i18n="pt">Português</span><span data-i18n="en">Portuguese</span></dt><dd><span data-i18n="pt">Nativo</span><span data-i18n="en">Native</span></dd></div><div><dt><span data-i18n="pt">Inglês</span><span data-i18n="en">English</span></dt><dd><span data-i18n="pt">Avançado</span><span data-i18n="en">Advanced</span></dd></div><div><dt><span data-i18n="pt">Espanhol</span><span data-i18n="en">Spanish</span></dt><dd><span data-i18n="pt">Intermediário</span><span data-i18n="en">Intermediate</span></dd></div></dl>
+        </aside>
       </div>
     </div>
-  </header>
-
-  <!-- ========================= STICKY NAV ========================= -->
-  <nav class="pillnav" id="pillnav" aria-label="Seções">
-    <a class="pillnav__home" href="#top">PL</a>
-    <a href="#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en" lang="en">About</span></a>
-    <a href="#projetos"><span data-i18n="pt">Projetos</span><span data-i18n="en" lang="en">Projects</span></a>
-    <a class="pillnav__opt" href="/notas"><span data-i18n="pt">Notas</span><span data-i18n="en" lang="en">Notes</span></a>
-    <a class="pillnav__opt" href="#experiencia"><span data-i18n="pt">Experiência</span><span data-i18n="en" lang="en">Experience</span></a>
-    <a class="pillnav__cta" href="#contato"><span data-i18n="pt">Contato</span><span data-i18n="en" lang="en">Contact</span></a>
-  </nav>
-
-<!--experience:start--><div id="experience-root"></div><!--experience:end-->
-
-</div>
-
-<script src="assets/main.js" defer></script>
-<script src="assets/experimental.js" defer></script>
-<noscript><style>.portfolio .p-skill-detail[hidden]{display:block!important}.portfolio .p-skill-toggle{display:none}</style></noscript>
-<script type="module" src="assets/experience/app.js?v=recruiters-1"></script>
+  </section>
+  <section class="site-wrap skills-section" id="competencias">
+    <div class="section-heading"><h2><span data-i18n="pt">Competências</span><span data-i18n="en">Skills</span></h2></div>
+    <div class="skills-grid">
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 12h26m-16 4-4 4 4 4m6-8 4 4-4 4"/></svg></div><h3>Front-end</h3><ul class="tech-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>CSS</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 6 22 6 22 0V7M5 16c0 6 22 6 22 0"/></svg></div><h3><span data-i18n="pt">Back-end e dados</span><span data-i18n="en">Back end and data</span></h3><ul class="tech-list"><li>Node.js</li><li>PostgreSQL</li><li>Prisma</li><li>Supabase</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="5"/><circle cx="5" cy="5" r="3"/><circle cx="27" cy="5" r="3"/><circle cx="5" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><path d="m7 7 5 5m8 8 5 5m0-18-5 5m-8 8-5 5"/></svg></div><h3><span data-i18n="pt">IA e automação</span><span data-i18n="en">AI and automation</span></h3><ul class="tech-list"><li>OpenAI</li><li>Anthropic</li><li>RAG</li><li>MCP</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m16 3 11 5v10c0 5-5 9-11 11C10 27 5 23 5 18V8z"/><path d="m11 16 3 3 7-7"/></svg></div><h3><span data-i18n="pt">Qualidade e entrega</span><span data-i18n="en">Quality and delivery</span></h3><ul class="tech-list"><li>Git</li><li>Vitest</li><li>Playwright</li><li>CI/CD</li></ul></article>
+    </div>
+    <div class="open-note"><h3><span data-i18n="pt">Código e notas</span><span data-i18n="en">Code and notes</span></h3><a href="/notas" class="secondary-link"><span data-i18n="pt">Notas técnicas</span><span data-i18n="en">Technical notes</span> ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer" class="case-link">GitHub ↗</a></div>
+  </section>
+  <section id="contato" class="contact-section">
+    <div class="site-wrap contact-grid">
+      <div><h2><span data-i18n="pt">Vamos conversar?</span><span data-i18n="en">Let's talk.</span></h2></div>
+      <div class="contact-links"><a class="email-link" href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com <span aria-hidden="true">↗</span></a><div><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="site-wrap"><span>© 2026 Pedro Lourençoni Lima</span><a href="#top"><span data-i18n="pt">Voltar ao topo</span><span data-i18n="en">Back to top</span> ↑</a></div></footer>
+<script defer src="assets/vendor/lenis-1.3.26.min.js"></script>
+<script defer src="assets/professional-motion.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FiveM Optimizer · Estudo de caso · Pedro Lourençoni Lima</title>
+<meta name="description" content="Aplicativo Windows para medir desempenho no FiveM e comparar ajustes reversíveis." />
+<meta name="author" content="Pedro Lourençoni Lima" />
+<meta name="theme-color" content="#14243a" />
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Pedro Lourençoni Lima" />
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<meta property="og:title" content="FiveM Optimizer · Estudo de caso · Pedro Lourençoni Lima" />
+<meta property="og:description" content="Aplicativo Windows para medir desempenho no FiveM e comparar ajustes reversíveis." />
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/fivem-optimizer.png" />
+<meta property="og:image:alt" content="FiveM Optimizer" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="../assets/fonts.css" />
+<link rel="stylesheet" href="../assets/styles.css" />
+<link rel="stylesheet" href="../assets/cinematic.css" />
+<link rel="stylesheet" href="../assets/casebook.css?v=professional-5" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://www.pedrolou.dev/projetos/fivem-optimizer#artigo",
+  "headline": "FiveM Optimizer · Estudo de caso",
+  "description": "Aplicativo Windows para medir desempenho no FiveM e comparar ajustes reversíveis.",
+  "url": "https://www.pedrolou.dev/projetos/fivem-optimizer",
+  "image": "https://www.pedrolou.dev/uploads/fivem-optimizer.png",
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.pedrolou.dev/#pedro",
+    "name": "Pedro Lourençoni Lima"
+  },
+  "keywords": "C# / WPF, Rust, Node.js, SQLite"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#resumo">Pular para o conteúdo</a>
+<div class="page page--doc page--new-case">
+<header class="doc__top shell">
+<div class="doc__nav"><a class="doc__back" href="/#projetos"><span aria-hidden="true">←</span>Portfólio</a><div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/projetos/fivem-optimizer" aria-current="true">PT</a>
+        <a class="langswitch__btn" href="/en/projetos/fivem-optimizer">EN</a></div></div>
+<figure class="case-cover"><img src="../uploads/fivem-optimizer.png" alt="FiveM Optimizer" width="1750" height="1010" fetchpriority="high" /><figcaption>Captura real de desenvolvimento · 18/11/2026</figcaption></figure>
+<h1 class="doc__title">FiveM Optimizer</h1>
+<p class="doc__lede">Aplicativo Windows para medir desempenho no FiveM e comparar ajustes reversíveis.</p>
+<dl class="doc__meta"><div><dt>Papel</dt><dd>Produto, interface e engenharia de sistemas</dd></div>
+<div><dt>Contexto</dt><dd>Aplicativo Windows e back-end</dd></div>
+<div><dt>Situação</dt><dd>Beta privada em preparação</dd></div>
+<div><dt>Repositório</dt><dd>Privado</dd></div></dl>
+</header>
+<main>
+<section id="resumo" class="section shell"><div class="head"><h2 class="head__title">Visão geral</h2><ul class="case-tech"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul></div><dl class="glance"><div><dt>Problema</dt><dd>FPS médio não explica sozinho as travadas; ajustes de desempenho precisam ser medidos e reversíveis.</dd></div>
+<div><dt>Solução</dt><dd>Aplicativo nativo que reúne diagnóstico, captura de desempenho, comparação e revisão dos ajustes em um só fluxo.</dd></div>
+<div><dt>Minha contribuição</dt><dd>Desenvolvimento do aplicativo, integração do coletor e worker, fluxo de restauração, back-end de conta e testes.</dd></div>
+<div><dt>Validação</dt><dd>Captura exercitada no jogo real e aplicação/restauração verificadas em ambiente de desenvolvimento em 18/11/2026.</dd></div></dl></section>
+<section id="fluxo" class="section shell case-wide"><div class="head"><h2 class="head__title">Como funciona</h2></div><ol class="case-flow"><li><span class="case-step" aria-hidden="true">1</span><h3>Verificar</h3><p>Diagnóstico local e captura de tempos entre quadros.</p></li>
+<li><span class="case-step" aria-hidden="true">2</span><h3>Preparar</h3><p>Prévia, confirmação e preservação do estado anterior.</p></li>
+<li><span class="case-step" aria-hidden="true">3</span><h3>Comparar</h3><p>Histórico, FPS e quadros demorados; opção de restaurar.</p></li></ol></section>
+<section id="engenharia" class="section shell"><div class="head"><h2 class="head__title">Decisões de engenharia</h2></div><div class="case-decisions"><article><h3>Interface e coleta independentes</h3><p>A captura continua mesmo quando a janela é fechada, mantendo o histórico para análise posterior.</p></article>
+<article><h3>Mudanças reversíveis</h3><p>Os ajustes passam por revisão e podem ser desfeitos. O fluxo de recuperação não depende de conexão com o serviço.</p></article>
+<article><h3>Comparação com evidência</h3><p>Tempos entre quadros e quadros demorados complementam o FPS médio, sem atribuir causalidade a uma única medição.</p></article></div></section>
+<section class="section shell case-wide"><div class="head"><h2 class="head__title">Exemplo de medição</h2></div><figure class="case-evidence-figure"><img src="../uploads/fivem-optimizer-test.png" width="886" height="643" loading="lazy" alt="FiveM Optimizer — teste" /><figcaption>Teste da interface; a própria captura indica que não é uma partida de FiveM.</figcaption></figure></section>
+<section id="estado" class="section shell"><div class="head"><h2 class="head__title">Estado e limites</h2></div><div class="doc__body"><p class="doc__caveat">A beta ainda precisa de validação integrada de distribuição e uso. Os testes de reversão não comprovam aumento de FPS ou redução de travadas em cenários reais.</p></div></section>
+</main>
+<section class="doc__end shell"><p class="doc__endnote">Veja os outros projetos</p><div class="doc__endcta"><a class="btn btn--solid" href="/projetos">Todos os projetos ↗</a><a class="btn btn--ghost" href="/#contato">Contato</a></div></section>
+</div>
+</body>
+</html>

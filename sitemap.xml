@@ -50,6 +50,54 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.pedrolou.dev/projetos/fivem-optimizer</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pedrolou.dev/en/projetos/fivem-optimizer</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pedrolou.dev/projetos/kyber-copilot</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-copilot" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pedrolou.dev/en/projetos/kyber-copilot</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-copilot" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pedrolou.dev/projetos/estudio-motion</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/estudio-motion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/estudio-motion" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/estudio-motion" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pedrolou.dev/en/projetos/estudio-motion</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/estudio-motion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/estudio-motion" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/estudio-motion" />
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.pedrolou.dev/projetos/kyber-crm</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-crm" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />

@@ -19,6 +19,9 @@ $paginas = @(
   @{ src = "src\index.html";               pt = "index.html";               en = "en\index.html";               rota = "";                        prof = 0 },
   @{ src = "src\projetos\index.html";      pt = "projetos\index.html";      en = "en\projetos\index.html";      rota = "projetos";                prof = 1 },
   @{ src = "src\projetos\didata.html";     pt = "projetos\didata.html";     en = "en\projetos\didata.html";     rota = "projetos/didata";         prof = 1 },
+  @{ src = "src\projetos\fivem-optimizer.html"; pt = "projetos\fivem-optimizer.html"; en = "en\projetos\fivem-optimizer.html"; rota = "projetos/fivem-optimizer"; prof = 1 },
+  @{ src = "src\projetos\kyber-copilot.html"; pt = "projetos\kyber-copilot.html"; en = "en\projetos\kyber-copilot.html"; rota = "projetos/kyber-copilot"; prof = 1 },
+  @{ src = "src\projetos\estudio-motion.html"; pt = "projetos\estudio-motion.html"; en = "en\projetos\estudio-motion.html"; rota = "projetos/estudio-motion"; prof = 1 },
   @{ src = "src\projetos\kyber-crm.html";  pt = "projetos\kyber-crm.html";  en = "en\projetos\kyber-crm.html";  rota = "projetos/kyber-crm";      prof = 1 },
   @{ src = "src\projetos\brava.html";      pt = "projetos\brava.html";      en = "en\projetos\brava.html";      rota = "projetos/brava";          prof = 1 },
   @{ src = "src\projetos\tcc.html";        pt = "projetos\tcc.html";        en = "en\projetos\tcc.html";        rota = "projetos/tcc";            prof = 1 },
@@ -260,6 +263,4 @@ foreach ($p in $paginas) {
 ""
 "geradas: $total paginas, mais o sitemap com $($paginas.Count * 2) urls"
 
-# Render the React experience into both generated home pages.
-& node (Join-Path $PSScriptRoot "build-experience.mjs")
-if ($LASTEXITCODE -ne 0) { throw "Experience build failed" }
+# The professional redesign is static HTML. No client-side experience bundle is required.

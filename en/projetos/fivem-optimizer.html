@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FiveM Optimizer · Case study · Pedro Lourençoni Lima</title>
+<meta name="description" content="Windows app for FiveM performance measurement and comparison of reversible adjustments." />
+<meta name="author" content="Pedro Lourençoni Lima" />
+<meta name="theme-color" content="#14243a" />
+<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Pedro Lourençoni Lima" />
+<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
+<meta property="og:title" content="FiveM Optimizer · Case study · Pedro Lourençoni Lima" />
+<meta property="og:description" content="Windows app for FiveM performance measurement and comparison of reversible adjustments." />
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/fivem-optimizer.png" />
+<meta property="og:image:alt" content="FiveM Optimizer" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="../../assets/fonts.css" />
+<link rel="stylesheet" href="../../assets/styles.css" />
+<link rel="stylesheet" href="../../assets/cinematic.css" />
+<link rel="stylesheet" href="../../assets/casebook.css?v=professional-5" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://www.pedrolou.dev/en/projetos/fivem-optimizer#artigo",
+  "headline": "FiveM Optimizer · Case study",
+  "description": "Windows app for FiveM performance measurement and comparison of reversible adjustments.",
+  "url": "https://www.pedrolou.dev/en/projetos/fivem-optimizer",
+  "image": "https://www.pedrolou.dev/uploads/fivem-optimizer.png",
+  "inLanguage": "en",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.pedrolou.dev/en#pedro",
+    "name": "Pedro Lourençoni Lima"
+  },
+  "keywords": "C# / WPF, Rust, Node.js, SQLite"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#resumo">Skip to content</a>
+<div class="page page--doc page--new-case">
+<header class="doc__top shell">
+<div class="doc__nav"><a class="doc__back" href="/en/#projetos"><span aria-hidden="true">←</span>Portfolio</a><div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/projetos/fivem-optimizer">PT</a>
+        <a class="langswitch__btn" href="/en/projetos/fivem-optimizer" aria-current="true">EN</a></div></div>
+<figure class="case-cover"><img src="../../uploads/fivem-optimizer.png" alt="FiveM Optimizer" width="1750" height="1010" fetchpriority="high" /><figcaption>Actual development screenshot · Nov 18, 2026</figcaption></figure>
+<h1 class="doc__title">FiveM Optimizer</h1>
+<p class="doc__lede">Windows app for FiveM performance measurement and comparison of reversible adjustments.</p>
+<dl class="doc__meta"><div><dt>Role</dt><dd>Product, interface and systems engineering</dd></div>
+<div><dt>Context</dt><dd>Windows app and back end</dd></div>
+<div><dt>Status</dt><dd>Private beta in preparation</dd></div>
+<div><dt>Repository</dt><dd>Private</dd></div></dl>
+</header>
+<main>
+<section id="resumo" class="section shell"><div class="head"><h2 class="head__title">Overview</h2><ul class="case-tech"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul></div><dl class="glance"><div><dt>Problem</dt><dd>Average FPS alone does not explain stutters; performance changes need measurement and reversibility.</dd></div>
+<div><dt>Solution</dt><dd>A native app combining diagnostics, performance capture, comparison and adjustment review in one workflow.</dd></div>
+<div><dt>My contribution</dt><dd>App development, collector and worker integration, restoration workflow, account back end and testing.</dd></div>
+<div><dt>Validation</dt><dd>Capture exercised in the real game and apply/restore verified in a development environment on Nov 18, 2026.</dd></div></dl></section>
+<section id="fluxo" class="section shell case-wide"><div class="head"><h2 class="head__title">How it works</h2></div><ol class="case-flow"><li><span class="case-step" aria-hidden="true">1</span><h3>Check</h3><p>Local diagnosis and frame timing capture.</p></li>
+<li><span class="case-step" aria-hidden="true">2</span><h3>Prepare</h3><p>Preview, confirmation and preservation of the previous state.</p></li>
+<li><span class="case-step" aria-hidden="true">3</span><h3>Compare</h3><p>History, FPS and slow frames; restoration option.</p></li></ol></section>
+<section id="engenharia" class="section shell"><div class="head"><h2 class="head__title">Engineering decisions</h2></div><div class="case-decisions"><article><h3>Independent UI and capture</h3><p>Capture continues even when the window is closed, retaining history for later analysis.</p></article>
+<article><h3>Reversible changes</h3><p>Adjustments are reviewed and can be undone. The recovery workflow does not depend on a service connection.</p></article>
+<article><h3>Evidence-based comparison</h3><p>Frame timings and slow frames complement average FPS without attributing causality to a single measurement.</p></article></div></section>
+<section class="section shell case-wide"><div class="head"><h2 class="head__title">Measurement example</h2></div><figure class="case-evidence-figure"><img src="../../uploads/fivem-optimizer-test.png" width="886" height="643" loading="lazy" alt="FiveM Optimizer — teste" /><figcaption>UI test; the capture explicitly indicates that it is not a FiveM game session.</figcaption></figure></section>
+<section id="estado" class="section shell"><div class="head"><h2 class="head__title">Status and limitations</h2></div><div class="doc__body"><p class="doc__caveat">The beta still requires integrated distribution and usage validation. Restoration tests do not demonstrate FPS gains or reduced stutter in real scenarios.</p></div></section>
+</main>
+<section class="doc__end shell"><p class="doc__endnote">Explore other projects</p><div class="doc__endcta"><a class="btn btn--solid" href="/en/projetos">All projects ↗</a><a class="btn btn--ghost" href="/en/#contato">Contact</a></div></section>
+</div>
+</body>
+</html>

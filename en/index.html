@@ -7,7 +7,7 @@
 <meta name="description" content="Pedro Lourençoni Lima, full-stack developer. Web products, applied AI, MCP-based agents and automation, with case studies, resume and contact details." />
 <meta name="author" content="Pedro Lourençoni Lima" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
+<meta name="theme-color" content="#14243a" />
 <link rel="canonical" href="https://www.pedrolou.dev/en" />
 <link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/" />
 <link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en" />
@@ -29,13 +29,7 @@
 
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="preload" as="image" href="../uploads/hero-nova.jpeg" />
 <link rel="stylesheet" href="../assets/fonts.css" />
-<link rel="stylesheet" href="../assets/styles.css" />
-<link rel="stylesheet" href="../assets/cinematic.css" />
-<link rel="stylesheet" href="../assets/experimental.css?v=hero-position-4" />
-<link rel="stylesheet" href="../assets/vendor/lenis-1.3.26.css" />
-<link rel="stylesheet" href="../assets/experience/app.css?v=recruiters-1" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,6 +115,12 @@
             "@id": "https://www.pedrolou.dev/en/projetos/didata#artigo"
           },
           {
+            "@id": "https://www.pedrolou.dev/en/projetos/fivem-optimizer#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/en/projetos/kyber-copilot#artigo"
+          },{
+            "@id": "https://www.pedrolou.dev/en/projetos/estudio-motion#artigo"
+          },{
             "@id": "https://www.pedrolou.dev/en/projetos/kyber-crm#artigo"
           },
           {
@@ -132,59 +132,196 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="../assets/vendor/lenis-1.3.26.css" />
+<link rel="stylesheet" href="../assets/professional.css?v=professional-6" />
 </head>
-<body>
-<a class="skip-link" href="#sobre">
-  Skip to content
-</a>
-
-<div class="page experimental-home">
-
-  <!-- ============================ HERO ============================ -->
-  <header id="top" class="hero hero--experimental">
-    <canvas class="hero-surface" aria-hidden="true" data-image="/uploads/hero-nova.jpeg"></canvas>
-    <div class="hero-title-window" aria-hidden="true"><div class="hero-art">PEDRO</div></div>
-    <div class="hero__bar">
-      <a class="hero__brand" href="#top" aria-label="Pedro Lourençoni Lima">pl<span>•</span></a>
-      <nav class="hero__links" aria-label="Primary">
-        <a href="#projetos">Projects</a>
-        <a href="#sobre">About</a>
-        <a href="#contato">Contact</a>
-      </nav>
-      <div class="hero-tools">
-        <div class="langswitch" role="group" aria-label="Idioma / Language">
-          <a class="langswitch__btn" href="/">PT</a>
-        <a class="langswitch__btn" href="/en" aria-current="true">EN</a>
+<body class="professional-home" id="top">
+<a class="skip-link" href="#sobre">Skip to content</a>
+<header class="site-header">
+  <div class="site-wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Pedro Lourençoni Lima"><span class="brand-mark">pl.</span><span>Pedro Lourençoni</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#projetos">Projects</a>
+      <a href="#experiencia">Experience</a>
+      <a href="#competencias">Skills</a>
+      <a href="#contato">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/">PT</a>
+        <a class="langswitch__btn" href="/en" aria-current="true">EN</a></div>
+      <a class="nav-cv" id="cv-link" href="../uploads/curriculo-en.pdf" download>Resume <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="sobre" class="intro">
+    <div class="site-wrap intro-grid">
+      <div class="intro-copy">
+        <h1><span class="given-name">Pedro</span> <span class="family-name">Lourençoni Lima<span class="name-dot">.</span></span></h1>
+        <p class="intro-position">Full-stack developer.</p>
+        <p class="intro-description">Digital products, applied AI and automation.</p>
+        <div class="intro-actions">
+          <a class="button button-primary" href="#projetos">View projects<span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#contato">Contact</a>
         </div>
+        <div class="intro-social"><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a><span>Goiânia, Brazil</span></div>
+      </div>
+      <div class="portrait-panel">
+        <img src="../uploads/pedro.webp" width="640" height="636" alt="Pedro Lourençoni Lima" fetchpriority="high">
+        <div class="portrait-corner" aria-hidden="true"><span>pl.</span></div>
       </div>
     </div>
-    <div class="hero__body">
-      <h1 class="hero__name"><span class="sr-only">Pedro </span>Lourençoni Lima</h1>
-      <p class="hero__tagline">Full-stack development.<br>Web applications, integrations and applied AI.</p>
-      <div class="hero__cta">
-        <a class="btn btn--solid" href="#experiencia">View experience<span aria-hidden="true">↗</span></a>
-        <a class="hero-cv" id="cv-link" href="../uploads/curriculo-en.pdf" download>Resume<span aria-hidden="true">↓</span></a>
+  </section>
+  <section id="projetos" class="site-wrap work-section">
+    <div class="section-heading"><h2>Projects</h2><a class="section-index" href="/en/projetos">All projects <span aria-hidden="true">↗</span></a></div>
+    <article class="project-feature">
+      <a class="project-media media-didata" href="/en/projetos/didata" aria-label="Didata"><img src="../uploads/didata.webp" alt="Página do Didata" width="1080" height="676" loading="lazy"></a>
+      <div class="project-copy">
+        <div class="project-type"><span class="project-category">Independent product · EdTech</span><span class="project-state">In production</span></div>
+        <h3><a href="/en/projetos/didata">Didata</a></h3>
+        <p class="project-summary">SaaS for teachers: teaching materials and exam transcription.</p>
+        <div class="project-role"><strong>My contribution</strong><p>Product and full-stack development.</p></div>
+        <div class="project-evidence"><strong>2,837 passing tests</strong><small>CI run on Sep 28, 2026</small></div><ul class="tech-list"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>RAG</li></ul>
+        <div class="project-links"><a class="case-link" href="/en/projetos/didata">Case study ↗</a><a class="secondary-link" href="https://usedidata.com.br" target="_blank" rel="noreferrer">Visit product ↗</a></div>
+      </div>
+    </article>
+    <div class="featured-development" id="em-desenvolvimento">
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-media media-fivem" href="/en/projetos/fivem-optimizer" aria-label="FiveM Optimizer"><img src="../uploads/fivem-optimizer.png" width="1750" height="1010" alt="FiveM Optimizer" loading="lazy"></a>
+          <div class="project-copy">
+            <div class="project-type"><span class="project-category">Independent product · Desktop</span><span class="private-status">Beta in preparation</span></div>
+            <h3><a href="/en/projetos/fivem-optimizer">FiveM Optimizer</a></h3>
+            <p class="project-summary">Performance diagnostics and reversible adjustments for FiveM.</p>
+            <div class="project-role"><strong>My contribution</strong><p>Native app, collector, worker and back end.</p></div>
+            <ul class="tech-list"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul>
+            <a class="case-link" href="/en/projetos/fivem-optimizer">Case study ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-media media-copilot" href="/en/projetos/kyber-copilot" aria-label="Kyber Copilot"><img src="../uploads/kyber-copilot.png" width="1910" height="1008" alt="Kyber Copilot" loading="lazy"></a>
+          <div class="project-copy">
+            <div class="project-type"><span class="project-category">SaaS</span><span class="private-status">In development</span></div>
+            <h3><a href="/en/projetos/kyber-copilot">Kyber Copilot</a></h3>
+            <p class="project-summary">Learning and commercial workflow platform for AI-assisted websites.</p>
+            <div class="project-role"><strong>My contribution</strong><p>Product, full-stack architecture and AI integration.</p></div>
+            <div class="project-evidence"><small>Image uses demo data</small></div>
+            <ul class="tech-list"><li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li></ul>
+            <a class="case-link" href="/en/projetos/kyber-copilot">Case study ↗</a>
+          </div>
+        </article>
+      </div>
+      <article class="project-feature motion-feature">
+        <a class="project-media media-motion" href="/en/projetos/estudio-motion" aria-label="Estúdio Motion"><img src="../uploads/estudio-motion.jpg" width="1920" height="1080" alt="Reel HyperFrames" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category">Media automation</span><span class="private-status">Internal tool</span></div>
+          <h3><a href="/en/projetos/estudio-motion">Motion Studio</a></h3>
+          <p class="project-summary">Studio for code-driven motion graphics production.</p>
+          <div class="project-role"><strong>My contribution</strong><p>CLI, desktop dashboard, review and rendering workflow.</p></div>
+          <div class="project-evidence"><strong>15 s · 1080p · 60 fps</strong><small>Example HyperFrames reel</small></div>
+          <ul class="tech-list"><li>JavaScript</li><li>C#</li><li>HyperFrames</li><li>FFmpeg</li></ul>
+          <a class="case-link" href="/en/projetos/estudio-motion">Case study and video ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="project-grid">
+      <article class="project-card">
+        <a class="project-media media-kyber" href="/en/projetos/kyber-crm" aria-label="Kyber CRM"><img src="../uploads/kyber-crm.webp" width="1901" height="790" alt="Central do Kyber CRM com informações sensíveis ocultadas" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category">Internal system · B2B</span><span class="project-state">In production</span></div>
+          <h3><a href="/en/projetos/kyber-crm">Kyber CRM</a></h3>
+          <p class="project-summary">CRM with AI agents for sales, finance and support.</p>
+          <div class="project-role"><strong>My contribution</strong><p>Architecture, full stack and automation.</p></div>
+          <div class="project-evidence"><strong>99 MCP tools</strong><small>Registered in source on Sep 28, 2026</small></div><ul class="tech-list"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li><li>MCP</li></ul>
+          <a class="case-link" href="/en/projetos/kyber-crm">Case study ↗</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <a class="project-media media-dictation" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer" aria-label="Codex Dictation"><img src="../uploads/codex-dictation.png" width="460" height="540" alt="Codex Dictation" loading="lazy"></a>
+        <div class="project-copy">
+          <div class="project-type"><span class="project-category">Open source · Desktop</span><span class="project-state">Release v0.3.0</span></div>
+          <h3><a href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">Codex Dictation</a></h3>
+          <p class="project-summary">Windows voice dictation companion for Codex and T3 Code.</p>
+          <div class="project-role"><strong>My contribution</strong><p>Independent experimental app, interface and voice integration.</p></div>
+          <div class="project-evidence"><strong>Windows portable release</strong><a class="ci-link" href="https://github.com/PedroLLou/codex-dictation/actions/runs/37687353058" target="_blank" rel="noreferrer">CI ↗</a></div>
+          <ul class="tech-list"><li>Python</li><li>Rust</li><li>Windows</li></ul>
+          <div class="project-links"><a class="case-link" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">GitHub ↗</a><a class="secondary-link" href="https://github.com/PedroLLou/codex-dictation/releases/tag/v0.3.0" target="_blank" rel="noreferrer">Release ↗</a></div>
+        </div>
+      </article>
+    </div>
+    <article class="academic-project compact-project">
+      <a class="compact-preview" href="/en/projetos/brava" aria-label="Brava.gg"><img src="../uploads/brava-dashboard.webp" width="950" height="488" alt="Dashboard Brava.gg em modo demonstração" loading="lazy"></a>
+      <div><p class="project-category">Team project · Games</p><h3>Brava.gg</h3><p>Web dashboard, API and FiveM integration. Demo data in the image.</p><ul class="tech-list"><li>React</li><li>TypeScript</li><li>Lua</li><li>MariaDB</li></ul></div>
+      <a class="case-link" href="/en/projetos/brava">Case study ↗</a>
+    </article>
+    <article class="academic-project">
+      <div class="academic-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="8" width="34" height="32" rx="3"/><path d="M7 17h34M16 24l5 5-5 5m10 0h8"/></svg></div>
+      <div><p class="project-category">Academic team project</p><h3>Competency assessment system</h3><p>Capstone: GitHub Flow, PR reviews and API security.</p><ul class="tech-list"><li>NestJS</li><li>React</li><li>PostgreSQL</li></ul></div>
+      <a class="case-link" href="/en/projetos/tcc">Case study ↗</a>
+    </article>
+    <div class="client-highlight"><div><p class="section-label">Client work</p><h3>Premium Construções</h3><p>Dashboard, WhatsApp bot and AI invoice reading.</p></div><a class="case-link" href="/en/projetos#clientes">Explore client work ↗</a></div>
+    <section id="codigo-aberto" class="repo-section" aria-labelledby="repo-heading">
+      <div class="section-heading"><h2 id="repo-heading">Open source</h2><a class="section-index" href="https://github.com/PedroLLou?tab=repositories" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+      <div class="repo-grid">
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind">Agent engineering</span><a class="repo-arrow" href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer" aria-label="agent-handoff — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer">agent-handoff</a></h3>
+          <p>CLI for agent handoffs, with evidence, validation and freshness checks.</p>
+          <div class="repo-meta"><span>Node.js</span><span>JSON Schema</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/agent-handoff/actions/runs/42252522115" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind">Back end / Payments</span><a class="repo-arrow" href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer" aria-label="asaas-webhook-kit — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer">asaas-webhook-kit</a></h3>
+          <p>Payment webhook toolkit with persistence, idempotency and retries.</p>
+          <div class="repo-meta"><span>Node.js</span><span>SQLite</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/asaas-webhook-kit/actions/runs/42252513488" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+        <article class="repo-card">
+          <div class="repo-top"><span class="repo-kind">Tools / Data</span><a class="repo-arrow" href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer" aria-label="numeros-ptbr — GitHub">↗</a></div>
+          <h3><a href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer">numeros-ptbr</a></h3>
+          <p>Portuguese numeric-reference linter for text, subtitles and transcripts against recorded facts.</p>
+          <div class="repo-meta"><span>Node.js</span><span>CLI</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/numeros-ptbr/actions/runs/42256061228" target="_blank" rel="noreferrer">CI ↗</a></div>
+        </article>
+      </div>
+    </section>
+  </section>
+  <section class="career-section" id="experiencia">
+    <div class="site-wrap">
+      <div class="section-heading"><h2>Experience</h2></div>
+      <div class="career-grid">
+        <div class="career-timeline">
+          <article><time>Mar 2026 — present</time><div><h3>Kyber Tech <a href="https://somoskyber.com.br" target="_blank" rel="noreferrer" aria-label="Kyber Tech">↗</a></h3><p class="career-role">Founder and full-stack developer</p><p>Independent products, websites and business systems.</p></div></article>
+          <article><time>Aug 2025 — Jul 2026</time><div><h3>Premium Construções</h3><p class="career-role">Internal systems developer</p><p>Dashboard, AI invoice reading and automation.</p></div></article>
+          <article><time>Jun 2023 — Jan 2026</time><div><h3>Freelance</h3><p class="career-role">FiveM development and integrations</p><p>Scripts and integrations for roleplay communities.</p></div></article>
+          <article><time>2021 — present</time><div><h3>Sal da Terra</h3><p class="career-role">Broadcasting and technical support · Volunteer</p><p>Broadcasting, networks and training.</p></div></article>
+        </div>
+        <aside class="education-panel">
+          <p class="section-label">Education</p>
+          <h3>Computer Science</h3><p>PUC Goiás<br>2022 — 2027</p>
+          <hr><p class="section-label">Languages</p>
+          <dl class="language-list"><div><dt>Portuguese</dt><dd>Native</dd></div><div><dt>English</dt><dd>Advanced</dd></div><div><dt>Spanish</dt><dd>Intermediate</dd></div></dl>
+        </aside>
       </div>
     </div>
-  </header>
-
-  <!-- ========================= STICKY NAV ========================= -->
-  <nav class="pillnav" id="pillnav" aria-label="Sections">
-    <a class="pillnav__home" href="#top">PL</a>
-    <a href="#sobre">About</a>
-    <a href="#projetos">Projects</a>
-    <a class="pillnav__opt" href="/en/notas">Notes</a>
-    <a class="pillnav__opt" href="#experiencia">Experience</a>
-    <a class="pillnav__cta" href="#contato">Contact</a>
-  </nav>
-
-<!--experience:start--><div id="experience-root"><main class="portfolio"><section class="p-intro p-wrap" id="sobre"><div class="p-intro-top"><span class="p-availability"><i></i>Open to opportunities</span><span>Based in Goiânia, Brazil</span></div><div class="p-intro-grid"><h2>From interface<br/>to operation.</h2><div class="p-intro-story"><p>I’m Pedro, a full-stack developer and founder of Kyber Tech. I build web products end to end, integrate applied AI and MCP-based agents into real systems, and automate business processes.</p><ul class="p-focus" aria-label="Focus areas"><li>Full stack</li><li>Applied AI</li><li>Agents &amp; MCP</li><li>Automation</li></ul><div class="p-person"><img src="/uploads/pedro.webp" width="640" height="636" alt="Pedro Lourençoni Lima" loading="lazy" style="transform:translateY(15px)"/><div><span>Pedro Lourençoni Lima</span><small>Developer. Builder. Always learning.</small><a class="p-person-link" href="#experiencia">My background<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></div></div></div></section><section class="p-work p-wrap" id="projetos" aria-labelledby="work-title"><div class="p-section-head"><div><p class="p-kicker">Selected work</p><h2 id="work-title"><span class="p-scroll-title" aria-label="Software with context."><span aria-hidden="true"><span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">Software</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">with</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">context.</span></span></span></span></h2></div><p>Independent products and team projects. Here’s what I built and how I contributed.</p></div><article class="p-project p-project--featured"><a href="/uploads/didata.webp" class="p-project-image p-project-image--didata" aria-haspopup="dialog" aria-label="Enlarge Didata"><span class="p-image-grid" aria-hidden="true"></span><span class="p-screen" style="transform:translateY(65px) scale(0.78) rotateX(24deg)"><span class="p-screen-bar" aria-hidden="true"><i></i><i></i><i></i><span>Didata</span></span><img src="/uploads/didata.webp" alt="Didata interface presenting lesson planning and photo-based grading" width="1080" height="676" loading="lazy" decoding="async"/></span><span class="p-expand"><span>Explore interface</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" stroke="currentColor" stroke-width="1.5"></path></svg></span></a><div class="p-project-copy"><div class="p-project-meta"><span>Independent product / Education</span><span>2026</span></div><a class="p-project-title" href="/en/projetos/didata"><h3>Didata</h3><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><p class="p-project-premise">More time to teach.</p><p class="p-project-description">A platform connecting lesson planning, teaching materials and photo-based grading to a teacher’s daily work.</p><p class="p-project-role"><span>My role</span>Product, interface, back end &amp; AI</p><ul class="p-tags" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>OpenAI</li></ul><a href="/en/projetos/didata" class="p-text-link">Read the case study<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></article><div class="p-project-pair"><article class="p-project "><a href="/uploads/kyber-crm.webp" class="p-project-image p-project-image--crm" aria-haspopup="dialog" aria-label="Enlarge Kyber CRM"><span class="p-image-grid" aria-hidden="true"></span><span class="p-screen" style="transform:translateY(65px) scale(0.78) rotateX(24deg)"><span class="p-screen-bar" aria-hidden="true"><i></i><i></i><i></i><span>Kyber CRM</span></span><img src="/uploads/kyber-crm.webp" alt="Kyber CRM dashboard with client and business information obscured" width="1901" height="790" loading="lazy" decoding="async"/></span><span class="p-expand"><span>Explore interface</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" stroke="currentColor" stroke-width="1.5"></path></svg></span></a><div class="p-project-copy"><div class="p-project-meta"><span>Internal system / Operations</span><span>2026</span></div><a class="p-project-title" href="/en/projetos/kyber-crm"><h3>Kyber CRM</h3><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><p class="p-project-premise">One business. Connected systems.</p><p class="p-project-description">Sales pipeline, proposals, deliveries and finance, with an MCP server for conversational operations.</p><p class="p-project-role"><span>My role</span>Architecture &amp; full-stack development</p><ul class="p-tags" aria-label="Technologies"><li>Next.js</li><li>PostgreSQL</li><li>Supabase</li><li>MCP</li></ul><a href="/en/projetos/kyber-crm" class="p-text-link">Read the case study<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></article><article class="p-project "><a href="/uploads/brava-dashboard.webp" class="p-project-image p-project-image--brava" aria-haspopup="dialog" aria-label="Enlarge Brava.gg"><span class="p-image-grid" aria-hidden="true"></span><span class="p-screen" style="transform:translateY(65px) scale(0.78) rotateX(24deg)"><span class="p-screen-bar" aria-hidden="true"><i></i><i></i><i></i><span>Brava.gg</span></span><img src="/uploads/brava-dashboard.webp" alt="Brava.gg dashboard with demonstration player, economy and alert data" width="950" height="488" loading="lazy" decoding="async"/></span><span class="p-expand"><span>Explore interface</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" stroke="currentColor" stroke-width="1.5"></path></svg></span></a><div class="p-project-copy"><div class="p-project-meta"><span>Team project / Games</span><span>2026</span></div><a class="p-project-title" href="/en/projetos/brava"><h3>Brava.gg</h3><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><p class="p-project-premise">From game server to the web.</p><p class="p-project-description">A dashboard for tracking players, the economy and alerts in a roleplay community.</p><p class="p-project-role"><span>My role</span>Web dashboard, API &amp; integration</p><ul class="p-tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Lua</li><li>MariaDB</li></ul><a href="/en/projetos/brava" class="p-text-link">Read the case study<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></article></div><article class="p-academic"><div class="p-project-meta"><span>Academic / Team project</span><span>2026</span></div><div class="p-academic-body"><a class="p-project-title" href="/en/projetos/tcc"><h3>Capstone: competency review</h3><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><div><p class="p-project-description">A feedback process system with roles, validation and back-end rules, built by a team of five.</p><p class="p-project-role"><span>My role</span>Collaboration process (GitHub Flow, PRs) and security fixes in the API</p><ul class="p-tags" aria-label="Technologies"><li>NestJS</li><li>React</li><li>PostgreSQL</li><li>JWT</li></ul><a href="/en/projetos/tcc" class="p-text-link">Read the case study<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></div></article><div class="p-work-end"><span>A different problem to solve in every project.</span><a class="p-text-link" href="/en/projetos">View all work<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></section><section class="p-experiments p-wrap" aria-labelledby="experiments-title"><div class="p-experiments-heading"><h2 id="experiments-title"><span class="p-scroll-title" aria-label="Work in progress. Out in the open."><span aria-hidden="true"><span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">Work</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">in</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">progress.</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">Out</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">in</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">the</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">open.</span></span></span></span></h2><p>Code, studies and ideas I keep exploring.</p></div><div class="p-experiments-grid"><a href="https://github.com/PedroLLou/pulso" target="_blank" rel="noreferrer"><span class="p-experiment-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M3 25h10l6-15 10 28 6-13h10"></path></svg></span><div><span class="p-experiment-type">Mobile / Academic prototype</span><h3>Pulso</h3><p>An interface for tracking websites and expirations, with React Native and Expo.</p></div><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a href="https://github.com/PedroLLou/humanizador" target="_blank" rel="noreferrer"><span class="p-experiment-icon p-type-icon" aria-hidden="true">Aa</span><div><span class="p-experiment-type">AI / Open skill</span><h3>Humanizador</h3><p>Portuguese writing revision that preserves facts and the writer’s voice.</p></div><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a href="https://github.com/PedroLLou/criptografia-aplicada-atividade4" target="_blank" rel="noreferrer"><span class="p-experiment-icon p-math-icon" aria-hidden="true">≡</span><div><span class="p-experiment-type">Python / Academic work</span><h3>Criptolib</h3><p>Modular arithmetic and the Chinese Remainder Theorem, independently verified.</p></div><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a href="https://github.com/PedroLLou/gerador-curriculo" target="_blank" rel="noreferrer"><span class="p-experiment-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 5h16l8 8v30H12zM27 5v10h9M19 23h10m-10 7h10m-10 7h6"></path></svg></span><div><span class="p-experiment-type">Tool / Open source</span><h3>Resume generator</h3><p>A data and document toolkit for applications tailored to each role.</p></div><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div><div class="p-in-progress"><span>Also in my lab</span><p>Business operations for selling AI-built websites.</p><span class="p-prototype-badge">Product prototype</span></div></section><section class="p-capabilities" id="competencias" aria-labelledby="skills-title"><div class="p-flow-field" aria-hidden="true"></div><div class="p-wrap"><div class="p-skills-grid"><div class="p-section-head"><div><p class="p-kicker">How I build</p><h2 id="skills-title"><span class="p-scroll-title" aria-label="The pieces connect."><span aria-hidden="true"><span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">The</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">pieces</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">connect.</span></span></span></span></h2></div><p>I think about the whole product. And work on each layer that makes it happen.</p></div><div class="p-skills-list"><div class="p-skill is-active"><button aria-expanded="true" aria-controls="skill-0"><span><strong>Interfaces</strong><small>What people use.</small></span><span class="p-skill-toggle" aria-hidden="true">−</span></button><p class="p-skill-tools">React, Next.js, TypeScript, HTML &amp; CSS</p><div class="p-skill-detail" id="skill-0"><p>I turn product workflows into responsive interfaces, with clear states and considered interaction.</p><span>In Brava: an operations dashboard connected to server data.</span></div></div><div class="p-skill "><button aria-expanded="false" aria-controls="skill-1"><span><strong>Systems</strong><small>What makes it all work.</small></span><span class="p-skill-toggle" aria-hidden="true">+</span></button><p class="p-skill-tools">Node.js, PostgreSQL, Prisma, Supabase</p><div class="p-skill-detail" id="skill-1" hidden=""><p>I model data, build APIs and connect services, from information access to business rules.</p><span>In Kyber CRM: business operations and MCP tools sharing one data model.</span></div></div><div class="p-skill "><button aria-expanded="false" aria-controls="skill-2"><span><strong>Applied AI</strong><small>What opens up possibilities.</small></span><span class="p-skill-toggle" aria-hidden="true">+</span></button><p class="p-skill-tools">OpenAI, Anthropic, RAG, Vision, Python</p><div class="p-skill-detail" id="skill-2" hidden=""><p>I integrate models with data and tools, validating outputs and keeping room for human review.</p><span>In Didata: RAG over the curriculum and photo-based grading, with every grade confirmed by the teacher.</span></div></div><div class="p-skill "><button aria-expanded="false" aria-controls="skill-3"><span><strong>Agents &amp; automation</strong><small>What keeps working when nobody is watching.</small></span><span class="p-skill-toggle" aria-hidden="true">+</span></button><p class="p-skill-tools">MCP, cron, webhooks, filas, integrações</p><div class="p-skill-detail" id="skill-3" hidden=""><p>I open systems to AI agents under the same permissions as the dashboard, and automate routines and integrations, with retries and human review where mistakes are costly.</p><span>In Kyber CRM: an in-house MCP server, scheduled jobs and an e-commerce to ERP integration.</span></div></div></div></div><div class="p-quality"><span>From implementation to delivery</span><p>Git &amp; GitHub<span>/</span>Vitest &amp; Playwright<span>/</span>CI/CD<span>/</span>Vercel</p></div></div></section><section class="p-career p-wrap" id="experiencia" aria-labelledby="career-title"><div class="p-career-aside"><p class="p-kicker">Background</p><h2 id="career-title">The work<br/>that brought me here.</h2><a class="p-button" href="/uploads/curriculo-en.pdf" download="">Download resume<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><div class="p-education"><span>Education</span><h3>Computer Science</h3><p>PUC-GO<br/>2022 — 2027</p><span>Languages</span><p>Native Portuguese<br/>Advanced English<br/>Intermediate Spanish</p></div></div><div class="p-career-list"><article><div class="p-timeline-dot" aria-hidden="true"></div><time>Mar 2026 — present</time><h3>Kyber Tech</h3><p class="p-career-role">Founder &amp; full-stack developer</p><p>Developing independent products, websites and business systems. From understanding the problem to implementation and operations.</p><a class="p-text-link" href="https://somoskyber.com.br" target="_blank" rel="noreferrer">Meet Kyber<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></article><article><div class="p-timeline-dot" aria-hidden="true"></div><time>Aug 2025 — Jul 2026</time><h3>Premium Construções</h3><p class="p-career-role">Internal systems developer</p><p>An administrative dashboard, AI invoice reading and automation for a construction company’s processes.</p></article><article><div class="p-timeline-dot" aria-hidden="true"></div><time>Jun 2023 — Jan 2026</time><h3>Freelance</h3><p class="p-career-role">FiveM, integrations &amp; automation</p><p>Scripts and integrations for roleplay communities, connecting operational needs to code.</p></article><article><div class="p-timeline-dot" aria-hidden="true"></div><time>2021 — present</time><h3>Sal da Terra</h3><p class="p-career-role">Broadcasting &amp; technical support</p><p>Volunteer work in live broadcasting, network support and volunteer training.</p></article></div></section><section class="p-contact" id="contato"><div class="p-wrap"><div class="p-contact-top"><span class="p-availability"><i></i>Open to opportunities</span><span>Let’s build the next chapter.</span></div><a class="p-contact-title" href="mailto:pedroloulima@gmail.com"><h2><span class="p-scroll-title" aria-label="Let’s talk."><span aria-hidden="true"><span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">Let’s</span></span> <span class="p-word-mask"><span style="opacity:1;filter:none;transform:none">talk.</span></span></span></span></h2><span class="p-contact-arrow"><svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><div class="p-contact-bottom"><div><p>Have a software development opportunity?</p><a class="p-email" href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a></div><div class="p-contact-links"><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a href="/uploads/curriculo-en.pdf" download="">Resume PDF<svg class="p-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div></div><footer class="p-footer"><span>© 2026 Pedro Lourençoni Lima</span><span>Goiânia, Brazil</span><a href="#top">Back to top<span aria-hidden="true">↑</span></a></footer></div></section><dialog class="p-dialog" aria-labelledby="project-dialog-title" data-lenis-prevent="true"></dialog></main></div><!--experience:end-->
-
-</div>
-
-<script src="../assets/main.js" defer></script>
-<script src="../assets/experimental.js" defer></script>
-<noscript><style>.portfolio .p-skill-detail[hidden]{display:block!important}.portfolio .p-skill-toggle{display:none}</style></noscript>
-<script type="module" src="../assets/experience/app.js?v=recruiters-1"></script>
+  </section>
+  <section class="site-wrap skills-section" id="competencias">
+    <div class="section-heading"><h2>Skills</h2></div>
+    <div class="skills-grid">
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 12h26m-16 4-4 4 4 4m6-8 4 4-4 4"/></svg></div><h3>Front-end</h3><ul class="tech-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>CSS</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 6 22 6 22 0V7M5 16c0 6 22 6 22 0"/></svg></div><h3>Back end and data</h3><ul class="tech-list"><li>Node.js</li><li>PostgreSQL</li><li>Prisma</li><li>Supabase</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="5"/><circle cx="5" cy="5" r="3"/><circle cx="27" cy="5" r="3"/><circle cx="5" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><path d="m7 7 5 5m8 8 5 5m0-18-5 5m-8 8-5 5"/></svg></div><h3>AI and automation</h3><ul class="tech-list"><li>OpenAI</li><li>Anthropic</li><li>RAG</li><li>MCP</li></ul></article>
+      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m16 3 11 5v10c0 5-5 9-11 11C10 27 5 23 5 18V8z"/><path d="m11 16 3 3 7-7"/></svg></div><h3>Quality and delivery</h3><ul class="tech-list"><li>Git</li><li>Vitest</li><li>Playwright</li><li>CI/CD</li></ul></article>
+    </div>
+    <div class="open-note"><h3>Code and notes</h3><a href="/en/notas" class="secondary-link">Technical notes ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer" class="case-link">GitHub ↗</a></div>
+  </section>
+  <section id="contato" class="contact-section">
+    <div class="site-wrap contact-grid">
+      <div><h2>Let's talk.</h2></div>
+      <div class="contact-links"><a class="email-link" href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com <span aria-hidden="true">↗</span></a><div><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="site-wrap"><span>© 2026 Pedro Lourençoni Lima</span><a href="#top">Back to top ↑</a></div></footer>
+<script defer src="../assets/vendor/lenis-1.3.26.min.js"></script>
+<script defer src="../assets/professional-motion.js?v=2"></script>
 </body>
 </html>
