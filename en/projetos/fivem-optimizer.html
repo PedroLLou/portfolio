@@ -1,81 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>FiveM Optimizer · Case study · Pedro Lourençoni Lima</title>
-<meta name="description" content="Windows app for FiveM performance measurement and comparison of reversible adjustments." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="theme-color" content="#14243a" />
-<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer" />
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/fivem-optimizer" />
-<meta property="og:title" content="FiveM Optimizer · Case study · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Windows app for FiveM performance measurement and comparison of reversible adjustments." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/fivem-optimizer.png" />
-<meta property="og:image:alt" content="FiveM Optimizer" />
-<meta property="og:locale" content="en_US" />
-<meta property="og:locale:alternate" content="pt_BR" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="../../assets/fonts.css" />
-<link rel="stylesheet" href="../../assets/styles.css" />
-<link rel="stylesheet" href="../../assets/cinematic.css" />
-<link rel="stylesheet" href="../../assets/casebook.css?v=professional-5" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "@id": "https://www.pedrolou.dev/en/projetos/fivem-optimizer#artigo",
-  "headline": "FiveM Optimizer · Case study",
-  "description": "Windows app for FiveM performance measurement and comparison of reversible adjustments.",
-  "url": "https://www.pedrolou.dev/en/projetos/fivem-optimizer",
-  "image": "https://www.pedrolou.dev/uploads/fivem-optimizer.png",
-  "inLanguage": "en",
-  "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
-  "author": {
-    "@type": "Person",
-    "@id": "https://www.pedrolou.dev/en#pedro",
-    "name": "Pedro Lourençoni Lima"
-  },
-  "keywords": "C# / WPF, Rust, Node.js, SQLite"
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FiveM Optimizer · Pedro Lourençoni Lima</title>
+<meta name="description" content="A Windows app for measuring FiveM stutters, testing settings and rolling changes back.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/fivem-optimizer">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/fivem-optimizer">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/fivem-optimizer">
+<meta property="og:type" content="article">
+<meta property="og:title" content="FiveM Optimizer · Pedro Lourençoni Lima">
+<meta property="og:description" content="A Windows app for measuring FiveM stutters, testing settings and rolling changes back.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/fivem-optimizer">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/fivem-optimizer.webp">
+<meta property="og:image:alt" content="FiveM Optimizer showing frame times and optimization controls.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"FiveM Optimizer","description":"A Windows app for measuring FiveM stutters, testing settings and rolling changes back.","url":"https://www.pedrolou.dev/en/projetos/fivem-optimizer","inLanguage":"en","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Full-stack developer","url":"https://www.pedrolou.dev/en","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/fivem-optimizer.webp","headline":"FiveM Optimizer","keywords":"C#, WPF, Rust, Node.js, SQLite"}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/editions/base.css">
+<link rel="stylesheet" href="../../assets/editions/inner.css">
+<link rel="stylesheet" href="../../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">Skip to content</a>
-<div class="page page--doc page--new-case">
-<header class="doc__top shell">
-<div class="doc__nav"><a class="doc__back" href="/en/#projetos"><span aria-hidden="true">←</span>Portfolio</a><div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/projetos/fivem-optimizer">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/fivem-optimizer" aria-current="true">EN</a></div></div>
-<figure class="case-cover"><img src="../../uploads/fivem-optimizer.png" alt="FiveM Optimizer" width="1750" height="1010" fetchpriority="high" /><figcaption>Actual development screenshot · Nov 18, 2026</figcaption></figure>
-<h1 class="doc__title">FiveM Optimizer</h1>
-<p class="doc__lede">Windows app for FiveM performance measurement and comparison of reversible adjustments.</p>
-<dl class="doc__meta"><div><dt>Role</dt><dd>Product, interface and systems engineering</dd></div>
-<div><dt>Context</dt><dd>Windows app and back end</dd></div>
-<div><dt>Status</dt><dd>Private beta in preparation</dd></div>
-<div><dt>Repository</dt><dd>Private</dd></div></dl>
-</header>
-<main>
-<section id="resumo" class="section shell"><div class="head"><h2 class="head__title">Overview</h2><ul class="case-tech"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul></div><dl class="glance"><div><dt>Problem</dt><dd>Average FPS alone does not explain stutters; performance changes need measurement and reversibility.</dd></div>
-<div><dt>Solution</dt><dd>A native app combining diagnostics, performance capture, comparison and adjustment review in one workflow.</dd></div>
-<div><dt>My contribution</dt><dd>App development, collector and worker integration, restoration workflow, account back end and testing.</dd></div>
-<div><dt>Validation</dt><dd>Capture exercised in the real game and apply/restore verified in a development environment on Nov 18, 2026.</dd></div></dl></section>
-<section id="fluxo" class="section shell case-wide"><div class="head"><h2 class="head__title">How it works</h2></div><ol class="case-flow"><li><span class="case-step" aria-hidden="true">1</span><h3>Check</h3><p>Local diagnosis and frame timing capture.</p></li>
-<li><span class="case-step" aria-hidden="true">2</span><h3>Prepare</h3><p>Preview, confirmation and preservation of the previous state.</p></li>
-<li><span class="case-step" aria-hidden="true">3</span><h3>Compare</h3><p>History, FPS and slow frames; restoration option.</p></li></ol></section>
-<section id="engenharia" class="section shell"><div class="head"><h2 class="head__title">Engineering decisions</h2></div><div class="case-decisions"><article><h3>Independent UI and capture</h3><p>Capture continues even when the window is closed, retaining history for later analysis.</p></article>
-<article><h3>Reversible changes</h3><p>Adjustments are reviewed and can be undone. The recovery workflow does not depend on a service connection.</p></article>
-<article><h3>Evidence-based comparison</h3><p>Frame timings and slow frames complement average FPS without attributing causality to a single measurement.</p></article></div></section>
-<section class="section shell case-wide"><div class="head"><h2 class="head__title">Measurement example</h2></div><figure class="case-evidence-figure"><img src="../../uploads/fivem-optimizer-test.png" width="886" height="643" loading="lazy" alt="FiveM Optimizer — teste" /><figcaption>UI test; the capture explicitly indicates that it is not a FiveM game session.</figcaption></figure></section>
-<section id="estado" class="section shell"><div class="head"><h2 class="head__title">Status and limitations</h2></div><div class="doc__body"><p class="doc__caveat">The beta still requires integrated distribution and usage validation. Restoration tests do not demonstrate FPS gains or reduced stutter in real scenarios.</p></div></section>
-</main>
-<section class="doc__end shell"><p class="doc__endnote">Explore other projects</p><div class="doc__endcta"><a class="btn btn--solid" href="/en/projetos">All projects ↗</a><a class="btn btn--ghost" href="/en/#contato">Contact</a></div></section>
-</div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Skip to content</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../../en/index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Main">
+        <a data-section="projetos" href="../../en/index.html#projetos">Projects</a>
+        <a data-section="experiencia" href="../../en/index.html#experiencia">Experience</a>
+        <a data-section="competencias" href="../../en/index.html#competencias">Skills</a>
+        <a href="../../en/notas/index.html">Notes</a>
+        <a class="idx-language" href="../../projetos/fivem-optimizer.html" hreflang="pt" lang="pt" aria-label="Português"><span aria-hidden="true">EN</span> PT</a>
+      </nav>
+    </div>
+  </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../../en/projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>All projects</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Windows app</span><span>Closed beta</span><span>2026</span></div>
+        <h1>FiveM Optimizer</h1>
+        <p>A Windows app for measuring FiveM stutters, testing settings and rolling changes back.</p>
+        <div class="ix-actions"><a class="ix-link" href="https://fivem.somoskyber.com.br/">Beta website<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </header>
+      <figure class="ix-figure">
+    <a href="../../uploads/work/fivem-optimizer.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. FiveM Optimizer showing frame times and optimization controls.">
+      <img src="../../uploads/work/fivem-optimizer.webp" srcset="../../uploads/work/fivem-optimizer-sm.webp 800w, ../../uploads/work/fivem-optimizer.webp 1266w" sizes="(max-width: 920px) 100vw, 76vw" width="1266" height="793" alt="FiveM Optimizer showing frame times and optimization controls." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>December 2026 development build. Figures are from a test session.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>My contribution</h2>
+          <p>I built the UI, performance collector, rollback flow and account API.</p>
+          <h2>Technologies</h2>
+          <p>C#, WPF, Rust, Node.js, SQLite</p>
+          <h2>Evidence</h2>
+          <p>Five apply-and-restore scenarios verified on the development PC in November 2026.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>What an average hides</h2><p>A game can stutter even at a high average frame rate. I recorded frame intervals and counted unusually slow frames for each display. The comparison shows when there are too few samples for a conclusion.</p></section><figure class="ix-figure">
+    <a href="../../uploads/work/fivem-compare.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. The comparison flags when there is too little data to draw a conclusion.">
+      <img src="../../uploads/work/fivem-compare.webp" srcset="../../uploads/work/fivem-compare-sm.webp 800w, ../../uploads/work/fivem-compare.webp 1760w" sizes="(max-width: 920px) 100vw, 76vw" width="1760" height="945" alt="The comparison flags when there is too little data to draw a conclusion." loading="lazy" decoding="async"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>The comparison flags when there is too little data to draw a conclusion.</figcaption>
+  </figure><section id="engenharia"><h2>Keeping the recording alive</h2><p>I separated the WPF window from the sampling process. Players can close the window, finish their run and reopen the app to inspect the history.</p></section><section id="estado"><h2>A way back</h2><p>Each batch is reviewed and records the prior settings. Recovery works offline. I tested rollback and capture separately. Attributing a performance gain to a setting still requires repeated comparable runs.</p></section><figure class="ix-figure">
+    <a href="../../uploads/work/fivem-site.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. Public website for the FiveM Optimizer closed beta.">
+      <img src="../../uploads/work/fivem-site.webp" srcset="../../uploads/work/fivem-site-sm.webp 800w, ../../uploads/work/fivem-site.webp 1760w" sizes="(max-width: 920px) 100vw, 76vw" width="1760" height="1100" alt="Public website for the FiveM Optimizer closed beta." loading="lazy" decoding="async"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Public website for the FiveM Optimizer closed beta.</figcaption>
+  </figure>
+          <aside class="ix-more"><h2>Engineering notes</h2>
+  <a href="../../en/notas/index.html#quadros">Two runs with the same average FPS<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
+      </div>
+    </article>
+    <nav class="ix-next" aria-label="More projects">
+      <a href="../../en/projetos/memoria.html"><img src="../../uploads/work/memoria.webp" srcset="../../uploads/work/memoria-sm.webp 800w, ../../uploads/work/memoria.webp 1600w" sizes="180px" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+      <span><small>Next project</small>Agent memory</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Full size image">
+      <form method="dialog"><button type="submit" aria-label="Close" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
+  </main>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contact</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="Email copied" data-failure="Select the email to copy" aria-label="Copy email address" title="Copy email address"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+    </div>
+    <a href="#topo">Top<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../../src/editions/indice/main.js" defer></script>
+<script src="../../assets/editions/inner.js" defer></script>
 </body>
 </html>

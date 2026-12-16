@@ -1,80 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Kyber Copilot · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="SaaS para aprender, organizar e operar a criação e venda de sites com IA." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="theme-color" content="#14243a" />
-<link rel="canonical" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-copilot" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-copilot" />
-<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/projetos/kyber-copilot" />
-<meta property="og:title" content="Kyber Copilot · Estudo de caso · Pedro Lourençoni Lima" />
-<meta property="og:description" content="SaaS para aprender, organizar e operar a criação e venda de sites com IA." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/kyber-copilot.png" />
-<meta property="og:image:alt" content="Kyber Copilot" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="../assets/fonts.css" />
-<link rel="stylesheet" href="../assets/styles.css" />
-<link rel="stylesheet" href="../assets/cinematic.css" />
-<link rel="stylesheet" href="../assets/casebook.css?v=professional-5" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "@id": "https://www.pedrolou.dev/projetos/kyber-copilot#artigo",
-  "headline": "Kyber Copilot · Estudo de caso",
-  "description": "SaaS para aprender, organizar e operar a criação e venda de sites com IA.",
-  "url": "https://www.pedrolou.dev/projetos/kyber-copilot",
-  "image": "https://www.pedrolou.dev/uploads/kyber-copilot.png",
-  "inLanguage": "pt-BR",
-  "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
-  "author": {
-    "@type": "Person",
-    "@id": "https://www.pedrolou.dev/#pedro",
-    "name": "Pedro Lourençoni Lima"
-  },
-  "keywords": "React, TypeScript, Fastify, PostgreSQL, MCP"
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyber Copilot · Pedro Lourençoni Lima</title>
+<meta name="description" content="Um espaço para aprender a vender sites e acompanhar cada negociação até a entrega.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/kyber-copilot">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-copilot">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-copilot">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-copilot">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kyber Copilot · Pedro Lourençoni Lima">
+<meta property="og:description" content="Um espaço para aprender a vender sites e acompanhar cada negociação até a entrega.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/kyber-copilot">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/kyber-copilot.webp">
+<meta property="og:image:alt" content="Tela Hoje do Kyber Copilot com tarefas e negociações de uma conta de demonstração.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Kyber Copilot","description":"Um espaço para aprender a vender sites e acompanhar cada negociação até a entrega.","url":"https://www.pedrolou.dev/projetos/kyber-copilot","inLanguage":"pt-BR","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Desenvolvedor full stack","url":"https://www.pedrolou.dev/","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/kyber-copilot.webp","headline":"Kyber Copilot","keywords":"React, TypeScript, Fastify, PostgreSQL"}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/editions/base.css">
+<link rel="stylesheet" href="../assets/editions/inner.css">
+<link rel="stylesheet" href="../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">Pular para o conteúdo</a>
-<div class="page page--doc page--new-case">
-<header class="doc__top shell">
-<div class="doc__nav"><a class="doc__back" href="/#projetos"><span aria-hidden="true">←</span>Portfólio</a><div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/projetos/kyber-copilot" aria-current="true">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/kyber-copilot">EN</a></div></div>
-<figure class="case-cover"><img src="../uploads/kyber-copilot.png" alt="Kyber Copilot" width="1910" height="1008" fetchpriority="high" /><figcaption>Interface de demonstração com dados fictícios · 17/10/2026</figcaption></figure>
-<h1 class="doc__title">Kyber Copilot</h1>
-<p class="doc__lede">SaaS para aprender, organizar e operar a criação e venda de sites com IA.</p>
-<dl class="doc__meta"><div><dt>Papel</dt><dd>Produto e desenvolvimento full stack</dd></div>
-<div><dt>Contexto</dt><dd>Plataforma SaaS</dd></div>
-<div><dt>Situação</dt><dd>Em desenvolvimento</dd></div>
-<div><dt>Repositório</dt><dd>Privado</dd></div></dl>
-</header>
-<main>
-<section id="resumo" class="section shell"><div class="head"><h2 class="head__title">Visão geral</h2><ul class="case-tech"><li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li><li>MCP</li></ul></div><dl class="glance"><div><dt>Problema</dt><dd>Quem começa a oferecer sites precisa conciliar aprendizado, organização do trabalho e relacionamento com clientes.</dd></div>
-<div><dt>Solução</dt><dd>Uma plataforma com trilhas de aprendizagem, fluxo comercial, propostas, acompanhamento de entregas e recursos de IA.</dd></div>
-<div><dt>Minha contribuição</dt><dd>Implementação full stack, modelagem de jornadas, contratos entre interface e back-end e integração do assistente.</dd></div>
-<div><dt>Validação</dt><dd>CI do commit de 15/11/2026 aprovado; interface de demonstração validada em layouts desktop e mobile.</dd></div></dl></section>
-<section id="fluxo" class="section shell case-wide"><div class="head"><h2 class="head__title">Como funciona</h2></div><ol class="case-flow"><li><span class="case-step" aria-hidden="true">1</span><h3>Aprender</h3><p>Trilha organizada em etapas e exercícios.</p></li>
-<li><span class="case-step" aria-hidden="true">2</span><h3>Planejar</h3><p>Painel para acompanhar tarefas, propostas e clientes.</p></li>
-<li><span class="case-step" aria-hidden="true">3</span><h3>Entregar</h3><p>Acompanhamento das entregas e indicadores da operação.</p></li></ol></section>
-<section id="engenharia" class="section shell"><div class="head"><h2 class="head__title">Decisões de engenharia</h2></div><div class="case-decisions"><article><h3>Arquitetura separada</h3><p>Interface React/TypeScript e serviço Fastify com PostgreSQL, com contratos explícitos entre as duas camadas.</p></article>
-<article><h3>Experiência guiada</h3><p>A navegação conecta aprendizado e operação em vez de apresentar apenas um painel genérico.</p></article>
-<article><h3>IA contextual</h3><p>O assistente integra o contexto do produto e os fluxos de trabalho, com controles e contratos próprios.</p></article></div></section>
-<section id="estado" class="section shell"><div class="head"><h2 class="head__title">Estado e limites</h2></div><div class="doc__body"><p class="doc__caveat">O sistema está em desenvolvimento, sem lançamento comercial ou números de adoção comprovados. A imagem apresenta exclusivamente a conta de demonstração.</p></div></section>
-</main>
-<section class="doc__end shell"><p class="doc__endnote">Veja os outros projetos</p><div class="doc__endcta"><a class="btn btn--solid" href="/projetos">Todos os projetos ↗</a><a class="btn btn--ghost" href="/#contato">Contato</a></div></section>
-</div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Pular para o conteúdo</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Principal">
+        <a data-section="projetos" href="../index.html#projetos">Projetos</a>
+        <a data-section="experiencia" href="../index.html#experiencia">Experiência</a>
+        <a data-section="competencias" href="../index.html#competencias">Competências</a>
+        <a href="../notas/index.html">Notas</a>
+        <a class="idx-language" href="../en/projetos/kyber-copilot.html" hreflang="en" lang="en" aria-label="English"><span aria-hidden="true">PT</span> EN</a>
+      </nav>
+    </div>
+  </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>Todos os projetos</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>SaaS</span><span>Em desenvolvimento</span><span>2026</span></div>
+        <h1>Kyber Copilot</h1>
+        <p>Um espaço para aprender a vender sites e acompanhar cada negociação até a entrega.</p>
+
+      </header>
+      <figure class="ix-figure">
+    <a href="../uploads/work/kyber-copilot.webp" class="ix-zoom" data-enlarge aria-label="Ampliar imagem. Tela Hoje do Kyber Copilot com tarefas e negociações de uma conta de demonstração.">
+      <img src="../uploads/work/kyber-copilot.webp" srcset="../uploads/work/kyber-copilot-sm.webp 800w, ../uploads/work/kyber-copilot.webp 1440w" sizes="(max-width: 920px) 100vw, 76vw" width="1440" height="900" alt="Tela Hoje do Kyber Copilot com tarefas e negociações de uma conta de demonstração." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Ambiente de demonstração com tarefas e valores fictícios.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>Minha contribuição</h2>
+          <p>Desenhei a jornada, desenvolvi a aplicação e integrei o assistente de IA.</p>
+          <h2>Tecnologias</h2>
+          <p>React, TypeScript, Fastify, PostgreSQL</p>
+          <h2>Evidência</h2>
+          <p>O painel de demonstração permite percorrer tarefas, negociações e propostas.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>Aprender na hora de fazer</h2><p>Uma pessoa que vende o primeiro site precisa entender o que oferecer e como organizar a próxima conversa. Modelei uma jornada em que o conteúdo da trilha acompanha a tarefa comercial, da busca de oportunidades até a proposta.</p></section><figure class="ix-figure">
+    <a href="../uploads/work/copilot-map.webp" class="ix-zoom" data-enlarge aria-label="Ampliar imagem. Exploração por região e segmento no ambiente de demonstração.">
+      <img src="../uploads/work/copilot-map.webp" srcset="../uploads/work/copilot-map-sm.webp 800w, ../uploads/work/copilot-map.webp 1440w" sizes="(max-width: 920px) 100vw, 76vw" width="1440" height="900" alt="Exploração por região e segmento no ambiente de demonstração." loading="lazy" decoding="async"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Exploração por região e segmento no ambiente de demonstração.</figcaption>
+  </figure><section id="engenharia"><h2>O contexto do assistente</h2><p>Separei a interface em React da API em Fastify. Defini quais dados de cada etapa chegam ao assistente e como a resposta volta para a tela em que a pessoa está trabalhando.</p></section>
+
+        </div>
+      </div>
+    </article>
+    <nav class="ix-next" aria-label="Mais projetos">
+      <a href="../projetos/estudio-motion.html"><img src="../uploads/work/estudio-motion.webp" srcset="../uploads/work/estudio-motion-sm.webp 800w, ../uploads/work/estudio-motion.webp 1760w" sizes="180px" width="1760" height="990" alt="" loading="lazy" decoding="async">
+      <span><small>Próximo projeto</small>Estúdio Motion</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Imagem ampliada">
+      <form method="dialog"><button type="submit" aria-label="Fechar" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
+  </main>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contato</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="E-mail copiado" data-failure="Selecione o e-mail para copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+    </div>
+    <a href="#topo">Início<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../src/editions/indice/main.js" defer></script>
+<script src="../assets/editions/inner.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent memory · Pedro Lourençoni Lima</title>
+<meta name="description" content="An MCP bridge for carrying project decisions across AI agents.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/memoria">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/memoria">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/memoria">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/memoria">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Agent memory · Pedro Lourençoni Lima">
+<meta property="og:description" content="An MCP bridge for carrying project decisions across AI agents.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/memoria">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/memoria.webp">
+<meta property="og:image:alt" content="Diagram of MCP clients, the ai-memory engine and the wiki.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Agent memory","description":"An MCP bridge for carrying project decisions across AI agents.","url":"https://www.pedrolou.dev/en/projetos/memoria","inLanguage":"en","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Full-stack developer","url":"https://www.pedrolou.dev/en","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/memoria.webp","headline":"Agent memory","keywords":"Python, MCP, JSON, Linux"}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/editions/base.css">
+<link rel="stylesheet" href="../../assets/editions/inner.css">
+<link rel="stylesheet" href="../../src/editions/indice/style.css">
+</head>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Skip to content</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../../en/index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Main">
+        <a data-section="projetos" href="../../en/index.html#projetos">Projects</a>
+        <a data-section="experiencia" href="../../en/index.html#experiencia">Experience</a>
+        <a data-section="competencias" href="../../en/index.html#competencias">Skills</a>
+        <a href="../../en/notas/index.html">Notes</a>
+        <a class="idx-language" href="../../projetos/memoria.html" hreflang="pt" lang="pt" aria-label="Português"><span aria-hidden="true">EN</span> PT</a>
+      </nav>
+    </div>
+  </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../../en/projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>All projects</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>AI infrastructure</span><span>Personal tool</span><span>2026</span></div>
+        <h1>Agent memory</h1>
+        <p>An MCP bridge for carrying project decisions across AI agents.</p>
+        <div class="ix-actions"><a class="ix-link" href="https://github.com/PedroLLou/agent-handoff">Related work on GitHub<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </header>
+      <figure class="ix-figure">
+    <a href="../../uploads/work/memoria.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. Diagram of MCP clients, the ai-memory engine and the wiki.">
+      <img src="../../uploads/work/memoria.webp" srcset="../../uploads/work/memoria-sm.webp 800w, ../../uploads/work/memoria.webp 1600w" sizes="(max-width: 920px) 100vw, 76vw" width="1600" height="1000" alt="Diagram of MCP clients, the ai-memory engine and the wiki." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Integration diagram. The knowledge base is private.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>My contribution</h2>
+          <p>I built the Python integration and an evaluation tool for comparing search quality.</p>
+          <h2>Technologies</h2>
+          <p>Python, MCP, JSON, Linux</p>
+          <h2>Evidence</h2>
+          <p>The evaluator measures result rank, hit rates at 3 and 5, and median and p95 latency.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>Picking up a decision</h2><p>Switching agents mid-project meant finding both a decision and the evidence behind it. I built a Python layer on top of the ai-memory engine to search the wiki by project and retrieve the original page when a summary falls short.</p></section><section id="engenharia"><h2>Measuring retrieval</h2><p>I set up an isolated evaluation with queries and expected page IDs. The same set can run against different retrieval strategies. The rank of the first useful result and query time make the trade-offs visible.</p></section><section id="estado"><h2>Facts that go stale</h2><p>A note can explain a service change, while its current state needs a fresh check at the source. I published a separate CLI, agent-handoff, to preserve sources and dates for measurements and flag those that have expired.</p></section>
+          <aside class="ix-more"><h2>Engineering notes</h2>
+  <a href="../../en/notas/index.html#memoria">How to compare two searches<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
+      </div>
+    </article>
+    <nav class="ix-next" aria-label="More projects">
+      <a href="../../en/projetos/kyber-crm.html"><img src="../../uploads/work/kyber-crm.webp" srcset="../../uploads/work/kyber-crm-sm.webp 800w, ../../uploads/work/kyber-crm.webp 1760w" sizes="180px" width="1760" height="1100" alt="" loading="lazy" decoding="async">
+      <span><small>Next project</small>Kyber CRM</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Full size image">
+      <form method="dialog"><button type="submit" aria-label="Close" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
+  </main>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contact</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="Email copied" data-failure="Select the email to copy" aria-label="Copy email address" title="Copy email address"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+    </div>
+    <a href="#topo">Top<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../../src/editions/indice/main.js" defer></script>
+<script src="../../assets/editions/inner.js" defer></script>
+</body>
+</html>

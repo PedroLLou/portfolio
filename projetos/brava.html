@@ -1,439 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Brava Dashboard · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="Painel de um servidor de roleplay FiveM: SPA na Vercel falando com um servidor de jogo sem IP público, e a decisão de mostrar um traço em vez de inventar." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
-<link rel="canonical" href="https://www.pedrolou.dev/projetos/brava" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/brava" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/brava" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/brava" />
-<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
-
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/projetos/brava" />
-<meta property="og:title" content="Brava Dashboard · Estudo de caso · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Painel de um servidor de roleplay FiveM: SPA na Vercel falando com um servidor de jogo sem IP público, e a decisão de mostrar um traço em vez de inventar." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Estudo de caso do Brava Dashboard" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="stylesheet" href="../assets/fonts.css" />
-<link rel="stylesheet" href="../assets/styles.css" />
-<link rel="stylesheet" href="../assets/cinematic.css" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://www.pedrolou.dev/projetos/brava#artigo",
-      "headline": "Brava Dashboard, estudo de caso",
-      "description": "Painel administrativo de um servidor de roleplay FiveM: um adapter HTTP em Lua, três tentativas de autenticação, e a decisão de mostrar um traço em vez de um número inventado.",
-      "url": "https://www.pedrolou.dev/projetos/brava",
-      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
-      "inLanguage": "pt-BR",
-      "datePublished": "2026-08-05",
-      "dateModified": "2026-08-05",
-      "author": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/"
-      },
-      "publisher": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.pedrolou.dev/projetos/brava"
-      },
-      "isPartOf": {
-        "@id": "https://www.pedrolou.dev/#site"
-      },
-      "keywords": "painel administrativo, React, TypeScript, Vite, Lua, FiveM, MariaDB, Cloudflare Tunnel, Supabase Auth, integracao de sistemas",
-      "about": {
-        "@type": "SoftwareApplication",
-        "name": "Brava Dashboard",
-        "applicationCategory": "BusinessApplication"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Portfólio",
-          "item": "https://www.pedrolou.dev/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Projetos",
-          "item": "https://www.pedrolou.dev/#projetos"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Brava Dashboard"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/assets/casebook.css?v=professional-2" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brava.gg · Pedro Lourençoni Lima</title>
+<meta name="description" content="Painel para a equipe da Cidade Brava consultar a economia e a atividade do servidor FiveM.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/brava">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/brava">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/brava">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/brava">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Brava.gg · Pedro Lourençoni Lima">
+<meta property="og:description" content="Painel para a equipe da Cidade Brava consultar a economia e a atividade do servidor FiveM.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/brava">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/brava.webp">
+<meta property="og:image:alt" content="Painel de economia da Cidade Brava com gráficos de entradas e saídas de moeda fictícia.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Brava.gg","description":"Painel para a equipe da Cidade Brava consultar a economia e a atividade do servidor FiveM.","url":"https://www.pedrolou.dev/projetos/brava","inLanguage":"pt-BR","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Desenvolvedor full stack","url":"https://www.pedrolou.dev/","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/brava.webp","headline":"Brava.gg","keywords":"React, TypeScript, Lua, MariaDB"}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/editions/base.css">
+<link rel="stylesheet" href="../assets/editions/inner.css">
+<link rel="stylesheet" href="../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#problema">
-  Pular para o conteúdo
-</a>
-
-<div class="page page--doc">
-
-  <header class="doc__top shell">
-    <div class="doc__nav">
-      <a class="doc__back" href="/#projetos">
-        <span aria-hidden="true">←</span>
-        Portfólio
-      </a>
-      <div class="langswitch" role="group" aria-label="Idioma / Language">
-        <a class="langswitch__btn" href="/projetos/brava" aria-current="true">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/brava">EN</a>
-      </div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Pular para o conteúdo</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Principal">
+        <a data-section="projetos" href="../index.html#projetos">Projetos</a>
+        <a data-section="experiencia" href="../index.html#experiencia">Experiência</a>
+        <a data-section="competencias" href="../index.html#competencias">Competências</a>
+        <a href="../notas/index.html">Notas</a>
+        <a class="idx-language" href="../en/projetos/brava.html" hreflang="en" lang="en" aria-label="English"><span aria-hidden="true">PT</span> EN</a>
+      </nav>
     </div>
-
-<figure class="case-cover"><img src="../uploads/brava-dashboard.webp" alt="Painel Brava.gg em modo demonstração" width="950" height="488" fetchpriority="high"></figure>
-    <h1 class="doc__title doc__title--brava">Brava Dashboard</h1>
-
-    <p class="doc__lede">Painel de administração da Cidade Brava, integrado ao servidor de jogo FiveM.</p>
-
-    <dl class="doc__meta">
-      <div>
-        <dt>Papel</dt>
-        <dd>Painel, API e integração</dd>
-      </div>
-      <div>
-        <dt>Contexto</dt>
-        <dd>Cliente, servidor de um time de três</dd>
-      </div>
-      <div>
-        <dt>Situação</dt>
-        <dd>Em uso interno, com limites conhecidos</dd>
-      </div>
-      <div>
-        <dt>Acesso</dt>
-        <dd>Privado, atrás de login</dd>
-      </div>
-    </dl>
   </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>Todos os projetos</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Painel de jogos</span><span>Em equipe</span><span>2026</span></div>
+        <h1>Brava.gg</h1>
+        <p>Painel para a equipe da Cidade Brava consultar a economia e a atividade do servidor FiveM.</p>
 
-  <main>
-
-  <!-- ===================== I · O PROBLEMA ===================== -->
-  <section id="problema" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">I</span>
-      <h2 class="head__title">
-        Quatro usuários, e isso muda tudo
-
-      </h2>
-    </div>
-    <div class="doc__body">
-      <p>
-        A Cidade Brava é um servidor de GTA roleplay. Quem administra precisa saber quem está online, quanto dinheiro circula na economia do jogo, quais organizações estão ativas, e o que a equipe de moderação andou fazendo. Tudo isso já existia dentro do jogo, espalhado por comandos de console, um tablet in-game e o F8. Nada disso se consulta do celular, nem de fora do PC do servidor.
-
-      </p>
-      <p>
-        O público é de quatro administradores. Esse número é a premissa mais importante do projeto, e está escrita no plano como coisa a não revisitar. Ele derruba de uma vez cargos, permissões granulares, convite por e-mail, onboarding, suporte a navegador antigo e otimização mobile. Um painel para quatro pessoas conhecidas, em desktop, é um problema diferente de um painel para mil desconhecidos, e fingir o contrário custaria semanas.
-
-      </p>
-      <p>
-        Metade do plano é uma lista do que não seria feito: chat da equipe, mapa de calor, assistir jogador ao vivo, catálogo de comandos, chamados, empregos, busca global, notas de moderação sobre jogador. Tudo isso ou já funciona melhor dentro do jogo, ou é operação de suporte que ninguém ali pediu. A lista de vetos é mais longa que a de telas.
-
-      </p>
-      <p class="doc__caveat">
-        O servidor é de um time de três. Este case cobre o painel web, a API que o alimenta e a integração entre os dois, que foram meus. Os scripts de jogo em Lua que já existiam no servidor não são meus e não estão contados aqui, com uma exceção que aparece na seção IV, onde precisei mexer em código de outra pessoa para a integração funcionar.
-
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== II · A DECISÃO ===================== -->
-  <section class="decision">
-    <div class="shell">
-      <div class="head">
-        <span class="head__folio" aria-hidden="true">II</span>
-        <h2 class="head__title">
-          Um traço vale mais que um número bonito
-
-        </h2>
+      </header>
+      <figure class="ix-figure">
+    <a href="../uploads/work/brava.webp" class="ix-zoom" data-enlarge aria-label="Ampliar imagem. Painel de economia da Cidade Brava com gráficos de entradas e saídas de moeda fictícia.">
+      <img src="../uploads/work/brava.webp" srcset="../uploads/work/brava-sm.webp 800w, ../uploads/work/brava.webp 1760w" sizes="(max-width: 920px) 100vw, 76vw" width="1760" height="1100" alt="Painel de economia da Cidade Brava com gráficos de entradas e saídas de moeda fictícia." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Tela de economia do protótipo local com dados simulados.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>Minha contribuição</h2>
+          <p>Desenvolvi o painel web, a API e o adaptador em Lua que consulta o servidor do time.</p>
+          <h2>Tecnologias</h2>
+          <p>React, TypeScript, Lua, MariaDB</p>
+          <h2>Evidência</h2>
+          <p>A integração reutiliza as funções administrativas que a equipe já mantinha no jogo.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>Consultar o servidor de fora do jogo</h2><p>A equipe administrava a cidade com comandos e ferramentas dentro do FiveM. Criei o painel e a integração para acompanhar a operação pelo navegador. O servidor e os recursos originais do jogo são trabalho do time.</p></section><section id="engenharia"><h2>Uma consulta, duas interfaces</h2><p>O adaptador em Lua encaminha as chamadas da API para as funções administrativas existentes. O painel e o jogo consultam a mesma lógica. Quando uma informação está indisponível a tela exibe um traço, preservando a diferença entre dado ausente e zero.</p></section>
+          <aside class="ix-more"><h2>Notas técnicas</h2>
+  <a href="../notas/index.html#espera">Quando as duas pontas funcionam sozinhas<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
       </div>
-
-      <div class="decision__body">
-        <p class="decision__lede">
-          Quando um dado não existe, a tela mostra um traço. Não mostra zero, não cai no dado de exemplo, não estima. E três indicadores da home continuam assim hoje, à vista de todo mundo.
-
-        </p>
-        <p>
-          O painel nasceu como maquete visual: treze telas com dados de exemplo escritos à mão, para validar layout e navegação antes de tocar no servidor. Isso funcionou bem, e deixou uma armadilha. Quando os dados reais chegaram, a home continuava com sete blocos de números fixos no código, herdados da maquete. A tela parecia ligada e não estava.
-
-        </p>
-        <p>
-          A saída fácil seria manter o dado de exemplo como reserva: se a API não responder, mostra o que a maquete mostrava. A tela nunca fica vazia e ninguém reclama. É exatamente por isso que é ruim. Um painel que sempre tem número não pode ser usado para decidir nada, porque quem olha não distingue o dado do enfeite.
-
-        </p>
-        <p>
-          Então os sete blocos saíram e o traço entrou. Sessões da semana, jogadores ativos na semana e receita em real aparecem como traço até hoje: os dois primeiros dependem de um registro de sessão que o servidor não guarda, o terceiro depende de um meio de pagamento que ainda não existe. O painel diz que não sabe, em vez de inventar. É a mesma regra que o resto deste portfólio segue, e aqui ela está dentro do produto.
-
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== III · A ARQUITETURA ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">III</span>
-      <h2 class="head__title">
-        Um adapter fino, de propósito
-
-      </h2>
-      <p class="head__note">
-        O servidor de jogo já tinha cerca de setenta funções administrativas escritas em Lua, com as consultas ao banco prontas. A questão era como alcançá-las de fora.
-
-      </p>
-    </div>
-
-    <ol class="svc">
-      <li class="svc__row">
-        <span class="svc__num">01</span>
-        <span class="svc__name">Nada de regra de negócio na API</span>
-        <span class="svc__note">O recurso Lua que criei só faz autenticação, roteamento e a chamada da função correspondente. Não duplica uma linha de SQL. Se o administrativo do servidor evoluir, o painel herda de graça, e não existe uma segunda versão da mesma consulta divergindo em silêncio.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">02</span>
-        <span class="svc__name">Um túnel no lugar de um IP</span>
-        <span class="svc__note">O servidor de jogo roda numa máquina doméstica atrás de NAT, sem IP público e sem TLS, porque o HTTP do FiveM é texto puro. Um túnel da Cloudflare resolve os três de uma vez: DNS, certificado e travessia de NAT, sem abrir porta no roteador de ninguém.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">03</span>
-        <span class="svc__name">Um hook por endpoint, com reserva</span>
-        <span class="svc__note">Toda tela lê por um hook próprio, e o hook conhece três caminhos: modo demonstração, dado real, e cache em memória quando a API falha. Permitiu migrar tela por tela em vez de trocar tudo de uma vez, e continuar desenvolvendo com o servidor desligado.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">04</span>
-        <span class="svc__name">Gráficos escritos à mão</span>
-        <span class="svc__note">Seis tipos de gráfico em SVG, sem biblioteca. Não é bravata: são séries pequenas com estilo muito específico, e a menor das bibliotecas conhecidas pesaria mais que os seis juntos.</span>
-      </li>
-    </ol>
-  </section>
-
-  <!-- ===================== IV · O QUE QUEBROU ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">IV</span>
-      <h2 class="head__title">
-        Três bugs que só existem na junção
-
-      </h2>
-      <p class="head__note">
-        No dia de ligar o painel em produção, nada apareceu. As três causas estavam encadeadas, e nenhuma delas aparece testando os dois lados separados.
-
-      </p>
-    </div>
-
-    <div class="doc__body">
-      <p>
-        As requisições ficavam penduradas para sempre. O framework de RPC do servidor tem dois transportes independentes: um para o jogo falar com o servidor, outro para um recurso falar com outro recurso. O administrativo só tinha registrado o primeiro, porque foi escrito pensando só em uso dentro do jogo. Minha API chamava pelo segundo, o evento saía e ninguém escutava. Não dava erro, não dava timeout: a chamada esperava uma resposta que nunca viria. A correção foi uma linha, registrar a mesma tabela de funções nos dois transportes, e o custo foi mexer em código que não era meu.
-
-      </p>
-      <p>
-        Resolvido o transporte, tudo respondia negando acesso. Cada função administrativa começa identificando quem chamou e conferindo o cargo. Numa chamada entre recursos não existe jogador do outro lado, então esse identificador vem zerado, e todas elas saíam pela porta do não autorizado. O padrão que apliquei nas dezessete funções usadas pelo painel deixa o caminho do jogador booleanamente idêntico ao original e libera só o caso da origem zero, que é a chamada interna. Ela já tinha sido autenticada antes, na borda HTTP.
-
-      </p>
-      <p>
-        Aí o front começou a quebrar ao percorrer as listas. As funções do administrativo já devolvem um objeto com a lista dentro, e meus handlers embrulhavam isso outra vez num objeto com o mesmo nome de campo. O front recebia a lista dois níveis abaixo de onde esperava e tentava iterar sobre um objeto. Só três endpoints tinham o problema: nos outros, o aninhamento era intencional e o front já contava com ele. Corrigir por atacado teria quebrado os que estavam certos.
-
-      </p>
-      <p class="doc__caveat">
-        A lição que ficou escrita no repositório: quando um recurso vai ser consumido por outro recurso, registrar os dois transportes desde o começo, porque custa duas linhas e a falha se manifesta como espera infinita, que é o sintoma mais caro de diagnosticar. E o que eu faria diferente: um teste de fumaça atravessando a pilha inteira, do HTTP até o banco, antes de migrar treze telas. Os três bugs eram de junção, e eu tinha testado os dois lados separados.
-
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== V · AUTENTICAÇÃO ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">V</span>
-      <h2 class="head__title">
-        Três autenticações, duas jogadas fora
-
-      </h2>
-      <p class="head__note">
-        A parte do projeto em que mais escrevi código que não sobreviveu, e a que mais vale contar.
-
-      </p>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">
-          Primeira: o identificador do jogo
-
-        </h3>
-        <p>
-          Login com o número interno que o jogo usa para o jogador, mais senha. Funcionava, e era ruim para gente: um número opaco não se lembra, não se recupera, e amarra a conta de administrador à existência de um personagem no jogo. Trocado por e-mail e senha.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Segunda: painel próprio, em Lua
-
-        </h3>
-        <p>
-          Tabela própria de administradores, hash com sal calculado no banco, sessões com token, e um comando de console para cadastrar, resetar senha e revogar. Zero dependência externa. Implementado inteiro e documentado.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          A pergunta que derrubou
-
-        </h3>
-        <p>
-          Logo depois de pronto, uma pergunta: por que console, se existe serviço gerenciado? Esqueci minha senha vira ir até a máquina do servidor e rodar um comando. Convidar alguém vira construir uma tela de cadastro. O custo estava no dia a dia, não na implementação, e a implementação era a única parte que estava pronta.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Terceira: identidade gerenciada
-
-        </h3>
-        <p>
-          A tabela própria, o comando de console e o arquivo inteiro foram apagados no dia seguinte. Recuperação de senha, cadastro e registro de acesso passaram a ser problema de outra pessoa. O front já mandava e-mail e senha desde a etapa anterior, então não precisou de uma linha.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Verificar sem chave compartilhada
-
-        </h3>
-        <p>
-          O Lua valida o token perguntando ao provedor, com resposta em cache por cinco minutos, em vez de verificar a assinatura localmente. Verificar local seria um dia de trabalho, exigiria uma chave no arquivo de configuração do servidor e um HMAC escrito à mão. A chamada em cache é mais simples e tem menos superfície para errar.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          O preço, dito antes de cobrar
-
-        </h3>
-        <p>
-          Passou a existir uma dependência externa: se o provedor cair, ninguém entra. O cache de cinco minutos limita o estrago a login novo e renovação de token, quem já está dentro continua. Está escrito como decisão consciente, não descoberto depois.
-
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== VI · O QUE EXISTE ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">VI</span>
-      <h2 class="head__title">
-        O que existe hoje
-      </h2>
-    </div>
-
-    <dl class="figures figures--paper">
-      <div class="figure">
-        <dt class="figure__label">Telas</dt>
-        <dd class="figure__value">13</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Com dado real</dt>
-        <dd class="figure__value">9</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Decisões registradas</dt>
-        <dd class="figure__value">30</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Usuários</dt>
-        <dd class="figure__value">4</dd>
-      </div>
-    </dl>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-        Também: catorze processos do servidor monitorados ao vivo, seis tipos de gráfico escritos em SVG, e um pacote de 186 KB comprimido. As trinta decisões estão num arquivo do repositório, cada uma com o motivo e, onde cabe, a condição para desfazer.
-
-      </p>
-      <p class="doc__caveat">
-        O que não está pronto, e por quê. O túnel sobe numa janela de terminal aberta na máquina do servidor: instalá-lo como serviço exige privilégio administrativo local que eu não tenho ali. Dois endpoints de baú continuam servidos por dado de exemplo, esperando o lado do servidor. Três indicadores mostram o traço da seção II. Nada disso foi auditado em acessibilidade e o layout responsivo nunca foi testado em aparelho físico: são limites aceitos para um painel de quatro pessoas em desktop, e ficam escritos aqui pelo mesmo motivo que ficam escritos no repositório.
-
-      </p>
-      <ul class="stack stack--lg">
-        <li>React 19</li><li>TypeScript</li><li>Vite 6</li><li>Tailwind CSS 4</li>
-        <li>Lua</li><li>FiveM</li><li>MariaDB</li><li>Supabase Auth</li><li>Cloudflare Tunnel</li><li>Vercel</li>
-      </ul>
-    </div>
-  </section>
-
+    </article>
+    <nav class="ix-next" aria-label="Mais projetos">
+      <a href="../projetos/tcc.html"><img src="../uploads/work/tcc.webp" srcset="../uploads/work/tcc-sm.webp 800w, ../uploads/work/tcc.webp 1600w" sizes="180px" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+      <span><small>Próximo projeto</small>Avaliação de competências</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Imagem ampliada">
+      <form method="dialog"><button type="submit" aria-label="Fechar" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
   </main>
-
-  <section class="doc__end shell">
-    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
-    <p class="doc__related">
-      Uma nota saiu deste case: <a href="/notas#espera">a espera infinita é o sintoma mais caro</a>.
-
-    </p>
-    <p class="doc__endnote">
-      Painel privado, sem link público. Quer ver o resto do trabalho, ou conversar sobre uma vaga?
-
-    </p>
-    <div class="doc__endcta">
-      <a class="btn btn--solid" href="/#projetos">
-        Ver os outros projetos
-      </a>
-      <a class="btn btn--ghost" href="/#contato">
-        Falar comigo
-      </a>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contato</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="E-mail copiado" data-failure="Selecione o e-mail para copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
     </div>
-    <p class="doc__date">
-      Atualizado em 5 de agosto de 2026
-
-    </p>
-  </section>
-
-</div>
-
-<script src="../assets/main.js" defer></script>
+    <a href="#topo">Início<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../src/editions/indice/main.js" defer></script>
+<script src="../assets/editions/inner.js" defer></script>
 </body>
 </html>

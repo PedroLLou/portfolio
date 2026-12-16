@@ -1,81 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Estúdio Motion · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="Ferramenta interna para produção de vídeos de motion graphics em código, da organização à renderização." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="theme-color" content="#14243a" />
-<link rel="canonical" href="https://www.pedrolou.dev/projetos/estudio-motion" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/estudio-motion" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/estudio-motion" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/estudio-motion" />
-<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/projetos/estudio-motion" />
-<meta property="og:title" content="Estúdio Motion · Estudo de caso · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Ferramenta interna para produção de vídeos de motion graphics em código, da organização à renderização." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/estudio-motion.jpg" />
-<meta property="og:image:alt" content="Estúdio Motion" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="../assets/fonts.css" />
-<link rel="stylesheet" href="../assets/styles.css" />
-<link rel="stylesheet" href="../assets/cinematic.css" />
-<link rel="stylesheet" href="../assets/casebook.css?v=professional-5" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "@id": "https://www.pedrolou.dev/projetos/estudio-motion#artigo",
-  "headline": "Estúdio Motion · Estudo de caso",
-  "description": "Ferramenta interna para produção de vídeos de motion graphics em código, da organização à renderização.",
-  "url": "https://www.pedrolou.dev/projetos/estudio-motion",
-  "image": "https://www.pedrolou.dev/uploads/estudio-motion.jpg",
-  "inLanguage": "pt-BR",
-  "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
-  "author": {
-    "@type": "Person",
-    "@id": "https://www.pedrolou.dev/#pedro",
-    "name": "Pedro Lourençoni Lima"
-  },
-  "keywords": "JavaScript, C#, HyperFrames, HTML / CSS, FFmpeg"
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio Motion · Pedro Lourençoni Lima</title>
+<meta name="description" content="Um estúdio para montar, revisar e renderizar vídeos de motion design em código.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/estudio-motion">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/estudio-motion">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/estudio-motion">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/estudio-motion">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Estúdio Motion · Pedro Lourençoni Lima">
+<meta property="og:description" content="Um estúdio para montar, revisar e renderizar vídeos de motion design em código.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/estudio-motion">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/estudio-motion.webp">
+<meta property="og:image:alt" content="Quadro do reel com tipografia branca e uma forma dourada sobre fundo preto.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Estúdio Motion","description":"Um estúdio para montar, revisar e renderizar vídeos de motion design em código.","url":"https://www.pedrolou.dev/projetos/estudio-motion","inLanguage":"pt-BR","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Desenvolvedor full stack","url":"https://www.pedrolou.dev/","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/estudio-motion.webp","headline":"Estúdio Motion","keywords":"JavaScript, C#, HyperFrames, FFmpeg"}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/editions/base.css">
+<link rel="stylesheet" href="../assets/editions/inner.css">
+<link rel="stylesheet" href="../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">Pular para o conteúdo</a>
-<div class="page page--doc page--new-case">
-<header class="doc__top shell">
-<div class="doc__nav"><a class="doc__back" href="/#projetos"><span aria-hidden="true">←</span>Portfólio</a><div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/projetos/estudio-motion" aria-current="true">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/estudio-motion">EN</a></div></div>
-<figure class="case-cover"><img src="../uploads/estudio-motion.jpg" alt="Estúdio Motion" width="1920" height="1080" fetchpriority="high" /><figcaption>Exemplo de vídeo em HyperFrames feito para este portfólio</figcaption></figure>
-<h1 class="doc__title">Estúdio Motion</h1>
-<p class="doc__lede">Ferramenta interna para produção de vídeos de motion graphics em código, da organização à renderização.</p>
-<dl class="doc__meta"><div><dt>Papel</dt><dd>Arquitetura, automação e desenvolvimento</dd></div>
-<div><dt>Contexto</dt><dd>CLI, painel e renderização</dd></div>
-<div><dt>Situação</dt><dd>Ferramenta interna em evolução</dd></div>
-<div><dt>Repositório</dt><dd>Privado</dd></div></dl>
-</header>
-<main>
-<section id="resumo" class="section shell"><div class="head"><h2 class="head__title">Visão geral</h2><ul class="case-tech"><li>JavaScript</li><li>C#</li><li>HyperFrames</li><li>HTML / CSS</li><li>FFmpeg</li></ul></div><dl class="glance"><div><dt>Problema</dt><dd>Produzir vídeos repetidamente exige organizar identidades, fontes, mídia, revisões e arquivos de entrega sem perder consistência.</dd></div>
-<div><dt>Solução</dt><dd>Estúdio com CLI e painel desktop para preparar projetos independentes, reaproveitar temas e acompanhar a produção.</dd></div>
-<div><dt>Minha contribuição</dt><dd>Estrutura de marcas e temas, organização de projetos, integração com HyperFrames e fluxo de revisão e fechamento.</dd></div>
-<div><dt>Resultado demonstrável</dt><dd>Reel pessoal de 15 segundos em HyperFrames, renderizado em 1920 × 1080 a 60 fps. É um exemplo independente da tecnologia de produção.</dd></div></dl></section>
-<section id="fluxo" class="section shell case-wide"><div class="head"><h2 class="head__title">Como funciona</h2></div><ol class="case-flow"><li><span class="case-step" aria-hidden="true">1</span><h3>Preparar</h3><p>Marca, tema, briefing e ativos de um projeto.</p></li>
-<li><span class="case-step" aria-hidden="true">2</span><h3>Produzir</h3><p>Composições e animações em código, com revisão por tempo.</p></li>
-<li><span class="case-step" aria-hidden="true">3</span><h3>Conferir e renderizar</h3><p>Verificação de conteúdo, layout e entrega do arquivo final.</p></li></ol></section>
-<section id="engenharia" class="section shell"><div class="head"><h2 class="head__title">Decisões de engenharia</h2></div><div class="case-decisions"><article><h3>Projetos autocontidos</h3><p>Cada peça tem referências e arquivos próprios; a identidade reutilizável fica separada da composição.</p></article>
-<article><h3>Revisão rastreável</h3><p>Notas associadas a instantes do vídeo orientam as correções e a conferência antes de fechar.</p></article>
-<article><h3>Renderização por código</h3><p>HyperFrames monta as composições e animações e permite verificar o resultado renderizado antes da entrega.</p></article></div></section>
-<section class="section shell case-wide"><div class="head"><h2 class="head__title">Exemplo de produção</h2></div><div class="case-video"><video controls preload="none" playsinline poster="/uploads/estudio-motion.jpg" src="../uploads/estudio-motion.mp4" aria-label="Portfolio motion showreel"></video><div class="case-video-meta"><span>15 s</span><span>1920 × 1080</span><span>60 fps</span><span>HyperFrames</span></div><p>Reel pessoal com tipografia animada, interfaces de projetos e trilha original. Sem narração.</p></div></section>
-<section id="estado" class="section shell"><div class="head"><h2 class="head__title">Estado e limites</h2></div><div class="doc__body"><p class="doc__caveat">Ferramenta interna em evolução. O reel exibido é uma produção separada para este portfólio, não uma entrega a cliente nem prova de publicação automática pelo estúdio.</p></div></section>
-</main>
-<section class="doc__end shell"><p class="doc__endnote">Veja os outros projetos</p><div class="doc__endcta"><a class="btn btn--solid" href="/projetos">Todos os projetos ↗</a><a class="btn btn--ghost" href="/#contato">Contato</a></div></section>
-</div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Pular para o conteúdo</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Principal">
+        <a data-section="projetos" href="../index.html#projetos">Projetos</a>
+        <a data-section="experiencia" href="../index.html#experiencia">Experiência</a>
+        <a data-section="competencias" href="../index.html#competencias">Competências</a>
+        <a href="../notas/index.html">Notas</a>
+        <a class="idx-language" href="../en/projetos/estudio-motion.html" hreflang="en" lang="en" aria-label="English"><span aria-hidden="true">PT</span> EN</a>
+      </nav>
+    </div>
+  </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>Todos os projetos</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Vídeo em código</span><span>Ferramenta interna</span><span>2026</span></div>
+        <h1>Estúdio Motion</h1>
+        <p>Um estúdio para montar, revisar e renderizar vídeos de motion design em código.</p>
+
+      </header>
+      <figure class="ix-figure">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="../uploads/work/estudio-motion.webp" src="../uploads/estudio-motion.mp4" aria-label="Reel do portfólio"></video>
+        <figcaption>Reel pessoal de novembro de 2026. Tipografia animada e telas do Didata, Kyber CRM e Brava.gg, com música e sem narração.</figcaption>
+      </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>Minha contribuição</h2>
+          <p>Desenvolvi a CLI, o painel desktop e o fluxo de revisão por tempo de vídeo.</p>
+          <h2>Tecnologias</h2>
+          <p>JavaScript, C#, HyperFrames, FFmpeg</p>
+          <h2>Evidência</h2>
+          <p>Reel do portfólio em HyperFrames, com 15 segundos em 1080p a 60 fps.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>O que fica com cada vídeo</h2><p>Separei os recursos de marca dos arquivos de cada composição. Ao começar uma peça, a ferramenta prepara fontes, referências e mídia no próprio projeto. Assim, consigo voltar a uma versão anterior quando a identidade visual muda.</p></section><section id="engenharia"><h2>Revisar no segundo certo</h2><p>O painel associa observações ao instante do vídeo e a CLI organiza as etapas até a renderização. O reel é uma peça independente feita para este portfólio com a mesma tecnologia. Ele conserva as interfaces da época.</p></section>
+
+        </div>
+      </div>
+    </article>
+    <nav class="ix-next" aria-label="Mais projetos">
+      <a href="../projetos/codex-dictation.html"><img src="../uploads/work/codex-dictation.webp" srcset="../uploads/work/codex-dictation-sm.webp 800w, ../uploads/work/codex-dictation.webp 1600w" sizes="180px" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+      <span><small>Próximo projeto</small>Codex Dictation</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Imagem ampliada">
+      <form method="dialog"><button type="submit" aria-label="Fechar" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
+  </main>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contato</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="E-mail copiado" data-failure="Selecione o e-mail para copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+    </div>
+    <a href="#topo">Início<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../src/editions/indice/main.js" defer></script>
 </body>
 </html>

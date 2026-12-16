@@ -1,6 +1,40 @@
-# pedrolou.dev — portfólio
+# pedrolou.dev
 
-## Versão atual: redesign profissional (29/11/2026)
+## Portfólio bilíngue · 16 de dezembro de 2026
+
+**Índice** é o design escolhido para as 28 páginas do portfólio. Abra [a página inicial](index.html) ou [a versão em inglês](en/index.html) diretamente no navegador.
+
+### Gerar e verificar
+
+```powershell
+npm.cmd run build
+```
+
+O comando gera a Índice na raiz, com links relativos, e em `public/`, com URLs limpas para a Vercel. Valida idiomas, metadados, âncoras, imagens, documentos e links internos. O build usa os módulos nativos do Node.js e os arquivos de mídia já preparados.
+
+- `npm.cmd run check` repete a validação da raiz e de `public/`.
+- `npm.cmd run preview:build` atualiza a raiz e gera o comparador local em `versoes/index.html`. As alternativas Galeria e Retrato ficam disponíveis apenas nas prévias.
+- Após o build, `npm.cmd run test:browser` atualiza as prévias e testa a raiz, as duas línguas, páginas de projeto, vídeo, comparador e o pacote local de publicação. Requer Playwright acessível ao Node e Chromium. A variável opcional `CHROME_PATH` escolhe um Chrome instalado. As capturas ficam em `.experience-build/editions/`.
+
+### Onde editar
+
+| Conteúdo | Fonte |
+| --- | --- |
+| Perfil, carreira, sites, repositórios e notas | `src/editions/content.mjs` |
+| Textos e evidências dos estudos de caso | `src/editions/projects.mjs` |
+| Caminhos, idioma, tamanhos e imagens | `src/editions/context.mjs` |
+| Página inicial, cabeçalho, rodapé e interação | `src/editions/indice/` |
+| Arquivo, notas e estudos | `src/editions/inner.mjs` e `assets/editions/` |
+| Prévia local | `src/editions/compare.html` |
+| Metadados, rotas e sitemap | `scripts/generate.mjs` |
+| Currículos e cartões de compartilhamento | `scripts/resume.mjs` e `scripts/social.mjs` |
+
+Os dois últimos scripts são opcionais e usam Playwright. A variável `CV_PHONE` inclui o telefone no currículo ao regenerar. Os PDFs e cartões atuais estão prontos em `uploads/`. Consulte [a origem das imagens e evidências](docs/redesign-minimalista.md) antes de atualizar o conteúdo. Os documentos HTML das rotas finais são gerados e os HTML antigos em `src/` ficaram fora do gerador.
+
+<details>
+<summary>Histórico anterior a dezembro de 2026</summary>
+
+## Redesign profissional (29/11/2026)
 
 Portfólio bilíngue voltado a recrutadores, clientes e parceiros. A página inicial é HTML estático, com uma identidade em azul-marinho, azul-cobalto e branco, tipografia Space Grotesk, fotografia real, projetos com resumos concisos, contribuições individuais, trajetória profissional e contato. Os estudos de caso e o arquivo de projetos usam a mesma identidade. FiveM Optimizer, Kyber Copilot e Estúdio Motion têm cases próprios bilíngues, com capturas de desenvolvimento/demonstração e reel de exemplo.
 
@@ -436,3 +470,5 @@ Execute `npm ci` e `npm run build` para compilar a home PT/EN e conferir a hero,
 ## Atualização profissional — 29/11/2026
 
 Os estudos de caso incluem Didata, Kyber CRM, TCC em equipe e Brava. O foco é explicar a contribuição individual e separar resultados datados de métricas atuais. Os currículos PT/EN são versões de uma página, atualizadas nesta data.
+
+</details>

@@ -1,19 +1,29 @@
-import {cp, mkdir} from 'node:fs/promises';
+import {copyFileSync, existsSync, mkdirSync, readdirSync} from 'node:fs';
 import path from 'node:path';
-const output = 'public';
-const copy = async (file) => {
-  const target = path.join(output, file);
-  await mkdir(path.dirname(target), {recursive:true});
-  await cp(file, target, {recursive:true});
-};
-// Only generated pages and their public runtime assets are deployed.
-for (const file of ['index.html','en','projetos','notas','favicon.svg','robots.txt','sitemap.xml',
-  'assets/fonts.css','assets/fonts','assets/styles.css','assets/main.js','assets/cinematic.css',
-  'assets/professional.css','assets/casebook.css','assets/professional-motion.js',
-  'assets/vendor/lenis-1.3.26.min.js','assets/vendor/lenis-1.3.26.css','assets/vendor/lenis-LICENSE.txt',
-  'uploads/brava-dashboard.webp','uploads/codex-dictation.png','uploads/curriculo-en.pdf','uploads/curriculo-pt.pdf',
-  'uploads/fivem-optimizer.png','uploads/fivem-optimizer-test.png','uploads/kyber-copilot.png','uploads/estudio-motion.jpg','uploads/estudio-motion.mp4',
-  'uploads/didata-560.webp','uploads/didata.webp','uploads/hero-900.webp','uploads/hero.webp',
-  'uploads/hero-nova.jpeg','uploads/kyber-crm-1000.webp','uploads/kyber-crm-640.webp','uploads/kyber-crm.webp',
-  'uploads/og-card.jpg','uploads/og-kyber-crm.jpg','uploads/pedro.jpg','uploads/pedro.webp']) await copy(file);
-console.log('Public output created: '+output);
+import {context} from '../src/editions/context.mjs';
+import {generate,selected,styles} from './generate.mjs';
+
+// The local comparison lives in a separate, optional build.
+await generate(selected,'.','root');
+const output='public';
+await generate(selected,output);
+function copy(source,dest=source){
+  const target=path.join(output,dest);
+  mkdirSync(path.dirname(target),{recursive:true});
+  copyFileSync(source,target);
+}
+const data=context('pt');
+const work=new Set([...data.projects,...data.sites].map(p=>p.id));
+for(const p of data.projects)for(const [id] of Object.values(p.illustrations||{}))work.add(id);
+for(const id of work)for(const suffix of ['','-sm'])copy('uploads/work/'+id+suffix+'.webp');
+for(const name of ['favicon.svg','robots.txt','uploads/pedro.webp','uploads/estudio-motion.mp4',
+  'uploads/curriculo-pt.pdf','uploads/curriculo-en.pdf','uploads/portfolio-pt.jpg','uploads/portfolio-en.jpg',
+  ...styles,'assets/editions/inner.js'])copy(name);
+for(const name of readdirSync('assets/fonts')){
+  if(/\.(woff2|txt)$/i.test(name))copy('assets/fonts/'+name);
+}
+for(const name of ['style.css','main.js']){
+  const file='src/editions/'+selected+'/'+name;
+  if(name==='style.css'||existsSync(file))copy(file,'assets/editions/'+selected+'/'+name);
+}
+console.log('Public build ready for '+selected+'.');

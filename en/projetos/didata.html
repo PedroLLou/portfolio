@@ -1,541 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Didata · Case study · Pedro Lourençoni Lima</title>
-<meta name="description" content="AI SaaS for teachers: material anchored in the Brazilian curriculum, photo-based exam grading with Vision, and the rule that no grade is closed by machine." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
-<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/didata" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/didata" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="icon" href="../../favicon.svg?v=20260912" type="image/svg+xml" />
-
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/didata" />
-<meta property="og:title" content="Didata · Case study · Pedro Lourençoni Lima" />
-<meta property="og:description" content="AI SaaS for teachers: material anchored in the Brazilian curriculum, photo-based exam grading with Vision, and the rule that no grade is closed by machine." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Didata case study" />
-<meta property="og:locale" content="en_US" />
-<meta property="og:locale:alternate" content="pt_BR" />
-<meta name="twitter:card" content="summary_large_image" />
-
-<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="stylesheet" href="../../assets/fonts.css" />
-<link rel="stylesheet" href="../../assets/styles.css" />
-<link rel="stylesheet" href="../../assets/cinematic.css" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://www.pedrolou.dev/en/projetos/didata#artigo",
-      "headline": "Didata, a case study",
-      "description": "AI SaaS for Brazilian teachers: generation anchored in the national curriculum, photo-based exam grading, and the rule that no grade is closed by the machine.",
-      "url": "https://www.pedrolou.dev/en/projetos/didata",
-      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
-      "inLanguage": "en",
-      "datePublished": "2026-08-05",
-      "dateModified": "2026-08-05",
-      "author": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/en#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/en"
-      },
-      "publisher": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/en#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/en"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.pedrolou.dev/en/projetos/didata"
-      },
-      "isPartOf": {
-        "@id": "https://www.pedrolou.dev/en#site"
-      },
-      "keywords": "education SaaS, applied AI, Next.js, TypeScript, PostgreSQL, Prisma, Vision, automated exam grading, curriculum alignment, RAG",
-      "about": {
-        "@type": "SoftwareApplication",
-        "name": "Didata",
-        "applicationCategory": "EducationalApplication",
-        "url": "https://usedidata.com.br"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Portfolio",
-          "item": "https://www.pedrolou.dev/en"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Projects",
-          "item": "https://www.pedrolou.dev/en#projetos"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Didata"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/assets/casebook.css?v=professional-2" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Didata · Pedro Lourençoni Lima</title>
+<meta name="description" content="Teachers plan lessons, build tests and review answers from a photo.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/didata">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/didata">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/didata">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/didata">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Didata · Pedro Lourençoni Lima">
+<meta property="og:description" content="Teachers plan lessons, build tests and review answers from a photo.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/didata">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/didata.webp">
+<meta property="og:image:alt" content="Didata homepage with an illustrated classroom and options to create materials or review tests.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Didata","description":"Teachers plan lessons, build tests and review answers from a photo.","url":"https://www.pedrolou.dev/en/projetos/didata","inLanguage":"en","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Full-stack developer","url":"https://www.pedrolou.dev/en","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/didata.webp","headline":"Didata","keywords":"TypeScript, Next.js, PostgreSQL, Prisma, pgvector"}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/editions/base.css">
+<link rel="stylesheet" href="../../assets/editions/inner.css">
+<link rel="stylesheet" href="../../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">
-  Skip to content
-</a>
-
-<div class="page page--doc">
-
-  <header class="doc__top shell">
-    <div class="doc__nav">
-      <a class="doc__back" href="/en/#projetos">
-        <span aria-hidden="true">←</span>
-        Portfolio
-      </a>
-      <div class="langswitch" role="group" aria-label="Idioma / Language">
-        <a class="langswitch__btn" href="/projetos/didata">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/didata" aria-current="true">EN</a>
-      </div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Skip to content</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../../en/index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Main">
+        <a data-section="projetos" href="../../en/index.html#projetos">Projects</a>
+        <a data-section="experiencia" href="../../en/index.html#experiencia">Experience</a>
+        <a data-section="competencias" href="../../en/index.html#competencias">Skills</a>
+        <a href="../../en/notas/index.html">Notes</a>
+        <a class="idx-language" href="../../projetos/didata.html" hreflang="pt" lang="pt" aria-label="Português"><span aria-hidden="true">EN</span> PT</a>
+      </nav>
     </div>
-
-<figure class="case-cover"><img src="../../uploads/didata.webp" alt="Página do Didata" width="1120" height="840" fetchpriority="high"></figure>
-    <h1 class="doc__title doc__title--didata">Didata</h1>
-
-    <p class="doc__lede">SaaS for teachers: lesson planning, teaching materials and exam transcription from photos.</p>
-
-    <dl class="doc__meta">
-      <div>
-        <dt>Role</dt>
-        <dd>Sole author, from product to deploy</dd>
-      </div>
-      <div>
-        <dt>Context</dt>
-        <dd>Kyber Tech, flagship</dd>
-      </div>
-      <div>
-        <dt>Status</dt>
-        <dd>In production, with a free and a paid plan</dd>
-      </div>
-      <div>
-        <dt>Access</dt>
-        <dd><a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br ↗</a></dd>
-      </div>
-    </dl>
   </header>
-
-  <main>
-
-  <!-- ===================== 0 · EM UM MINUTO ===================== -->
-  <section id="resumo" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">0</span>
-      <h2 class="head__title">
-        The case in one minute
-      </h2>
-    </div>
-    <dl class="glance">
-      <div>
-        <dt>Problem</dt>
-        <dd>Teachers prepare lessons, activities and exams, and grade them, outside class hours, with little time and little technical familiarity.</dd>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../../en/projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>All projects</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Education</span><span>Live product</span><span>2026</span></div>
+        <h1>Didata</h1>
+        <p>Teachers plan lessons, build tests and review answers from a photo.</p>
+        <div class="ix-actions"><a class="ix-link" href="https://usedidata.com.br/">Visit Didata<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </header>
+      <figure class="ix-figure">
+    <a href="../../uploads/work/didata.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. Didata homepage with an illustrated classroom and options to create materials or review tests.">
+      <img src="../../uploads/work/didata.webp" srcset="../../uploads/work/didata-sm.webp 800w, ../../uploads/work/didata.webp 1680w" sizes="(max-width: 920px) 100vw, 76vw" width="1680" height="1050" alt="Didata homepage with an illustrated classroom and options to create materials or review tests." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Public Didata homepage, December 2026.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>My contribution</h2>
+          <p>I built the product from the interface through billing and integrated the AI models.</p>
+          <h2>Technologies</h2>
+          <p>TypeScript, Next.js, PostgreSQL, Prisma, pgvector</p>
+          <h2>Evidence</h2>
+          <p>On December 8, 2026, the CI run recorded 5,303 passing tests across 607 files.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>From a topic to a printed test</h2><p>Teachers choose a class and topic. Didata uses embeddings in PostgreSQL to find relevant Brazilian curriculum references and generate the material. Each test comes with a student copy and a separate answer key.</p></section><section id="engenharia"><h2>Who decides the grade</h2><p>I separated reading the photo from grading it. AI transcribes written answers and the teacher assigns the score. For multiple-choice questions the interface flags uncertain readings. Suggestions and confirmed answers have distinct states.</p></section><section id="estado"><h2>Billing is part of the product</h2><p>I integrated Asaas and handled payment reconciliation. The application reserves usage before calling an AI model. Automated tests enforce this rule on content generation routes.</p></section>
+          <aside class="ix-more"><h2>Engineering notes</h2>
+  <a href="../../en/notas/index.html#sugerida">AI transcription and the teacher’s grade<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="../../en/notas/index.html#pooler">The deployment that only stopped at timeout<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="../../en/notas/index.html#server-action">Why uploads got their own route<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
       </div>
-      <div>
-        <dt>Solution</dt>
-        <dd>A SaaS that generates material anchored in the Brazilian curriculum, reads exams from photos and organises grades by class, with a free and a paid plan.</dd>
-      </div>
-      <div>
-        <dt>My contribution</dt>
-        <dd>Sole author: product, interface, back end, AI integrations, billing, tests and deploy.</dd>
-      </div>
-      <div>
-        <dt>Technical decisions</dt>
-        <dd>The AI suggests and the teacher confirms: no grade is closed by the machine. Embedding-based retrieval (RAG) over curriculum sources. Product invariants become tests that fail CI, such as quota reserved on every AI route and prompt-injection neutralisation.</dd>
-      </div>
-      <div>
-        <dt>Verifiable results</dt>
-        <dd>Live at <a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br</a>. CI run of 28 September 2026: 2,837 tests passing across 281 files, with lint, type checks and build in the same workflow.
-          <small>No user, revenue or accuracy figures: they have not been reliably measured, so they do not appear here.</small></dd>
-      </div>
-    </dl>
-  </section>
-
-  <!-- ===================== I · O PROBLEMA ===================== -->
-  <section id="problema" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">I</span>
-      <h2 class="head__title">
-        The problem
-      </h2>
-    </div>
-    <div class="doc__body">
-      <p>
-
-        The user is a teacher, from early years to higher education, weighted toward middle and high school, plus private tutors and language and prep-course teachers. The usage context is low technical familiarity and work done between classes, at night, on weekends. What they need is to turn a topic into finished material, grade exams and follow the class.
-      </p>
-      <p>
-
-        On exactly where the teacher's time goes, there is no field research in the repository. No interviews, no surveys, no notes from talking to a real teacher. What exists is the user description in the product document, which is positioning, not collected data. I would rather write that down than present positioning as research.
-      </p>
-      <p>
-
-        The verifiable trace of user contact is small and lives in the code. There was a beta programme, shut down in July 2026, and two decisions carry the feedback date in their comments: multi-page exams, up to five photos per student in one grading pass, and sending every page in a single call so the full answer sheet is assembled at once.
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== II · A DECISÃO ===================== -->
-  <section class="decision">
-    <div class="shell">
-      <div class="head">
-        <span class="head__folio" aria-hidden="true">II</span>
-        <h2 class="head__title">
-
-          The AI suggests, the teacher confirms
-        </h2>
-      </div>
-
-      <div class="decision__body">
-        <p class="decision__lede">
-
-          No pedagogical decision, grade, correction or feedback is closed by the machine. Every answer the AI reads is born with a suggested status, without exception, including the high-confidence ones.
-        </p>
-        <p>
-
-          It is a choice, not a limitation. The model returns one alternative per question plus a confidence score from 0 to 100. Writing the grade straight through above a threshold would be trivial. The system does not: suggested and confirmed are distinct states in the database, and the official report card only counts cells the teacher confirmed.
-        </p>
-        <p>
-
-          The cost in convenience is real and was paid deliberately. On an exam of 30 students by 10 questions that is 300 readings to accept. The mitigation was not to loosen the rule, it was to lower the cost of accepting: batch confirmation for the high-confidence ones, and a queue that surfaces what needs attention first. The queue's bias is declared and errs toward caution: a question with no reading at all counts as uncertain.
-          </p>
-        <p>
-
-          The same rule binds material generation. Every prompt carries the instruction to review and adapt before using it in class.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== III · CURRÍCULO ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">III</span>
-      <h2 class="head__title">
-
-        The Brazilian curriculum, and the limit of what it guarantees
-      </h2>
-      <p class="head__note">
-
-        This is where the case has to be honest, because the mechanism is more modest than the promise would suggest.
-      </p>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">
-
-          Class context resolves the code range
-        </h3>
-        <p>
-
-          Grade, subject and teacher type resolve a BNCC range. For 9th-grade maths it returns EF09MA01 to EF09MA24, with the topics. That line goes into the user prompt, never the system prompt, because the system prompt is constant and feeds provider caching.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          The cases a naive regex would break on
-        </h3>
-        <p>
-
-          Higher education gets no codes at all, since it does not follow the BNCC. Early years get fields of experience instead of skills. And "3rd year" is only treated as high school when the grade or the teacher type says so, because a 3rd year of primary school exists too.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          Six state curricula over one spine
-        </h3>
-        <p>
-
-          GO, SP, MG, RJ, RS and BA have their own module. The design rests on a legal fact: state curricula adopt BNCC codes, and what changes is the axis of regional contextualisation. So the spine lives in one file and each state contributes only the header and the axis, such as Goianidade in the Goiás document.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          The source travels with it
-        </h3>
-        <p>
-
-          Each module declares source and version, and the block injected into the prompt carries the citable line: authority, document, year, and the instruction to cite the BNCC code because it matches the state document and can be checked against the official PDF.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          What this does not guarantee
-        </h3>
-        <p>
-
-          There is no deterministic validation of the cited code against an official list. The two post-generation validators check the answer-key marker, the point total, the question count and the slide palette. None looks at BNCC codes. Validating against an official list is open work, and the repository records why it has not been done: no real corpus yet.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          So the real differentiator is elsewhere
-        </h3>
-        <p>
-
-          Grade, subject, code range, regional axis and citable source enter the prompt without the teacher typing anything, on every generation for that class. Against using ChatGPT directly, that is the gain, not formal citation checking. It is worth saying which one it is.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== IV · CORREÇÃO POR FOTO ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">IV</span>
-      <h2 class="head__title">
-        From photo to grade
-      </h2>
-    </div>
-
-    <ol class="svc">
-      <li class="svc__row">
-        <span class="svc__num">01</span>
-        <span class="svc__name">Client-side compression</span>
-        <span class="svc__note">2048px on the long edge, JPEG 0.82, only above 1.5MB and never upscaling. Phone cameras produce 4 to 12MB and the server was rejecting them with a generic error.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">02</span>
-        <span class="svc__name">Server-side guards</span>
-        <span class="svc__note">8MB per photo, up to 5 per student, restricted MIME types and magic-byte verification before any processing.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">03</span>
-        <span class="svc__name">Partition by status</span>
-        <span class="svc__note">Anything already suggested or confirmed is left alone. Re-uploading does not erase work, and if everything is processed Vision is not called at all.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">04</span>
-        <span class="svc__name">Vision with forced tool use</span>
-        <span class="svc__note">Claude Haiku 4.5, all of a student's pages in one call. Output comes through a tool schema, not free-text JSON, because prose around it was killing the whole photo at parse time.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">05</span>
-        <span class="svc__name">Conservative persistence</span>
-        <span class="svc__note">One answer per question, with the AI's alternative and its confidence. The final grade reads a different field, the only one the teacher writes.</span>
-      </li>
-    </ol>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-
-        When reading fails there are three separate paths by failure type. A retryable error falls back to GPT-4o with an identical schema and logs a warning tagged with primary and fallback; 4xx errors and invalid schemas propagate without a retry. A question that came back unread becomes an error state and enters a missing-answers counter. And absent confidence is treated as low: no signal counts against the AI, not for it.
-      </p>
-      <p>
-
-        Accuracy is measured by teacher disagreement, and only over answers the teacher confirmed, because counting unconfirmed ones as agreement would inflate the result in the AI's favour. Two readings: per question, the share of readings the teacher changed, flagged above 20%; and per confidence band, to answer whether the AI is wrong more often where it claimed less confidence. If divergence is equal across bands, the signal does not discriminate and the uncertainty queue gives false comfort. None of it shows before 10 confirmations, to avoid percentages over a tiny sample.
-      </p>
-      <p class="doc__caveat">
-
-        Accuracy numbers do not exist. There is no labelled test set and no evaluation report. The Vision mock states in its own header that it exercises the machinery around the AI and does not test whether it reads handwriting. The divergence instrumentation is what stands in for an offline metric: it measures in use, not before.
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== V · ARQUITETURA ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">V</span>
-      <h2 class="head__title">
-        Architecture
-      </h2>
-      <p class="head__note">
-
-        Next.js 16 on a single Vercel deployment, no separate service, no queue and no worker. Long work is streamed inside the request; periodic work is four cron jobs.
-      </p>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">Authorization in the app, RLS as depth</h3>
-        <p>
-
-          The opposite of Kyber CRM, deliberately. Prisma connects as a role that bypasses RLS, so authorization is the application's job. RLS exists in case someone talks to Postgres through the Supabase client, with force enabled and an explicit deny all on tables without a policy.
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Isolation by teacher and by school</h3>
-        <p>
-
-          Every teacher query filters by owner. Schools are multi-tenant by organisation, with context resolved in one place and only approved members counted. The invariant forbidding the school surface from reading unpublished third-party content is a test, not a paragraph: it fails CI.
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Four layers of AI cost control</h3>
-        <p>
-
-          Quota reserved in a serializable transaction, closing the race between counting and creating; a burst throttle; complexity routing through a deterministic classifier that does not call an AI to decide; and prompt caching plus source dedupe by hash. Every call records the model the response actually came from, never hardcoded.
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Export that respects the paper</h3>
-        <p>
-
-          PDF, DOCX, PPTX and CSV. Equations go through KaTeX on the web and MathJax plus SVG-to-PNG in the PDF. AI text is cleaned before printing, because the renderer does not parse markdown and HTML comments were leaking onto the student's sheet.
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Governance that costs CI time</h3>
-        <p>
-
-          A constitution with numbered invariants, immutable ADRs and specs with acceptance criteria. The expensive invariants are tests: CI fails if a new AI route does not reserve quota, or if a prompt builder does not neutralise injection.
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">A read-only MCP server to operate it</h3>
-        <p>
-
-          Seven tools for health, usage, cost, failures, grading, business and feedback. Local, over stdio, outside the deployment. The weekly summary cron reuses the same queries instead of having its own.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== VI · NÚMEROS ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">VI</span>
-      <h2 class="head__title">
-        What exists today
-      </h2>
-    </div>
-
-    <dl class="figures figures--paper">
-      <div class="figure">
-        <dt class="figure__label">Unit tests</dt>
-        <dd class="figure__value">1.595</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Data models</dt>
-        <dd class="figure__value">34</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">State curricula</dt>
-        <dd class="figure__value">6</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Migrations</dt>
-        <dd class="figure__value">86</dd>
-      </div>
-    </dl>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-
-        Counts as of 5 August 2026; the test figure in the summary comes from the 28 September CI run. Also: 111 pages, 32 route handlers, 60 Server Action files, 906 TypeScript files, 33 end-to-end test blocks across 9 specs, 33 production dependencies and 798 commits since May 2026. Test coverage does not exist: no script collects it, so quoting a percentage would be inventing one.
-      </p>
-      <p class="doc__caveat">
-
-        Usage numbers do not exist, and this case publishes none. There is no count of active teachers, generated materials, schools or revenue. The product is live with a free and a paid plan, but was never announced. The Vision cost meter and the divergence instrumentation are already built: the choice is to measure in use, not to publish an estimate. Didata's own product document forbids fabricated social proof, and the same rule applies here.
-      </p>
-      <ul class="stack stack--lg">
-        <li>Next.js 16</li><li>React</li><li>TypeScript</li><li>Prisma 7</li><li>PostgreSQL</li>
-        <li>Supabase</li><li>pgvector</li><li>Anthropic</li><li>OpenAI</li><li>Vision</li><li>RAG</li><li>Vercel</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===================== VII · O QUE QUEBROU ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">VII</span>
-      <h2 class="head__title">
-        What broke, in three acts
-      </h2>
-      <p class="head__note">
-
-        The best documented failure is infrastructure, not product, and the three acts are linked.
-      </p>
-    </div>
-
-    <div class="doc__body">
-      <p>
-
-        The migration that never ran. The Prisma Client is rebuilt on every deploy from the schema, so it started expecting columns that two migrations would create. Both sat on disk, never applied in production, and the dashboard broke asking for a column that did not exist. The interesting part is not the error: the project documentation claimed Vercel ran migrate deploy on build, and that had never been configured. A written assumption, never verified, held up by days of deploys that happened not to touch the new columns.
-      </p>
-      <p>
-
-        Seven deploys dead at 45 minutes. With migrate deploy in the build, deploys started dying at the timeout with no error message. Supabase's transaction pooler, which is the right one for serverless runtime, does not support migrate deploy's long DDL transactions, and the command hangs instead of failing. The fix was separating the runtime URL from the CLI URL. The detail that only shows up when it hurts: the same variable has to exist on Vercel and in CI secrets, because CI runs the same build.
-      </p>
-      <p>
-
-        The config that only breaks on the platform's own infrastructure. After that, raising the Server Action body limit started breaking the build with a type error, right after the platform applied its own config modification. The local build did not reproduce it. It took about six hours of bisecting to isolate. The consequence stuck: the limit stays at the 1MB default and no Server Action can take a file, so every upload in the product is a route handler.
-      </p>
-      <p class="doc__caveat">
-
-        What I would do differently: migrate deploy in the pipeline from the first deploy, because applying migrations as a manual step fails silently; and treating the gap between the local build and the platform build as a known fact, running the platform build before merging config changes. The third act's workaround is still debt, not design: the rule holds because someone else's bug was never fixed.
-      </p>
-    </div>
-  </section>
-
+    </article>
+    <nav class="ix-next" aria-label="More projects">
+      <a href="../../en/projetos/fivem-optimizer.html"><img src="../../uploads/work/fivem-optimizer.webp" srcset="../../uploads/work/fivem-optimizer-sm.webp 800w, ../../uploads/work/fivem-optimizer.webp 1266w" sizes="180px" width="1266" height="793" alt="" loading="lazy" decoding="async">
+      <span><small>Next project</small>FiveM Optimizer</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Full size image">
+      <form method="dialog"><button type="submit" aria-label="Close" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
   </main>
-
-  <section class="doc__end shell">
-    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
-    <p class="doc__related">
-
-      Three notes came out of this case: <a href="/en/notas#pooler">the pooler that hangs instead of failing</a>, <a href="/en/notas#server-action">the 1 MB limit that became a rule</a> and <a href="/en/notas#sugerida">why the AI suggests without confirming</a>.
-    </p>
-    <p class="doc__endnote">
-
-      Want to see the rest of the work, or talk about a role?
-    </p>
-    <div class="doc__endcta">
-      <a class="btn btn--solid" href="https://usedidata.com.br" target="_blank" rel="noreferrer">
-        See Didata live
-      </a>
-      <a class="btn btn--ghost" href="/en/#contato">
-        Get in touch
-      </a>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contact</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="Email copied" data-failure="Select the email to copy" aria-label="Copy email address" title="Copy email address"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
     </div>
-    <p class="doc__date">
-
-      Updated 5 August 2026
-    </p>
-  </section>
-
-</div>
-
-<script src="../../assets/main.js" defer></script>
+    <a href="#topo">Top<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../../src/editions/indice/main.js" defer></script>
+<script src="../../assets/editions/inner.js" defer></script>
 </body>
 </html>

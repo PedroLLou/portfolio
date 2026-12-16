@@ -1,438 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Kyber CRM · Case study · Pedro Lourençoni Lima</title>
-<meta name="description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with an MCP server for AI agents and authorization enforced in Postgres." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
-<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-crm" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-crm" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-crm" />
-<link rel="icon" href="../../favicon.svg?v=20260912" type="image/svg+xml" />
-
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/kyber-crm" />
-<meta property="og:title" content="Kyber CRM · Case study · Pedro Lourençoni Lima" />
-<meta property="og:description" content="Kyber Tech's internal system: one Next.js app serving four surfaces over one data model, with an MCP server for AI agents and authorization enforced in Postgres." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-kyber-crm.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Kyber CRM's daily hub, with client data redacted" />
-<meta property="og:locale" content="en_US" />
-<meta property="og:locale:alternate" content="pt_BR" />
-<meta name="twitter:card" content="summary_large_image" />
-
-<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="stylesheet" href="../../assets/fonts.css" />
-<link rel="stylesheet" href="../../assets/styles.css" />
-<link rel="stylesheet" href="../../assets/cinematic.css" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://www.pedrolou.dev/en/projetos/kyber-crm#artigo",
-      "headline": "Kyber CRM, a case study",
-      "description": "Four surfaces over one data model, authorisation enforced in Postgres, and a deliberate decision not to automate the last mile.",
-      "url": "https://www.pedrolou.dev/en/projetos/kyber-crm",
-      "image": "https://www.pedrolou.dev/uploads/og-kyber-crm.jpg",
-      "inLanguage": "en",
-      "datePublished": "2026-08-03",
-      "dateModified": "2026-08-05",
-      "author": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/en#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/en"
-      },
-      "publisher": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/en#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/en"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.pedrolou.dev/en/projetos/kyber-crm"
-      },
-      "isPartOf": {
-        "@id": "https://www.pedrolou.dev/en#site"
-      },
-      "keywords": "CRM, Next.js, TypeScript, Supabase, PostgreSQL, Row Level Security, Model Context Protocol, MCP, sales automation",
-      "about": {
-        "@type": "SoftwareApplication",
-        "name": "Kyber CRM",
-        "applicationCategory": "BusinessApplication"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Portfolio",
-          "item": "https://www.pedrolou.dev/en"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Projects",
-          "item": "https://www.pedrolou.dev/en#projetos"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Kyber CRM"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/assets/casebook.css?v=professional-2" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyber CRM · Pedro Lourençoni Lima</title>
+<meta name="description" content="A single system for Kyber sales, proposals, delivery and support, with MCP access for agents.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/en/projetos/kyber-crm">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/kyber-crm">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/kyber-crm">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/kyber-crm">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kyber CRM · Pedro Lourençoni Lima">
+<meta property="og:description" content="A single system for Kyber sales, proposals, delivery and support, with MCP access for agents.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.pedrolou.dev/en/projetos/kyber-crm">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/kyber-crm.webp">
+<meta property="og:image:alt" content="Kyber CRM pipeline with fictional companies grouped by deal stage.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Kyber CRM","description":"A single system for Kyber sales, proposals, delivery and support, with MCP access for agents.","url":"https://www.pedrolou.dev/en/projetos/kyber-crm","inLanguage":"en","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Full-stack developer","url":"https://www.pedrolou.dev/en","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/kyber-crm.webp","headline":"Kyber CRM","keywords":"Next.js, TypeScript, PostgreSQL, MCP"}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/editions/base.css">
+<link rel="stylesheet" href="../../assets/editions/inner.css">
+<link rel="stylesheet" href="../../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">
-  Skip to content
-</a>
-
-<div class="page page--doc">
-
-  <header class="doc__top shell">
-    <div class="doc__nav">
-      <a class="doc__back" href="/en/#projetos">
-        <span aria-hidden="true">←</span>
-        Portfolio
-      </a>
-      <div class="langswitch" role="group" aria-label="Idioma / Language">
-        <a class="langswitch__btn" href="/projetos/kyber-crm">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/kyber-crm" aria-current="true">EN</a>
-      </div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Skip to content</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../../en/index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Main">
+        <a data-section="projetos" href="../../en/index.html#projetos">Projects</a>
+        <a data-section="experiencia" href="../../en/index.html#experiencia">Experience</a>
+        <a data-section="competencias" href="../../en/index.html#competencias">Skills</a>
+        <a href="../../en/notas/index.html">Notes</a>
+        <a class="idx-language" href="../../projetos/kyber-crm.html" hreflang="pt" lang="pt" aria-label="Português"><span aria-hidden="true">EN</span> PT</a>
+      </nav>
     </div>
-
-  <figure class="case-cover">
-    <img src="../../uploads/kyber-crm.webp"
-         srcset="../../uploads/kyber-crm-640.webp 640w, ../../uploads/kyber-crm-1000.webp 1000w, ../../uploads/kyber-crm.webp 1901w"
-         sizes="(max-width: 70rem) 92vw, 1040px"
-         alt="Central do dia do Kyber CRM: navegação com treze módulos, cinco indicadores no topo, fila de tarefas do dia e o painel de leitura escrita por IA" width="1901" height="790" />
-    <figcaption>
-
-      The daily hub. Client names and figures are deliberately redacted.
-    </figcaption>
-  </figure>
-    <h1 class="doc__title doc__title--kyber">Kyber CRM</h1>
-
-    <p class="doc__lede">Sales, finance and support at Kyber Tech, integrated with AI agents.</p>
-
-    <dl class="doc__meta">
-      <div>
-        <dt>Role</dt>
-        <dd>Sole author, from data model to deploy</dd>
-      </div>
-      <div>
-        <dt>Context</dt>
-        <dd>Kyber Tech</dd>
-      </div>
-      <div>
-        <dt>Status</dt>
-        <dd>In production, daily use</dd>
-      </div>
-      <div>
-        <dt>Access</dt>
-        <dd>Private, internal system</dd>
-      </div>
-    </dl>
   </header>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../../en/projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>All projects</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Sales operations</span><span>Internal system</span><span>2026</span></div>
+        <h1>Kyber CRM</h1>
+        <p>A single system for Kyber sales, proposals, delivery and support, with MCP access for agents.</p>
 
-  <main>
-
-  <!-- ===================== 0 · EM UM MINUTO ===================== -->
-  <section id="resumo" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">0</span>
-      <h2 class="head__title">
-        The case in one minute
-      </h2>
-    </div>
-    <dl class="glance">
-      <div>
-        <dt>Problem</dt>
-        <dd>Sales, proposals, delivery, billing and support scattered across spreadsheets, files and memory, with no single rule for who can see what.</dd>
+      </header>
+      <figure class="ix-figure">
+    <a href="../../uploads/work/kyber-crm.webp" class="ix-zoom" data-enlarge aria-label="Enlarge image. Kyber CRM pipeline with fictional companies grouped by deal stage.">
+      <img src="../../uploads/work/kyber-crm.webp" srcset="../../uploads/work/kyber-crm-sm.webp 800w, ../../uploads/work/kyber-crm.webp 1760w" sizes="(max-width: 920px) 100vw, 76vw" width="1760" height="1100" alt="Kyber CRM pipeline with fictional companies grouped by deal stage." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>The actual pipeline component rendered locally with fictional data and a demo header.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>My contribution</h2>
+          <p>I designed the data model and built the dashboard, automations and MCP server.</p>
+          <h2>Technologies</h2>
+          <p>Next.js, TypeScript, PostgreSQL, MCP</p>
+          <h2>Evidence</h2>
+          <p>The dashboard and agent tools work from the same sales history.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>From first contact to delivery</h2><p>Sales history used to be split across spreadsheets, messages and documents. I built a workflow that connects contacts, proposals and next steps. When a deal closes, the team has the context it needs to deliver.</p></section><section id="engenharia"><h2>A pipeline for decisions</h2><p>Cards change with each stage. A new contact needs context for a first conversation. A pending proposal needs a follow-up date. I collapsed completed stages to leave room for deals that require action.</p></section><section id="estado"><h2>The agent and the dashboard</h2><p>I built an MCP server that exposes system actions to AI assistants. The requesting user’s context travels with each operation, allowing the dashboard and agents to share access rules and the same history.</p></section>
+          <aside class="ix-more"><h2>Engineering notes</h2>
+  <a href="../../en/notas/index.html#rls">One permission across several interfaces<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
       </div>
-      <div>
-        <dt>Solution</dt>
-        <dd>One Next.js application with four surfaces over one data model: a web dashboard, an MCP server for AI agents, token-based public pages and scheduled jobs.</dd>
-      </div>
-      <div>
-        <dt>My contribution</dt>
-        <dd>Sole author, from data model to deploy, including the MCP server and the automations.</dd>
-      </div>
-      <div>
-        <dt>Technical decisions</dt>
-        <dd>Authorisation in Postgres with RLS, not in the app. Per-token identity in the MCP server, propagated through <code>AsyncLocalStorage</code>, so the agent operates under the same rules as the dashboard. AI applied to narrow uses, with a review step that flags claims the system does not support. An e-commerce to ERP integration with a queue, retries and dry-run and draft modes.</dd>
-      </div>
-      <div>
-        <dt>Verifiable results</dt>
-        <dd>In production as Kyber Tech's internal system, behind a login. Static count in the code on 28 September 2026: 99 registered MCP tools, 56 SQL migrations and 30 test files.
-          <small>The count comes from the code, not from an inventory of the live server. The figures further down are from August. Client and financial data are not published.</small></dd>
-      </div>
-    </dl>
-  </section>
-
-  <!-- ===================== I · O PROBLEMA ===================== -->
-  <section id="problema" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">I</span>
-      <h2 class="head__title">
-        The problem
-      </h2>
-    </div>
-    <div class="doc__body">
-      <p>
-
-        A small studio's operation fits in a spreadsheet until it stops fitting. The proposal in one file, the invoice in another, whatever was agreed with each client living in the memory of whoever took the call, and the next step of each deal nowhere at all. The cost does not show up at once: it shows up as a forgotten invoice, a follow-up that never went out, and a client question nobody can answer without digging.
-      </p>
-      <p>
-
-        The goal was not to have a CRM. It was to have one place where sales, delivery, finance and support look at the same data, under the same rules about who can see what, and where the day's work is already assembled before anyone asks what to do next.
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== II · A ARQUITETURA ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">II</span>
-      <h2 class="head__title">
-        Four surfaces, one model
-      </h2>
-      <p class="head__note">
-
-        One Next.js application serves four very different things over the same data model and the same authorization layer.
-      </p>
-    </div>
-
-    <ol class="svc">
-      <li class="svc__row">
-        <span class="svc__num">01</span>
-        <span class="svc__name">Web dashboard</span>
-        <span class="svc__note">Where the operation happens: kanban funnel, daily queue, finance and metrics.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">02</span>
-        <span class="svc__name">MCP server</span>
-        <span class="svc__note">70 tools that let an AI agent run the system by conversation.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">03</span>
-        <span class="svc__name">Token-based public pages</span>
-        <span class="svc__note">Commercial proposal, client portal and project status, opened by link, no login.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">04</span>
-        <span class="svc__name">Scheduled routines</span>
-        <span class="svc__note">Invoicing, revenue snapshots and a daily briefing, on cron.</span>
-      </li>
-    </ol>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-
-        The interesting part is not how many surfaces there are, it is that all four share the same business rules and the same per-user isolation instead of each reimplementing its own version. A rule fixed once holds for the dashboard, the agent, the public page and the cron job at the same time.
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== III · DESTAQUES ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">III</span>
-      <h2 class="head__title">
-        How it was solved
-      </h2>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">
-
-          Per-token identity in the MCP server
-        </h3>
-        <p>
-
-          All 70 tools run under one endpoint, and who is operating is resolved from the request token. Identity is propagated through <code>AsyncLocalStorage</code> so it cannot leak between concurrent requests. Each partner operates only their own data, under the same rules as the dashboard.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          Authorization in the database, not the app
-        </h3>
-        <p>
-
-          133 RLS policies across 29 tables, with <code>SECURITY DEFINER</code> functions for the composite decisions: who can see which lead, who is an admin. The front end is never the security boundary. Even holding the public key, Postgres refuses.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          Prospecting cadence engine
-        </h3>
-        <p>
-
-          A sequence of four touches with distinct angles and growing intervals. Prioritisation uses signals from the lead: public rating, review volume, digital presence and historical niche. There is a daily cap per person and a global opt-out list. A reply from the lead pauses the automation and hands the case back to a human.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          AI applied narrowly, with a brake
-        </h3>
-        <p>
-
-          Four specific uses: draft the opening approach, draft a proposal from the catalogue, write a follow-up by reading the conversation history, and produce the daily read of the numbers. Each with explicit rules against inventing a price, a deadline or a deliverable, plus a review layer that re-reads the generated text and flags claims the system state does not support.
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-
-          Multi-user with revenue split
-        </h3>
-        <p>
-
-          Lead sharing between partners, a percentage per lead and payout calculation, with finance respecting the split. Per-user isolation and revenue split are the same problem seen from two sides.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== IV · A DECISÃO ===================== -->
-  <section class="decision">
-    <div class="shell">
-      <div class="head">
-        <span class="head__folio" aria-hidden="true">IV</span>
-        <h2 class="head__title">
-
-          Automate everything except the last mile
-        </h2>
-      </div>
-
-      <div class="decision__body">
-        <p class="decision__lede">
-
-          The system never sends a message automatically, on any channel, and that is deliberate. It builds the queue, writes the text and records the send, but the send click is always human.
-        </p>
-        <p>
-
-          The reason is operational and legal risk. The official API requires documented consent the base does not have. The unofficial alternatives violate the terms and get the account banned. And the number used for prospecting is the same one that serves the clients who already pay.
-        </p>
-        <p>
-
-          Automating the send would save minutes and put the main channel of the business at risk. The trade does not pay. The system is designed around that choice, not in spite of it.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== V · NÚMEROS ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">V</span>
-      <h2 class="head__title">
-        What exists today
-      </h2>
-    </div>
-
-    <dl class="figures figures--paper">
-      <div class="figure">
-        <dt class="figure__label">Lines of TypeScript</dt>
-        <dd class="figure__value">21.133</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Files</dt>
-        <dd class="figure__value">103</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">MCP tools</dt>
-        <dd class="figure__value">70</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">RLS policies</dt>
-        <dd class="figure__value">133</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Tables</dt>
-        <dd class="figure__value">29</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Migrations</dt>
-        <dd class="figure__value">32</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Routes</dt>
-        <dd class="figure__value">21</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Cron routines</dt>
-        <dd class="figure__value">3</dd>
-      </div>
-    </dl>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-
-        Of the 21 routes, 17 are protected and 4 are public by token. Ten production dependencies in total: no Tailwind and no component library, styling is inline over CSS variables, with a light and a dark theme.
-      </p>
-      <ul class="stack stack--lg">
-        <li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Supabase</li>
-        <li>Postgres RLS</li><li>Realtime</li><li>Storage</li><li>Vercel</li>
-        <li>@vercel/mcp-adapter</li><li>Anthropic SDK</li><li>@dnd-kit</li><li>Zod</li>
-      </ul>
-    </div>
-  </section>
-
+    </article>
+    <nav class="ix-next" aria-label="More projects">
+      <a href="../../en/projetos/premium.html"><img src="../../uploads/work/premium.webp" srcset="../../uploads/work/premium-sm.webp 800w, ../../uploads/work/premium.webp 1760w" sizes="180px" width="1760" height="1100" alt="" loading="lazy" decoding="async">
+      <span><small>Next project</small>Premium Construções</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Full size image">
+      <form method="dialog"><button type="submit" aria-label="Close" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
   </main>
-
-  <!-- ===================== FIM ===================== -->
-  <section class="doc__end shell">
-    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
-    <p class="doc__related">
-
-      One note came out of this case: <a href="/en/notas#rls">RLS in the database or authorisation in the application</a>.
-    </p>
-    <p class="doc__endnote">
-
-      Want to see the rest of the work, or talk about a project?
-    </p>
-    <div class="doc__endcta">
-      <a class="btn btn--solid" href="/en/#projetos">
-        See all projects
-      </a>
-      <a class="btn btn--ghost" href="/en/#contato">
-        Let's talk
-      </a>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contact</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="Email copied" data-failure="Select the email to copy" aria-label="Copy email address" title="Copy email address"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
     </div>
-    <p class="doc__date">
-
-      Updated 5 August 2026
-    </p>
-  </section>
-
-</div>
-
-<script src="../../assets/main.js" defer></script>
+    <a href="#topo">Top<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../../src/editions/indice/main.js" defer></script>
+<script src="../../assets/editions/inner.js" defer></script>
 </body>
 </html>

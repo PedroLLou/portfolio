@@ -1,327 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Pedro Lourençoni Lima · Desenvolvedor Full Stack</title>
-<meta name="description" content="Pedro Lourençoni Lima, desenvolvedor full stack. Produtos web, IA aplicada, agentes via MCP e automação, com estudos de caso, currículo e contato." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#14243a" />
-<link rel="canonical" href="https://www.pedrolou.dev/" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/" />
-<link rel="icon" href="favicon.svg?v=20260912" type="image/svg+xml" />
-
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/" />
-<meta property="og:title" content="Pedro Lourençoni Lima · Desenvolvedor Full Stack" />
-<meta property="og:description" content="Pedro Lourençoni Lima, desenvolvedor full stack. Produtos web, IA aplicada, agentes via MCP e automação, com estudos de caso, currículo e contato." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Pedro Lourençoni Lima, Desenvolvedor Full Stack, SaaS e IA aplicada" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="stylesheet" href="assets/fonts.css" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.pedrolou.dev/#site",
-      "url": "https://www.pedrolou.dev/",
-      "name": "Pedro Lourençoni Lima",
-      "inLanguage": "pt-BR",
-      "publisher": {
-        "@id": "https://www.pedrolou.dev/#pedro"
-      }
-    },
-    {
-      "@type": "ProfilePage",
-      "url": "https://www.pedrolou.dev/",
-      "inLanguage": "pt-BR",
-      "isPartOf": {
-        "@id": "https://www.pedrolou.dev/#site"
-      },
-      "mainEntity": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/",
-        "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
-        "jobTitle": "Desenvolvedor Full Stack",
-        "description": "Desenvolvedor full stack com foco em SaaS, IA aplicada, agentes via MCP e automação, fundador da Kyber Tech.",
-        "email": "mailto:pedroloulima@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Goiânia",
-          "addressRegion": "GO",
-          "addressCountry": "BR"
-        },
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Kyber Tech",
-          "url": "https://somoskyber.com.br"
-        },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Pontifícia Universidade Católica de Goiás"
-        },
-        "knowsLanguage": [
-          "pt-BR",
-          "en",
-          "es"
-        ],
-        "knowsAbout": [
-          "React",
-          "Next.js",
-          "TypeScript",
-          "Node.js",
-          "PostgreSQL",
-          "Supabase",
-          "Prisma",
-          "Model Context Protocol",
-          "RAG",
-          "Row Level Security",
-          "SaaS",
-          "IA aplicada",
-          "Agentes de IA",
-          "Automação de processos"
-        ],
-        "sameAs": [
-          "https://github.com/PedroLLou",
-          "https://www.linkedin.com/in/pedrolourenconilima",
-          "https://somoskyber.com.br"
-        ],
-        "hasOccupation": {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Full Stack",
-          "occupationLocation": {
-            "@type": "City",
-            "name": "Goiânia"
-          },
-          "skills": "React, Next.js, TypeScript, Node.js, PostgreSQL, IA aplicada"
-        },
-        "subjectOf": [
-          {
-            "@id": "https://www.pedrolou.dev/projetos/didata#artigo"
-          },
-          {
-            "@id": "https://www.pedrolou.dev/projetos/fivem-optimizer#artigo"
-          },{
-            "@id": "https://www.pedrolou.dev/projetos/kyber-copilot#artigo"
-          },{
-            "@id": "https://www.pedrolou.dev/projetos/estudio-motion#artigo"
-          },{
-            "@id": "https://www.pedrolou.dev/projetos/kyber-crm#artigo"
-          },
-          {
-            "@id": "https://www.pedrolou.dev/projetos/brava#artigo"
-          }
-        ]
-      }
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="assets/vendor/lenis-1.3.26.css" />
-<link rel="stylesheet" href="assets/professional.css?v=professional-6" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Lourençoni Lima · Desenvolvedor full stack</title>
+<meta name="description" content="Fundei a Kyber Tech e criei o Didata, uma plataforma para professores. Trabalho com TypeScript, React, Node.js e PostgreSQL e estudo Ciência da Computação na PUC Goiás.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pedro Lourençoni Lima · Desenvolvedor full stack">
+<meta property="og:description" content="Fundei a Kyber Tech e criei o Didata, uma plataforma para professores. Trabalho com TypeScript, React, Node.js e PostgreSQL e estudo Ciência da Computação na PUC Goiás.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.pedrolou.dev/">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/portfolio-pt.jpg">
+<meta property="og:image:alt" content="Pedro Lourençoni Lima · Desenvolvedor full stack">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"Pedro Lourençoni Lima","description":"Fundei a Kyber Tech e criei o Didata, uma plataforma para professores. Trabalho com TypeScript, React, Node.js e PostgreSQL e estudo Ciência da Computação na PUC Goiás.","url":"https://www.pedrolou.dev/","inLanguage":"pt-BR","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Desenvolvedor full stack","url":"https://www.pedrolou.dev/","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"mainEntity":{"@id":"https://www.pedrolou.dev/#pedro"}}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/editions/base.css">
+<link rel="stylesheet" href="src/editions/indice/style.css">
 </head>
-<body class="professional-home" id="top">
-<a class="skip-link" href="#sobre">Pular para o conteúdo</a>
-<header class="site-header">
-  <div class="site-wrap nav-inner">
-    <a class="brand" href="#top" aria-label="Pedro Lourençoni Lima"><span class="brand-mark">pl.</span><span>Pedro Lourençoni</span></a>
-    <nav class="site-nav" aria-label="Principal">
-      <a href="#projetos">Projetos</a>
-      <a href="#experiencia">Experiência</a>
-      <a href="#competencias">Competências</a>
-      <a href="#contato">Contato</a>
-    </nav>
-    <div class="nav-actions">
-      <div class="langswitch" role="group" aria-label="Idioma / Language"><a class="langswitch__btn" href="/" aria-current="true">PT</a>
-        <a class="langswitch__btn" href="/en">EN</a></div>
-      <a class="nav-cv" id="cv-link" href="uploads/curriculo-pt.pdf" download>Currículo <span aria-hidden="true">↗</span></a>
+<body id="topo" class="home edition-indice">
+<a href="#conteudo" class="skip-to">Pular para o conteúdo</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <div class="idx-place"><svg class="idx-clock" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path data-hour d="M12 12V8"/><path data-minute d="M12 12V5.8"/></svg>Goiânia, Brasil <time data-clock></time></div>
+      <nav class="idx-nav" aria-label="Principal">
+        <a data-section="projetos" href="#projetos">Projetos</a>
+        <a data-section="experiencia" href="#experiencia">Experiência</a>
+        <a data-section="competencias" href="#competencias">Competências</a>
+        <a href="notas/index.html">Notas</a>
+        <a class="idx-language" href="en/index.html" hreflang="en" lang="en" aria-label="English"><span aria-hidden="true">PT</span> EN</a>
+      </nav>
     </div>
+  </header>
+<main class="idx-wrap idx-grid idx-home" id="conteudo">
+    <section id="sobre" aria-labelledby="idx-name"><div class="idx-person">
+    <div class="idx-identity">
+      <img class="idx-face" width="640" height="636" src="uploads/pedro.webp" alt="">
+      <div>
+        <h1 id="idx-name" aria-label="Pedro Lourençoni Lima">Pedro Lourençoni</h1>
+        <p class="idx-job">Desenvolvedor full stack</p>
+      </div>
+    </div>
+    <p class="idx-bio">Fundei a Kyber Tech. Crio produtos web, ferramentas de IA e aplicativos para Windows.</p>
+    <div class="idx-actions">
+      <a class="idx-resume" id="cv-link" href="uploads/curriculo-pt.pdf" download><svg class="idx-cv" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 14.5V20h16v-5.5"/></svg>Currículo<span class="visually-hidden"> PDF</span></a>
+      <a href="mailto:pedroloulima@gmail.com"><svg class="idx-mail" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Enviar e-mail</a>
+    </div>
+    <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   </div>
-</header>
-<main>
-  <section id="sobre" class="intro">
-    <div class="site-wrap intro-grid">
-      <div class="intro-copy">
-        <h1><span class="given-name">Pedro</span> <span class="family-name">Lourençoni Lima<span class="name-dot">.</span></span></h1>
-        <p class="intro-position">Desenvolvedor full stack.</p>
-        <p class="intro-description">Produtos digitais, IA aplicada e automação.</p>
-        <div class="intro-actions">
-          <a class="button button-primary" href="#projetos">Ver projetos<span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="#contato">Contato</a>
-        </div>
-        <div class="intro-social"><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a><span>Goiânia, Brasil</span></div>
-      </div>
-      <div class="portrait-panel">
-        <img src="uploads/pedro.webp" width="640" height="636" alt="Pedro Lourençoni Lima" fetchpriority="high">
-        <div class="portrait-corner" aria-hidden="true"><span>pl.</span></div>
-      </div>
+  </div></section>
+    <div class="idx-content">
+      <section id="projetos">
+        <h2 class="visually-hidden">Projetos selecionados</h2>
+        <article class="idx-work" aria-labelledby="idx-didata">
+    <h3 id="idx-didata"><a href="projetos/didata.html">Didata<svg class="idx-forward" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+    <div class="idx-image idx-didata"><img src="uploads/work/didata.webp" srcset="uploads/work/didata-sm.webp 800w, uploads/work/didata.webp 1680w" sizes="(max-width: 860px) 90vw, (min-width: 1580px) 860px, 55vw" width="1680" height="1050" alt="Página do Didata com uma sala de aula ilustrada e as opções de criar material ou corrigir provas." loading="eager" decoding="async" fetchpriority="high">
+      <button class="idx-expand" type="button" hidden data-caption="Página pública do Didata, dezembro de 2026." aria-haspopup="dialog" aria-label="Ampliar imagem de Didata"><svg class="idx-enlarge" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
     </div>
-  </section>
-  <section id="projetos" class="site-wrap work-section">
-    <div class="section-heading"><h2>Projetos</h2><a class="section-index" href="/projetos">Todos os projetos <span aria-hidden="true">↗</span></a></div>
-    <article class="project-feature">
-      <a class="project-media media-didata" href="/projetos/didata" aria-label="Didata"><img src="uploads/didata.webp" alt="Página do Didata" width="1080" height="676" loading="lazy"></a>
-      <div class="project-copy">
-        <div class="project-type"><span class="project-category">Produto próprio · EdTech</span><span class="project-state">Em produção</span></div>
-        <h3><a href="/projetos/didata">Didata</a></h3>
-        <p class="project-summary">SaaS para professores: materiais didáticos e transcrição de provas.</p>
-        <div class="project-role"><strong>Minha contribuição</strong><p>Produto e desenvolvimento full stack.</p></div>
-        <div class="project-evidence"><strong>2.837 testes aprovados</strong><small>CI de 28/09/2026</small></div><ul class="tech-list"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>RAG</li></ul>
-        <div class="project-links"><a class="case-link" href="/projetos/didata">Estudo de caso ↗</a><a class="secondary-link" href="https://usedidata.com.br" target="_blank" rel="noreferrer">Acessar produto ↗</a></div>
-      </div>
-    </article>
-    <div class="featured-development" id="em-desenvolvimento">
-      <div class="project-grid">
-        <article class="project-card">
-          <a class="project-media media-fivem" href="/projetos/fivem-optimizer" aria-label="FiveM Optimizer"><img src="uploads/fivem-optimizer.png" width="1750" height="1010" alt="FiveM Optimizer" loading="lazy"></a>
-          <div class="project-copy">
-            <div class="project-type"><span class="project-category">Produto próprio · Desktop</span><span class="private-status">Beta em preparação</span></div>
-            <h3><a href="/projetos/fivem-optimizer">FiveM Optimizer</a></h3>
-            <p class="project-summary">Diagnóstico de desempenho e ajustes reversíveis para FiveM.</p>
-            <div class="project-role"><strong>Minha contribuição</strong><p>Aplicativo nativo, coletor, worker e back-end.</p></div>
-            <ul class="tech-list"><li>C# / WPF</li><li>Rust</li><li>Node.js</li><li>SQLite</li></ul>
-            <a class="case-link" href="/projetos/fivem-optimizer">Estudo de caso ↗</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <a class="project-media media-copilot" href="/projetos/kyber-copilot" aria-label="Kyber Copilot"><img src="uploads/kyber-copilot.png" width="1910" height="1008" alt="Kyber Copilot" loading="lazy"></a>
-          <div class="project-copy">
-            <div class="project-type"><span class="project-category">SaaS</span><span class="private-status">Em desenvolvimento</span></div>
-            <h3><a href="/projetos/kyber-copilot">Kyber Copilot</a></h3>
-            <p class="project-summary">Plataforma de aprendizado e operação comercial de sites com IA.</p>
-            <div class="project-role"><strong>Minha contribuição</strong><p>Produto, arquitetura full stack e integração de IA.</p></div>
-            <div class="project-evidence"><small>Imagem com dados de demonstração</small></div>
-            <ul class="tech-list"><li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li></ul>
-            <a class="case-link" href="/projetos/kyber-copilot">Estudo de caso ↗</a>
-          </div>
-        </article>
-      </div>
-      <article class="project-feature motion-feature">
-        <a class="project-media media-motion" href="/projetos/estudio-motion" aria-label="Estúdio Motion"><img src="uploads/estudio-motion.jpg" width="1920" height="1080" alt="Reel HyperFrames" loading="lazy"></a>
-        <div class="project-copy">
-          <div class="project-type"><span class="project-category">Automação de mídia</span><span class="private-status">Ferramenta interna</span></div>
-          <h3><a href="/projetos/estudio-motion">Estúdio Motion</a></h3>
-          <p class="project-summary">Estúdio para produzir vídeos de motion graphics em código.</p>
-          <div class="project-role"><strong>Minha contribuição</strong><p>CLI, painel desktop, fluxo de revisão e renderização.</p></div>
-          <div class="project-evidence"><strong>15 s · 1080p · 60 fps</strong><small>Reel de exemplo em HyperFrames</small></div>
-          <ul class="tech-list"><li>JavaScript</li><li>C#</li><li>HyperFrames</li><li>FFmpeg</li></ul>
-          <a class="case-link" href="/projetos/estudio-motion">Estudo de caso e vídeo ↗</a>
-        </div>
-      </article>
+    <a class="idx-proof" href="https://usedidata.com.br/">Abrir o Didata<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <p class="idx-summary">Professores preparam aulas, montam provas e revisam respostas a partir de uma foto. Criei o produto, da interface à cobrança, e integrei os modelos de IA.</p>
+    <p class="idx-tools">TypeScript, Next.js, PostgreSQL, Prisma, pgvector</p>
+  </article><article class="idx-work" aria-labelledby="idx-fivem-optimizer">
+    <h3 id="idx-fivem-optimizer"><a href="projetos/fivem-optimizer.html">FiveM Optimizer<svg class="idx-forward" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+    <div class="idx-image idx-fivem-optimizer"><img src="uploads/work/fivem-optimizer.webp" srcset="uploads/work/fivem-optimizer-sm.webp 800w, uploads/work/fivem-optimizer.webp 1266w" sizes="(max-width: 860px) 90vw, (min-width: 1580px) 860px, 55vw" width="1266" height="793" alt="Aplicativo FiveM Optimizer com histórico dos tempos entre quadros e controles de otimização." loading="lazy" decoding="async">
+      <button class="idx-expand" type="button" hidden data-caption="Versão de desenvolvimento de dezembro de 2026. Os números pertencem a uma sessão de teste." aria-haspopup="dialog" aria-label="Ampliar imagem de FiveM Optimizer"><svg class="idx-enlarge" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
     </div>
-    <div class="project-grid">
-      <article class="project-card">
-        <a class="project-media media-kyber" href="/projetos/kyber-crm" aria-label="Kyber CRM"><img src="uploads/kyber-crm.webp" width="1901" height="790" alt="Central do Kyber CRM com informações sensíveis ocultadas" loading="lazy"></a>
-        <div class="project-copy">
-          <div class="project-type"><span class="project-category">Sistema interno · B2B</span><span class="project-state">Em produção</span></div>
-          <h3><a href="/projetos/kyber-crm">Kyber CRM</a></h3>
-          <p class="project-summary">CRM com agentes de IA para vendas, financeiro e suporte.</p>
-          <div class="project-role"><strong>Minha contribuição</strong><p>Arquitetura, full stack e automação.</p></div>
-          <div class="project-evidence"><strong>99 ferramentas MCP</strong><small>Registradas no código em 28/09/2026</small></div><ul class="tech-list"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li><li>MCP</li></ul>
-          <a class="case-link" href="/projetos/kyber-crm">Estudo de caso ↗</a>
-        </div>
-      </article>
-      <article class="project-card">
-        <a class="project-media media-dictation" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer" aria-label="Codex Dictation"><img src="uploads/codex-dictation.png" width="460" height="540" alt="Codex Dictation" loading="lazy"></a>
-        <div class="project-copy">
-          <div class="project-type"><span class="project-category">Código aberto · Desktop</span><span class="project-state">Release v0.3.0</span></div>
-          <h3><a href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">Codex Dictation</a></h3>
-          <p class="project-summary">Ditado por voz para Windows integrado ao Codex e T3 Code.</p>
-          <div class="project-role"><strong>Minha contribuição</strong><p>Aplicativo experimental independente, interface e integração de voz.</p></div>
-          <div class="project-evidence"><strong>Versão portátil Windows</strong><a class="ci-link" href="https://github.com/PedroLLou/codex-dictation/actions/runs/37687353058" target="_blank" rel="noreferrer">CI ↗</a></div>
-          <ul class="tech-list"><li>Python</li><li>Rust</li><li>Windows</li></ul>
-          <div class="project-links"><a class="case-link" href="https://github.com/PedroLLou/codex-dictation" target="_blank" rel="noreferrer">GitHub ↗</a><a class="secondary-link" href="https://github.com/PedroLLou/codex-dictation/releases/tag/v0.3.0" target="_blank" rel="noreferrer">Release ↗</a></div>
-        </div>
-      </article>
+    <a class="idx-proof" href="https://fivem.somoskyber.com.br/">Página da beta<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <p class="idx-summary">Um app para medir travadas no FiveM, testar ajustes no Windows e desfazer as mudanças. Desenvolvi a interface, o coletor de desempenho, a restauração e a API de contas.</p>
+    <p class="idx-tools">C#, WPF, Rust, Node.js, SQLite</p>
+  </article><article class="idx-work" aria-labelledby="idx-memoria">
+    <h3 id="idx-memoria"><a href="projetos/memoria.html">Memória para agentes<svg class="idx-forward" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+    <div class="idx-image idx-memoria"><img src="uploads/work/memoria.webp" srcset="uploads/work/memoria-sm.webp 800w, uploads/work/memoria.webp 1600w" sizes="(max-width: 860px) 90vw, (min-width: 1580px) 860px, 55vw" width="1600" height="1000" alt="Diagrama da ponte entre clientes MCP, o motor ai-memory e a wiki." loading="lazy" decoding="async">
+      <button class="idx-expand" type="button" hidden data-caption="Esquema da integração. A base de conhecimento é privada." aria-haspopup="dialog" aria-label="Ampliar imagem de Memória para agentes"><svg class="idx-enlarge" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
     </div>
-    <article class="academic-project compact-project">
-      <a class="compact-preview" href="/projetos/brava" aria-label="Brava.gg"><img src="uploads/brava-dashboard.webp" width="950" height="488" alt="Dashboard Brava.gg em modo demonstração" loading="lazy"></a>
-      <div><p class="project-category">Projeto em equipe · Games</p><h3>Brava.gg</h3><p>Painel web, API e integração FiveM. Imagem com dados de demonstração.</p><ul class="tech-list"><li>React</li><li>TypeScript</li><li>Lua</li><li>MariaDB</li></ul></div>
-      <a class="case-link" href="/projetos/brava">Estudo de caso ↗</a>
-    </article>
-    <article class="academic-project">
-      <div class="academic-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="8" width="34" height="32" rx="3"/><path d="M7 17h34M16 24l5 5-5 5m10 0h8"/></svg></div>
-      <div><p class="project-category">Projeto acadêmico em equipe</p><h3>Sistema de avaliação de competências</h3><p>TCC: GitHub Flow, revisão de PRs e segurança na API.</p><ul class="tech-list"><li>NestJS</li><li>React</li><li>PostgreSQL</li></ul></div>
-      <a class="case-link" href="/projetos/tcc">Estudo de caso ↗</a>
-    </article>
-    <div class="client-highlight"><div><p class="section-label">Trabalho para empresas</p><h3>Premium Construções</h3><p>Dashboard, bot de WhatsApp e leitura de notas fiscais com IA.</p></div><a class="case-link" href="/projetos#clientes">Ver entregas para empresas ↗</a></div>
-    <section id="codigo-aberto" class="repo-section" aria-labelledby="repo-heading">
-      <div class="section-heading"><h2 id="repo-heading">Código aberto</h2><a class="section-index" href="https://github.com/PedroLLou?tab=repositories" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-      <div class="repo-grid">
-        <article class="repo-card">
-          <div class="repo-top"><span class="repo-kind">Engenharia de agentes</span><a class="repo-arrow" href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer" aria-label="agent-handoff — GitHub">↗</a></div>
-          <h3><a href="https://github.com/PedroLLou/agent-handoff" target="_blank" rel="noreferrer">agent-handoff</a></h3>
-          <p>CLI para transferência de contexto entre agentes, com evidências, validação e controle de validade temporal.</p>
-          <div class="repo-meta"><span>Node.js</span><span>JSON Schema</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/agent-handoff/actions/runs/42252522115" target="_blank" rel="noreferrer">CI ↗</a></div>
+    <a class="idx-proof" href="https://github.com/PedroLLou/agent-handoff">Código relacionado<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <p class="idx-summary">Uma ponte MCP que permite retomar decisões de projeto em diferentes agentes de IA. Construí a integração em Python e um avaliador para comparar a qualidade das buscas.</p>
+    <p class="idx-tools">Python, MCP, JSON, Linux</p>
+  </article><article class="idx-work" aria-labelledby="idx-codex-dictation">
+    <h3 id="idx-codex-dictation"><a href="projetos/codex-dictation.html">Codex Dictation<svg class="idx-forward" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+    <div class="idx-image idx-codex-dictation"><img src="uploads/work/codex-dictation.webp" srcset="uploads/work/codex-dictation-sm.webp 800w, uploads/work/codex-dictation.webp 1600w" sizes="(max-width: 860px) 90vw, (min-width: 1580px) 860px, 55vw" width="1600" height="1000" alt="Modos de janela completa e compacta do Codex Dictation, ao lado do atalho de teclado." loading="lazy" decoding="async">
+      <button class="idx-expand" type="button" hidden data-caption="Duas capturas do aplicativo publicadas no repositório, com ilustração da onda sonora." aria-haspopup="dialog" aria-label="Ampliar imagem de Codex Dictation"><svg class="idx-enlarge" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
+    </div>
+    <a class="idx-proof" href="https://github.com/PedroLLou/codex-dictation">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <p class="idx-summary">Ditado por voz no Windows para escrever no editor ou diretamente no campo em foco. Criei um aplicativo independente com interface bilíngue e integração de voz para o T3 Code.</p>
+    <p class="idx-tools">Python, Rust, Windows</p>
+  </article>
+        <a class="idx-all" href="projetos/index.html">Todos os projetos<svg class="idx-forward" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+      </section>
+      <section class="idx-section" id="codigo-aberto">
+        <h2 id="repo-heading">Código aberto</h2>
+        <article class="idx-post">
+          <h3><a href="https://github.com/NousResearch/hermes-agent/pull/150154">Hermes Agent<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="idx-period">Python</p>
+          <p class="idx-summary">Na PR #150154, propus uma opção para ocultar avisos temporários de recuperação no WhatsApp.</p>
+        </article><article class="idx-post">
+          <h3><a href="https://github.com/PedroLLou/agent-handoff">agent-handoff<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="idx-period">Node.js</p>
+          <p class="idx-summary">CLI que registra a origem de medições, confere o Markdown gerado e avisa quando um dado venceu.</p>
+        </article><article class="idx-post">
+          <h3><a href="https://github.com/PedroLLou/asaas-webhook-kit">asaas-webhook-kit<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="idx-period">Node.js</p>
+          <p class="idx-summary">Recebe eventos de pagamento em SQLite e trata duplicatas, falhas e entregas fora de ordem.</p>
         </article>
-        <article class="repo-card">
-          <div class="repo-top"><span class="repo-kind">Back-end / Pagamentos</span><a class="repo-arrow" href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer" aria-label="asaas-webhook-kit — GitHub">↗</a></div>
-          <h3><a href="https://github.com/PedroLLou/asaas-webhook-kit" target="_blank" rel="noreferrer">asaas-webhook-kit</a></h3>
-          <p>Toolkit de webhooks de pagamento com persistência, idempotência e retentativas.</p>
-          <div class="repo-meta"><span>Node.js</span><span>SQLite</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/asaas-webhook-kit/actions/runs/42252513488" target="_blank" rel="noreferrer">CI ↗</a></div>
-        </article>
-        <article class="repo-card">
-          <div class="repo-top"><span class="repo-kind">Ferramentas / Dados</span><a class="repo-arrow" href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer" aria-label="numeros-ptbr — GitHub">↗</a></div>
-          <h3><a href="https://github.com/PedroLLou/numeros-ptbr" target="_blank" rel="noreferrer">numeros-ptbr</a></h3>
-          <p>Linter de números em português que compara textos, legendas e transcrições com fatos registrados.</p>
-          <div class="repo-meta"><span>Node.js</span><span>CLI</span><span>MIT</span><a class="repo-ci" href="https://github.com/PedroLLou/numeros-ptbr/actions/runs/42256061228" target="_blank" rel="noreferrer">CI ↗</a></div>
-        </article>
+      </section>
+      <section class="idx-section" id="experiencia">
+      <h2>Experiência</h2>
+      <article class="idx-post">
+        <h3><a href="https://somoskyber.com.br/">Kyber Tech<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p class="idx-period">Mar 2026 – atual</p>
+        <p class="idx-role">Fundador e desenvolvedor full stack</p>
+        <p class="idx-summary">Desenvolvo o Didata, o CRM interno e ferramentas que conectam agentes de IA aos sistemas da empresa.</p>
+      </article><article class="idx-post">
+        <h3>Premium Construções</h3>
+        <p class="idx-period">Ago 2025 – jul 2026</p>
+        <p class="idx-role">Desenvolvedor de sistemas internos</p>
+        <p class="idx-summary">Criei um painel e automações para uma equipe de oito pessoas que lidava com cerca de 120 notas fiscais por mês.</p>
+      </article><article class="idx-post">
+        <h3>Freelance</h3>
+        <p class="idx-period">Jun 2023 – jan 2026</p>
+        <p class="idx-role">Desenvolvedor FiveM</p>
+        <p class="idx-summary">Escrevi scripts em Lua e JavaScript e integrei Discord e MySQL para cerca de 15 servidores de roleplay.</p>
+      </article><article class="idx-post">
+        <h3>Sal da Terra</h3>
+        <p class="idx-period">2021 – atual</p>
+        <p class="idx-role">Voluntário de suporte técnico</p>
+        <p class="idx-summary">Apoio as transmissões ao vivo, cuido da rede e ensino novos voluntários a operar os equipamentos.</p>
+      </article>
+    </section>
+    <section class="idx-section" id="competencias">
+      <h2>Competências</h2>
+      <dl class="idx-skills">
+        <div><dt>Front-end</dt><dd>React, Next.js, TypeScript, CSS</dd></div><div><dt>Back-end e dados</dt><dd>Node.js, Fastify, PostgreSQL, Prisma</dd></div><div><dt>IA e automação</dt><dd>Python, MCP, RAG, pgvector</dd></div><div><dt>Desktop e testes</dt><dd>C#, Rust, Playwright, GitHub Actions</dd></div>
+        <div><dt>Idiomas</dt><dd>Português nativo, inglês avançado e espanhol intermediário.</dd></div>
+      </dl>
+      <h2>Formação</h2>
+      <div class="idx-post">
+        <h3>Ciência da Computação</h3>
+        <p class="idx-period">PUC Goiás</p>
+        <p class="idx-summary">Conclusão prevista para junho de 2027</p>
       </div>
     </section>
-  </section>
-  <section class="career-section" id="experiencia">
-    <div class="site-wrap">
-      <div class="section-heading"><h2>Experiência</h2></div>
-      <div class="career-grid">
-        <div class="career-timeline">
-          <article><time>Mar 2026 — atual</time><div><h3>Kyber Tech <a href="https://somoskyber.com.br" target="_blank" rel="noreferrer" aria-label="Kyber Tech">↗</a></h3><p class="career-role">Fundador e desenvolvedor full stack</p><p>Produtos próprios, sites e sistemas para empresas.</p></div></article>
-          <article><time>Ago 2025 — Jul 2026</time><div><h3>Premium Construções</h3><p class="career-role">Desenvolvedor de sistemas internos</p><p>Dashboard, IA para notas fiscais e automação.</p></div></article>
-          <article><time>Jun 2023 — Jan 2026</time><div><h3>Freelance</h3><p class="career-role">Desenvolvimento FiveM e integrações</p><p>Scripts e integrações para comunidades de roleplay.</p></div></article>
-          <article><time>2021 — atual</time><div><h3>Sal da Terra</h3><p class="career-role">Transmissão e suporte técnico · Voluntariado</p><p>Transmissões, redes e treinamento.</p></div></article>
-        </div>
-        <aside class="education-panel">
-          <p class="section-label">Formação acadêmica</p>
-          <h3>Ciência da Computação</h3><p>PUC Goiás<br>2022 — 2027</p>
-          <hr><p class="section-label">Idiomas</p>
-          <dl class="language-list"><div><dt>Português</dt><dd>Nativo</dd></div><div><dt>Inglês</dt><dd>Avançado</dd></div><div><dt>Espanhol</dt><dd>Intermediário</dd></div></dl>
-        </aside>
+    </div>
+    <dialog class="idx-viewer" aria-labelledby="idx-image-title" aria-describedby="idx-caption">
+    <div class="idx-controls">
+      <strong id="idx-image-title"></strong>
+      <button type="button" data-zoom aria-pressed="false">Zoom</button>
+      <button type="button" data-close aria-label="Fechar" autofocus><svg class="idx-close" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <div class="idx-stage" tabindex="0"></div>
+    <p id="idx-caption"></p>
+  </dialog>
+  </main>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contato</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="E-mail copiado" data-failure="Selecione o e-mail para copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
       </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
     </div>
-  </section>
-  <section class="site-wrap skills-section" id="competencias">
-    <div class="section-heading"><h2>Competências</h2></div>
-    <div class="skills-grid">
-      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 12h26m-16 4-4 4 4 4m6-8 4 4-4 4"/></svg></div><h3>Front-end</h3><ul class="tech-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>CSS</li></ul></article>
-      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 6 22 6 22 0V7M5 16c0 6 22 6 22 0"/></svg></div><h3>Back-end e dados</h3><ul class="tech-list"><li>Node.js</li><li>PostgreSQL</li><li>Prisma</li><li>Supabase</li></ul></article>
-      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="5"/><circle cx="5" cy="5" r="3"/><circle cx="27" cy="5" r="3"/><circle cx="5" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><path d="m7 7 5 5m8 8 5 5m0-18-5 5m-8 8-5 5"/></svg></div><h3>IA e automação</h3><ul class="tech-list"><li>OpenAI</li><li>Anthropic</li><li>RAG</li><li>MCP</li></ul></article>
-      <article><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m16 3 11 5v10c0 5-5 9-11 11C10 27 5 23 5 18V8z"/><path d="m11 16 3 3 7-7"/></svg></div><h3>Qualidade e entrega</h3><ul class="tech-list"><li>Git</li><li>Vitest</li><li>Playwright</li><li>CI/CD</li></ul></article>
-    </div>
-    <div class="open-note"><h3>Código e notas</h3><a href="/notas" class="secondary-link">Notas técnicas ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer" class="case-link">GitHub ↗</a></div>
-  </section>
-  <section id="contato" class="contact-section">
-    <div class="site-wrap contact-grid">
-      <div><h2>Vamos conversar?</h2></div>
-      <div class="contact-links"><a class="email-link" href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com <span aria-hidden="true">↗</span></a><div><a href="https://www.linkedin.com/in/pedrolourenconilima" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/PedroLLou" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
-    </div>
-  </section>
-</main>
-<footer class="site-footer"><div class="site-wrap"><span>© 2026 Pedro Lourençoni Lima</span><a href="#top">Voltar ao topo ↑</a></div></footer>
-<script defer src="assets/vendor/lenis-1.3.26.min.js"></script>
-<script defer src="assets/professional-motion.js?v=2"></script>
+    <a href="#topo">Início<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="src/editions/indice/main.js" defer></script>
 </body>
 </html>

@@ -1,541 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Didata · Estudo de caso · Pedro Lourençoni Lima</title>
-<meta name="description" content="SaaS com IA para professores: material ancorado na BNCC, correção de prova por foto com Vision, e a regra de que nenhuma nota é fechada pela máquina." />
-<meta name="author" content="Pedro Lourençoni Lima" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#080808" />
-<link rel="canonical" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/didata" />
-<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/didata" />
-<link rel="icon" href="../favicon.svg?v=20260912" type="image/svg+xml" />
-
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="Pedro Lourençoni Lima" />
-<meta property="og:url" content="https://www.pedrolou.dev/projetos/didata" />
-<meta property="og:title" content="Didata · Estudo de caso · Pedro Lourençoni Lima" />
-<meta property="og:description" content="SaaS com IA para professores: material ancorado na BNCC, correção de prova por foto com Vision, e a regra de que nenhuma nota é fechada pela máquina." />
-<meta property="og:image" content="https://www.pedrolou.dev/uploads/og-card.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Estudo de caso do Didata" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-mono-400-normal-latin.woff2" crossorigin />
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/ibm-plex-sans-400+500-normal-latin.woff2" crossorigin />
-<link rel="stylesheet" href="../assets/fonts.css" />
-<link rel="stylesheet" href="../assets/styles.css" />
-<link rel="stylesheet" href="../assets/cinematic.css" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://www.pedrolou.dev/projetos/didata#artigo",
-      "headline": "Didata, estudo de caso",
-      "description": "SaaS com IA para professores brasileiros: geração ancorada na BNCC, correção de prova por foto e a regra de que nenhuma nota é fechada pela máquina.",
-      "url": "https://www.pedrolou.dev/projetos/didata",
-      "image": "https://www.pedrolou.dev/uploads/og-card.jpg",
-      "inLanguage": "pt-BR",
-      "datePublished": "2026-08-05",
-      "dateModified": "2026-08-05",
-      "author": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/"
-      },
-      "publisher": {
-        "@type": "Person",
-        "@id": "https://www.pedrolou.dev/#pedro",
-        "name": "Pedro Lourençoni Lima",
-        "url": "https://www.pedrolou.dev/"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.pedrolou.dev/projetos/didata"
-      },
-      "isPartOf": {
-        "@id": "https://www.pedrolou.dev/#site"
-      },
-      "keywords": "SaaS educacional, IA aplicada, Next.js, TypeScript, PostgreSQL, Prisma, Vision, correcao automatica de prova, BNCC, RAG",
-      "about": {
-        "@type": "SoftwareApplication",
-        "name": "Didata",
-        "applicationCategory": "EducationalApplication",
-        "url": "https://usedidata.com.br"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Portfólio",
-          "item": "https://www.pedrolou.dev/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Projetos",
-          "item": "https://www.pedrolou.dev/#projetos"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Didata"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/assets/casebook.css?v=professional-2" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Didata · Pedro Lourençoni Lima</title>
+<meta name="description" content="Professores preparam aulas, montam provas e revisam respostas a partir de uma foto.">
+<meta name="author" content="Pedro Lourençoni Lima">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.pedrolou.dev/projetos/didata">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pedrolou.dev/projetos/didata">
+<link rel="alternate" hreflang="en" href="https://www.pedrolou.dev/en/projetos/didata">
+<link rel="alternate" hreflang="x-default" href="https://www.pedrolou.dev/projetos/didata">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Didata · Pedro Lourençoni Lima">
+<meta property="og:description" content="Professores preparam aulas, montam provas e revisam respostas a partir de uma foto.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.pedrolou.dev/projetos/didata">
+<meta property="og:image" content="https://www.pedrolou.dev/uploads/work/didata.webp">
+<meta property="og:image:alt" content="Página do Didata com uma sala de aula ilustrada e as opções de criar material ou corrigir provas.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Didata","description":"Professores preparam aulas, montam provas e revisam respostas a partir de uma foto.","url":"https://www.pedrolou.dev/projetos/didata","inLanguage":"pt-BR","author":{"@type":"Person","@id":"https://www.pedrolou.dev/#pedro","name":"Pedro Lourençoni Lima","jobTitle":"Desenvolvedor full stack","url":"https://www.pedrolou.dev/","image":"https://www.pedrolou.dev/uploads/pedro.webp","sameAs":["https://github.com/PedroLLou","https://www.linkedin.com/in/pedrolourenconilima/"]},"image":"https://www.pedrolou.dev/uploads/work/didata.webp","headline":"Didata","keywords":"TypeScript, Next.js, PostgreSQL, Prisma, pgvector"}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/editions/base.css">
+<link rel="stylesheet" href="../assets/editions/inner.css">
+<link rel="stylesheet" href="../src/editions/indice/style.css">
 </head>
-<body>
-<a class="skip-link" href="#resumo">
-  Pular para o conteúdo
-</a>
-
-<div class="page page--doc">
-
-  <header class="doc__top shell">
-    <div class="doc__nav">
-      <a class="doc__back" href="/#projetos">
-        <span aria-hidden="true">←</span>
-        Portfólio
-      </a>
-      <div class="langswitch" role="group" aria-label="Idioma / Language">
-        <a class="langswitch__btn" href="/projetos/didata" aria-current="true">PT</a>
-        <a class="langswitch__btn" href="/en/projetos/didata">EN</a>
-      </div>
+<body id="topo" class="interior edition-indice">
+<a href="#conteudo" class="skip-to">Pular para o conteúdo</a>
+<header class="idx-header">
+    <div class="idx-wrap idx-grid">
+      <a class="idx-return" href="../index.html"><svg class="idx-back" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Pedro Lourençoni</a>
+      <nav class="idx-nav" aria-label="Principal">
+        <a data-section="projetos" href="../index.html#projetos">Projetos</a>
+        <a data-section="experiencia" href="../index.html#experiencia">Experiência</a>
+        <a data-section="competencias" href="../index.html#competencias">Competências</a>
+        <a href="../notas/index.html">Notas</a>
+        <a class="idx-language" href="../en/projetos/didata.html" hreflang="en" lang="en" aria-label="English"><span aria-hidden="true">PT</span> EN</a>
+      </nav>
     </div>
-
-<figure class="case-cover"><img src="../uploads/didata.webp" alt="Página do Didata" width="1120" height="840" fetchpriority="high"></figure>
-    <h1 class="doc__title doc__title--didata">Didata</h1>
-
-    <p class="doc__lede">SaaS para professores: planejamento, materiais didáticos e transcrição de provas por foto.</p>
-
-    <dl class="doc__meta">
-      <div>
-        <dt>Papel</dt>
-        <dd>Autor único, do produto ao deploy</dd>
-      </div>
-      <div>
-        <dt>Contexto</dt>
-        <dd>Kyber Tech, carro-chefe</dd>
-      </div>
-      <div>
-        <dt>Situação</dt>
-        <dd>Em produção, com plano gratuito e pago</dd>
-      </div>
-      <div>
-        <dt>Acesso</dt>
-        <dd><a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br ↗</a></dd>
-      </div>
-    </dl>
   </header>
-
-  <main>
-
-  <!-- ===================== 0 · EM UM MINUTO ===================== -->
-  <section id="resumo" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">0</span>
-      <h2 class="head__title">
-        O case em um minuto
-      </h2>
-    </div>
-    <dl class="glance">
-      <div>
-        <dt>Problema</dt>
-        <dd>Professores preparam aula, atividade e prova e corrigem provas fora do horário de aula, com pouco tempo e pouca familiaridade técnica.</dd>
+<main id="conteudo" class="inner ix-case">
+    <a class="ix-back" href="../projetos/index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>Todos os projetos</a>
+    <article>
+      <header class="ix-heading" id="resumo">
+        <div class="ix-meta"><span>Educação</span><span>Em produção</span><span>2026</span></div>
+        <h1>Didata</h1>
+        <p>Professores preparam aulas, montam provas e revisam respostas a partir de uma foto.</p>
+        <div class="ix-actions"><a class="ix-link" href="https://usedidata.com.br/">Abrir o Didata<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </header>
+      <figure class="ix-figure">
+    <a href="../uploads/work/didata.webp" class="ix-zoom" data-enlarge aria-label="Ampliar imagem. Página do Didata com uma sala de aula ilustrada e as opções de criar material ou corrigir provas.">
+      <img src="../uploads/work/didata.webp" srcset="../uploads/work/didata-sm.webp 800w, ../uploads/work/didata.webp 1680w" sizes="(max-width: 920px) 100vw, 76vw" width="1680" height="1050" alt="Página do Didata com uma sala de aula ilustrada e as opções de criar material ou corrigir provas." loading="eager" decoding="async" fetchpriority="high"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.75"/><path d="m15.2 15.2 6 6M6.5 10h7M10 6.5v7"/></svg></span>
+    </a>
+    <figcaption>Página pública do Didata, dezembro de 2026.</figcaption>
+  </figure>
+      <div class="ix-spread" id="problema">
+        <aside class="ix-facts">
+          <h2>Minha contribuição</h2>
+          <p>Criei o produto, da interface à cobrança, e integrei os modelos de IA.</p>
+          <h2>Tecnologias</h2>
+          <p>TypeScript, Next.js, PostgreSQL, Prisma, pgvector</p>
+          <h2>Evidência</h2>
+          <p>Em 8 de dezembro de 2026, a integração contínua registrou 5.303 testes aprovados em 607 arquivos.</p>
+        </aside>
+        <div class="ix-copy">
+          <section id="fluxo"><h2>Do tema à prova impressa</h2><p>Um professor escolhe a turma e o assunto. O Didata busca referências do currículo brasileiro com embeddings no PostgreSQL e usa os trechos relevantes para gerar o material. A prova sai com uma folha para o aluno e um gabarito separado.</p></section><section id="engenharia"><h2>Quem decide a nota</h2><p>Separei a leitura da foto da decisão de avaliação. A IA transcreve as respostas abertas e o professor atribui a nota. Nas questões objetivas, a interface destaca leituras incertas para revisão. Sugestões e confirmações ficam em estados distintos.</p></section><section id="estado"><h2>A cobrança também faz parte do produto</h2><p>Integrei o Asaas e tratei a reconciliação de eventos de pagamento. Para as chamadas de IA, a aplicação reserva a cota antes de chamar o modelo. Testes automatizados verificam essa regra nas rotas que geram conteúdo.</p></section>
+          <aside class="ix-more"><h2>Notas técnicas</h2>
+  <a href="../notas/index.html#sugerida">A leitura da IA e a nota do professor<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="../notas/index.html#pooler">O deploy que só terminava por timeout<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="../notas/index.html#server-action">Por que os uploads ganharam uma rota própria<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></aside>
+        </div>
       </div>
-      <div>
-        <dt>Solução</dt>
-        <dd>Um SaaS que gera material ancorado no currículo brasileiro, lê provas por foto e organiza notas por turma, com plano gratuito e pago.</dd>
-      </div>
-      <div>
-        <dt>Minha contribuição</dt>
-        <dd>Autor único: produto, interface, back-end, integrações de IA, cobrança, testes e deploy.</dd>
-      </div>
-      <div>
-        <dt>Decisões técnicas</dt>
-        <dd>A IA sugere e o professor confirma: nenhuma nota é fechada pela máquina. Recuperação com embeddings (RAG) sobre as fontes curriculares. Invariantes de produto viram testes que quebram o CI, como cota reservada em toda rota de IA e neutralização de injeção nos prompts.</dd>
-      </div>
-      <div>
-        <dt>Resultados verificáveis</dt>
-        <dd>Em produção em <a href="https://usedidata.com.br" target="_blank" rel="noreferrer">usedidata.com.br</a>. CI de 28 de setembro de 2026: 2.837 testes aprovados em 281 arquivos, com lint, tipos e build no mesmo fluxo.
-          <small>Sem números de usuários, receita ou acurácia: eles não foram apurados de forma confiável, então não aparecem aqui.</small></dd>
-      </div>
-    </dl>
-  </section>
-
-  <!-- ===================== I · O PROBLEMA ===================== -->
-  <section id="problema" class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">I</span>
-      <h2 class="head__title">
-        O problema
-      </h2>
-    </div>
-    <div class="doc__body">
-      <p>
-        O usuário é professor da Educação Infantil ao Superior, com peso no Fundamental e no Médio, mais professor particular, de cursinho e de idiomas. O contexto de uso é pouca familiaridade técnica e trabalho feito entre uma aula e outra, à noite, no fim de semana. O que ele precisa é transformar um tema em material pronto, corrigir prova e acompanhar a turma.
-
-      </p>
-      <p>
-        Sobre onde exatamente o tempo do professor vai embora, não há pesquisa de campo no repositório. Não existe entrevista, questionário nem nota de conversa com professor real. O que existe é a descrição de usuário do documento de produto, que é posicionamento, não dado coletado. Prefiro escrever isso do que apresentar posicionamento como pesquisa.
-
-      </p>
-      <p>
-        O rastro verificável de contato com usuário é pequeno e está no código. Houve um programa beta, desativado em julho de 2026, e duas decisões carregam a data do feedback nos comentários: prova de várias folhas, com até cinco fotos por aluno numa correção, e o envio de todas as páginas numa chamada só, para montar o gabarito completo.
-
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== II · A DECISÃO ===================== -->
-  <section class="decision">
-    <div class="shell">
-      <div class="head">
-        <span class="head__folio" aria-hidden="true">II</span>
-        <h2 class="head__title">
-          A IA sugere, o professor confirma
-
-        </h2>
-      </div>
-
-      <div class="decision__body">
-        <p class="decision__lede">
-          Nenhuma decisão pedagógica, nota, correção ou feedback é fechada pela máquina. Toda resposta lida pela IA nasce com status sugerida, sem exceção, inclusive as de confiança alta.
-
-        </p>
-        <p>
-          É escolha, não limitação. O modelo devolve uma alternativa por questão e um número de confiança de 0 a 100. Seria trivial gravar a nota direto quando a confiança passasse de um limiar. O sistema não faz isso: sugerida e confirmada são estados distintos no banco, e a nota do boletim oficial só conta célula que o professor confirmou.
-
-        </p>
-        <p>
-          O custo em conveniência é real e foi pago de propósito. Numa prova de 30 alunos por 10 questões são 300 leituras para aceitar. A mitigação não foi afrouxar a regra, foi reduzir o esforço de aceitar: confirmação em lote das de alta confiança, e uma fila que prioriza o que pede atenção. O viés da fila é declarado e pró-cautela, questão sem leitura nenhuma conta como incerta.
-
-          </p>
-        <p>
-          A mesma regra amarra a geração de material. Todo prompt carrega a instrução de revisar e adaptar antes de aplicar em sala.
-
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== III · CURRÍCULO ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">III</span>
-      <h2 class="head__title">
-        Currículo brasileiro, e o limite do que ele garante
-
-      </h2>
-      <p class="head__note">
-        É o ponto onde o case precisa ser honesto, porque o mecanismo é mais modesto do que a promessa deixaria supor.
-
-      </p>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">
-          O contexto da turma resolve a faixa de códigos
-
-        </h3>
-        <p>
-          Série, disciplina e tipo de professor resolvem uma faixa BNCC. Para 9º ano de matemática, devolve EF09MA01 a EF09MA24, com os temas. Essa linha entra no prompt do usuário, nunca no sistema, porque o system é constante e serve ao cache dos providers.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Os casos que quebrariam uma regex ingênua
-
-        </h3>
-        <p>
-          Ensino Superior não recebe código nenhum, porque não segue BNCC. Educação Infantil recebe campos de experiência em vez de habilidades. E 3º ano só é tratado como Médio quando a série ou o tipo de professor dizem Médio, porque 3º ano do Fundamental também existe.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Seis currículos estaduais sobre uma espinha só
-
-        </h3>
-        <p>
-          GO, SP, MG, RJ, RS e BA têm módulo próprio. O desenho parte de um fato jurídico: currículo estadual adota os códigos da BNCC, e o que muda é o eixo de contextualização regional. Então a espinha fica num arquivo só e cada estado contribui o cabeçalho e o eixo, como a Goianidade no documento de Goiás.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          A fonte vai junto, para conferência
-
-        </h3>
-        <p>
-          Cada módulo declara fonte e versão, e o bloco injetado no prompt carrega a linha citável: órgão, documento, ano, e a instrução de citar o código BNCC porque é o mesmo do documento estadual e permite conferência no PDF oficial.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          O que isso não garante
-
-        </h3>
-        <p>
-          Não há validação determinística do código citado contra uma base oficial. Os dois validadores pós-geração checam marcador de gabarito, soma de pontos, contagem de questões e paleta de slides. Nenhum olha código BNCC. Uma validação por lista oficial é trabalho em aberto, e o repositório registra o motivo de não ter sido feito: falta corpus real.
-
-        </p>
-      </article>
-
-      <article class="note">
-        <h3 class="note__title">
-          Então o diferencial real é outro
-
-        </h3>
-        <p>
-          Série, disciplina, faixa de códigos, eixo regional e fonte citável entram no prompt sem o professor digitar nada, em toda geração daquela turma. Contra usar ChatGPT direto, o ganho é esse, e não verificação formal de citação. Vale dizer qual é.
-
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== IV · CORREÇÃO POR FOTO ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">IV</span>
-      <h2 class="head__title">
-        Da foto até a nota
-      </h2>
-    </div>
-
-    <ol class="svc">
-      <li class="svc__row">
-        <span class="svc__num">01</span>
-        <span class="svc__name">Compressão no cliente</span>
-        <span class="svc__note">2048px no maior lado, JPEG 0.82, só acima de 1,5MB e nunca amplia. Câmera de celular gera de 4 a 12MB e o servidor rejeitava com erro genérico.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">02</span>
-        <span class="svc__name">Guardas no servidor</span>
-        <span class="svc__note">Teto de 8MB por foto, até 5 por aluno, MIME restrito e verificação de magic bytes antes de qualquer processamento.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">03</span>
-        <span class="svc__name">Partição por status</span>
-        <span class="svc__note">O que já está sugerido ou confirmado não é tocado. Reenviar foto não apaga trabalho feito, e se tudo já foi processado o Vision nem é chamado.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">04</span>
-        <span class="svc__name">Vision com tool use forçada</span>
-        <span class="svc__note">Claude Haiku 4.5, todas as páginas do aluno numa chamada. A saída sai por schema de ferramenta, não JSON em texto livre, porque prosa em volta derrubava a foto inteira no parse.</span>
-      </li>
-      <li class="svc__row">
-        <span class="svc__num">05</span>
-        <span class="svc__name">Persistência conservadora</span>
-        <span class="svc__note">Uma resposta por questão, com alternativa da IA e confiança. A nota final lê outro campo, o único que o professor escreve.</span>
-      </li>
-    </ol>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-        Quando a leitura falha, três caminhos separados por tipo de falha. Erro passível de nova tentativa cai para GPT-4o com schema idêntico e registra alerta com as tags de primário e fallback; erro 4xx e schema inválido propagam sem tentar. Questão que voltou sem leitura vira status de erro e entra num contador de faltantes. E confiança ausente é tratada como baixa: ausência de sinal conta contra a IA, não a favor.
-
-      </p>
-      <p>
-        O acerto é medido pela discordância do professor, e só sobre respostas que ele confirmou, porque contar o não confirmado como concordância inflaria o resultado a favor da IA. Duas leituras: por questão, o percentual de leituras que o professor mudou, sinalizado acima de 20%; e por faixa de confiança, para responder se a IA erra mais onde disse ter menos confiança. Se a divergência for igual nas duas faixas, o sinal não discrimina e a fila de incertas dá falsa segurança. Isso só aparece a partir de 10 confirmações, para não mostrar percentual sobre amostra pequena.
-
-      </p>
-      <p class="doc__caveat">
-        Números de acurácia não existem. Não há conjunto de teste com fotos rotuladas nem relatório de avaliação. O mock de Vision diz, no próprio cabeçalho, que exercita a máquina em volta da IA e não testa se ela lê manuscrito. A instrumentação de divergência é o que existe no lugar da métrica offline: ela mede em uso, não antes.
-
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== V · ARQUITETURA ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">V</span>
-      <h2 class="head__title">
-        Arquitetura
-      </h2>
-      <p class="head__note">
-        Next.js 16 em rota única na Vercel, sem serviço separado, sem fila e sem worker. O trabalho longo é streaming dentro da request; o periódico são quatro crons.
-
-      </p>
-    </div>
-
-    <div class="notes">
-      <article class="note">
-        <h3 class="note__title">Autorização na aplicação, RLS como profundidade</h3>
-        <p>
-          O oposto do Kyber CRM, e de propósito. O Prisma conecta como role que ignora RLS, então a autorização é do aplicativo. O RLS existe para o caso de alguém falar com o Postgres pelo cliente Supabase, com force e deny all explícito nas tabelas sem policy.
-
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Isolamento por professor e por escola</h3>
-        <p>
-          Toda query de professor filtra pelo dono. Escola é multi-tenant por organização, com contexto resolvido num lugar só e considerando apenas membro aprovado. A invariante que proíbe a superfície de escola de ler conteúdo alheio não publicado é teste, não parágrafo: quebra o CI.
-
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Quatro controles de custo de IA</h3>
-        <p>
-          Reserva de cota em transação serializable, que fecha a corrida entre contar e criar; throttle de rajada; roteamento por complexidade com classificador determinístico, sem chamar IA para decidir; e cache de prompt mais dedupe de fonte por hash. Cada chamada grava o modelo real da resposta, nunca fixo no código.
-
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Exportação que respeita o papel</h3>
-        <p>
-          PDF, DOCX, PPTX e CSV. Equação passa por KaTeX na web e por MathJax mais conversão SVG para PNG no PDF. Texto vindo da IA é limpo antes de imprimir, porque o renderizador não interpreta markdown e comentário HTML vazava para a folha do aluno.
-
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Governança que custa CI</h3>
-        <p>
-          Constituição com invariantes numeradas, ADRs imutáveis e specs com critérios de aceite. As invariantes caras são testes: o CI falha se uma rota nova de IA não reservar cota, ou se um builder de prompt não neutralizar injeção.
-
-        </p>
-      </article>
-      <article class="note">
-        <h3 class="note__title">Um MCP somente leitura para operar</h3>
-        <p>
-          Sete ferramentas de saúde, uso, custo, falhas, correção, negócio e feedback. Local, por stdio, fora do deploy. O cron do resumo semanal reusa as mesmas consultas em vez de ter query própria.
-
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================== VI · NÚMEROS ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">VI</span>
-      <h2 class="head__title">
-        O que existe hoje
-      </h2>
-    </div>
-
-    <dl class="figures figures--paper">
-      <div class="figure">
-        <dt class="figure__label">Testes unitários</dt>
-        <dd class="figure__value">1.595</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Modelos de dados</dt>
-        <dd class="figure__value">34</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Currículos estaduais</dt>
-        <dd class="figure__value">6</dd>
-      </div>
-      <div class="figure">
-        <dt class="figure__label">Migrations</dt>
-        <dd class="figure__value">86</dd>
-      </div>
-    </dl>
-
-    <div class="doc__body doc__body--tight">
-      <p>
-        Contagens de 5 de agosto de 2026; o número de testes do resumo vem do CI de 28 de setembro. Também: 111 páginas, 32 route handlers, 60 arquivos de Server Action, 906 arquivos TypeScript, 33 blocos de teste end to end em 9 specs, 33 dependências de produção e 798 commits desde maio de 2026. Cobertura de testes não existe: nenhum script coleta, então citar percentual seria inventar.
-
-      </p>
-      <p class="doc__caveat">
-        Números de uso não existem, e este case não publica nenhum. Não há contagem de professores ativos, materiais gerados, escolas ou receita. O produto está no ar com plano gratuito e pago, mas não teve lançamento divulgado. O medidor de custo de Vision e a instrumentação de divergência já estão implementados: a escolha é medir em uso, não publicar estimativa. O documento de produto do Didata proíbe prova social fabricada, e a mesma regra vale aqui.
-
-      </p>
-      <ul class="stack stack--lg">
-        <li>Next.js 16</li><li>React</li><li>TypeScript</li><li>Prisma 7</li><li>PostgreSQL</li>
-        <li>Supabase</li><li>pgvector</li><li>Anthropic</li><li>OpenAI</li><li>Vision</li><li>RAG</li><li>Vercel</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===================== VII · O QUE QUEBROU ===================== -->
-  <section class="section shell">
-    <div class="head">
-      <span class="head__folio" aria-hidden="true">VII</span>
-      <h2 class="head__title">
-        O que quebrou, em três atos
-      </h2>
-      <p class="head__note">
-        O melhor caso documentado é de infraestrutura, não de produto, e os três atos são encadeados.
-
-      </p>
-    </div>
-
-    <div class="doc__body">
-      <p>
-        A migration que nunca rodou. O Prisma Client é reconstruído a cada deploy a partir do schema, então passou a esperar colunas que duas migrations criariam. As duas ficaram no disco, nunca aplicadas em produção, e o dashboard quebrou pedindo uma coluna inexistente. A parte que interessa não é o erro: a documentação afirmava que a Vercel rodava migrate deploy no build, e isso nunca tinha sido configurado. Um pressuposto escrito, nunca verificado, sustentado por dias de deploys que por acaso não tocavam nas colunas novas.
-
-      </p>
-      <p>
-        Sete deploys mortos aos 45 minutos. Com o migrate deploy no build, os deploys passaram a morrer no timeout sem mensagem de erro. O pooler de transação do Supabase, que é o correto para runtime serverless, não suporta as transações DDL longas do migrate deploy, e o comando trava em vez de falhar. A correção foi separar a URL de runtime da URL do CLI. O detalhe que só aparece quando dói: a mesma variável precisa existir na Vercel e nos secrets do CI, porque o CI roda o mesmo build.
-
-      </p>
-      <p>
-        A config que quebra só na infra da plataforma. Depois disso, aumentar o limite de corpo das Server Actions passou a quebrar o build com um erro de tipo, logo após a plataforma aplicar a própria modificação de config. O build local não reproduzia. Foram cerca de seis horas de bisect até isolar. A consequência ficou: o limite segue no default de 1MB e nenhuma Server Action pode receber arquivo, então todo upload do produto é route handler.
-
-      </p>
-      <p class="doc__caveat">
-        O que eu faria diferente: migrate deploy no pipeline desde o primeiro deploy, porque aplicar migration como passo manual falha em silêncio; e tratar a diferença entre o build local e o da plataforma como fato conhecido, rodando o build da plataforma antes de mesclar mudanças de configuração. O contorno do terceiro ato continua sendo dívida, não desenho: a regra vale porque um bug de terceiro não foi resolvido.
-
-      </p>
-    </div>
-  </section>
-
+    </article>
+    <nav class="ix-next" aria-label="Mais projetos">
+      <a href="../projetos/fivem-optimizer.html"><img src="../uploads/work/fivem-optimizer.webp" srcset="../uploads/work/fivem-optimizer-sm.webp 800w, ../uploads/work/fivem-optimizer.webp 1266w" sizes="180px" width="1266" height="793" alt="" loading="lazy" decoding="async">
+      <span><small>Próximo projeto</small>FiveM Optimizer</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </nav>
+    <dialog class="ix-dialog" aria-label="Imagem ampliada">
+      <form method="dialog"><button type="submit" aria-label="Fechar" autofocus>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button></form>
+      <div data-full></div>
+    </dialog>
   </main>
-
-  <section class="doc__end shell">
-    <div class="doc__endrule" aria-hidden="true"><span></span><i></i><span></span></div>
-    <p class="doc__related">
-      Três notas saíram deste case: <a href="/notas#pooler">o pooler que trava em vez de falhar</a>, <a href="/notas#server-action">o limite de 1 MB que virou regra</a> e <a href="/notas#sugerida">por que a IA sugere sem confirmar</a>.
-
-    </p>
-    <p class="doc__endnote">
-      Quer ver o resto do trabalho, ou conversar sobre uma vaga?
-
-    </p>
-    <div class="doc__endcta">
-      <a class="btn btn--solid" href="https://usedidata.com.br" target="_blank" rel="noreferrer">
-        Ver o Didata ao vivo
-      </a>
-      <a class="btn btn--ghost" href="/#contato">
-        Falar comigo
-      </a>
+<footer class="idx-wrap idx-end" id="contato">
+    <div>
+      <h2>Contato</h2>
+      <div class="idx-address">
+        <a href="mailto:pedroloulima@gmail.com">pedroloulima@gmail.com</a>
+        <button type="button" hidden data-copy="pedroloulima@gmail.com" data-success="E-mail copiado" data-failure="Selecione o e-mail para copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="idx-copy" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><svg class="idx-done" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 12 6 6L21 5"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="idx-socials">
+    <a href="https://github.com/PedroLLou">GitHub<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://www.linkedin.com/in/pedrolourenconilima/">LinkedIn<svg class="idx-external" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
     </div>
-    <p class="doc__date">
-      Atualizado em 5 de agosto de 2026
-
-    </p>
-  </section>
-
-</div>
-
-<script src="../assets/main.js" defer></script>
+    <a href="#topo">Início<svg class="idx-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+  </footer>
+<script src="../src/editions/indice/main.js" defer></script>
+<script src="../assets/editions/inner.js" defer></script>
 </body>
 </html>
