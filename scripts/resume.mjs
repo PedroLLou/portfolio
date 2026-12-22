@@ -11,7 +11,7 @@ function resume(lang){
   const phone=process.env.CV_PHONE;
   const link=(href,label)=>`<a href="${href}">${label}</a>`;
   const bullets=items=>'<ul>'+items.map(s=>'<li>'+s+'</li>').join('')+'</ul>';
-  const [kyber,psibase,premium,freelance]=['Kyber Tech','PsiBase','Premium Construções','Freelance'].map(name=>experience.find(x=>x.company===name));
+  const [kyber,premium,freelance]=['Kyber Tech','Premium Construções','Freelance'].map(name=>experience.find(x=>x.company===name));
   const job=(x,items)=>`<div class="row"><b>${x.role} · ${x.company}</b><span>${x.period}</span></div>${bullets(items)}`;
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><title>${p.name} · ${p.job}</title>
   <style>
@@ -35,13 +35,13 @@ function resume(lang){
     t('Implementei cobrança com Asaas, reconciliação de webhooks e testes de cotas para as rotas de IA.', 'Implemented Asaas billing, webhook reconciliation and usage quota tests for AI endpoints.'),
     t('Desenvolvi o CRM interno com Next.js e PostgreSQL e um servidor MCP para conectar agentes aos fluxos de vendas, propostas e suporte.', 'Built an internal CRM with Next.js and PostgreSQL and an MCP server connecting agents to sales, proposal and support workflows.')
   ])}
-  ${job(psibase,[psibase.description+' '+t('Desenhei dez protótipos mobile.','Designed ten mobile prototypes.')+' '+link(project('psibase').links[1][1],t('Ver protótipos','View prototypes'))])}
   ${job(premium,[t('Desenvolvi um painel em React e Node.js e um bot de WhatsApp para oito usuários internos. Integrei IA à leitura de cerca de 120 notas fiscais por mês.', 'Developed a React and Node.js dashboard and a WhatsApp bot for eight internal users. Integrated AI to help read around 120 invoices per month.')])}
   ${job(freelance,[freelance.description])}
   <h2>${t('Projetos e contribuições','Projects and contributions')}</h2>
   <p><b>${link(project('fivem-optimizer').links[0][1],'FiveM Optimizer')}</b> · ${t('App em C# e WPF, coletor em Rust e API em Node.js para medir a fluidez de jogos e testar ajustes reversíveis no Windows.', 'A C# and WPF app, Rust collector and Node.js API for measuring game performance and testing reversible Windows settings.')}</p>
   <p><b>${project('memoria').title}</b> · ${t('Criei uma ponte MCP em Python e uma avaliação isolada de recuperação de contexto. Publiquei também a CLI', 'Built a Python MCP bridge and an isolated retrieval evaluation. I also released the CLI')} ${link(p.github+'/agent-handoff','agent-handoff')}.</p>
   <p><b>${t('TCC em equipe','Team capstone')}</b> · ${t('Estruturei o fluxo de colaboração e contribuí com duas correções de autenticação e autorização em NestJS.', 'Set up the collaboration workflow and contributed two authentication and authorization fixes in NestJS.')} ${link(project('tcc').links[1][1],'#123')} · ${link(project('tcc').links[2][1],'#125')}</p>
+  <p><b>${link(project('psibase').links[1][1],'PsiBase')}</b> · ${t('Cofundador em equipe de cinco. Contribuí com dez protótipos mobile, front-end e IA para um sistema de gestão de clínicas.', 'Co-founder in a five-person team. Contributed ten mobile prototypes, front-end development and AI work to a practice management system.')}</p>
   <h2>${t('Competências técnicas','Technical skills')}</h2>
   <p>${skills.flatMap(s=>s.items).join(', ')}.</p>
   <h2>${t('Formação e idiomas','Education and languages')}</h2>

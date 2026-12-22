@@ -66,7 +66,6 @@ export function home(c) {
       <p>${profile.job}. ${profile.intro}</p>
       <div class="actions">
         <a class="button primary" href="${links.cv}" download>${icon('file')}${t('Currículo', 'Résumé')}</a>
-        <a class="button" href="${links.email}">${icon('mail')}${t('Enviar e-mail', 'Send email')}</a>
         <a class="button" href="${links.github}">${icon('github')}GitHub</a>
         <a class="button" href="${links.linkedin}">${icon('linkedin')}LinkedIn</a>
       </div>
@@ -76,7 +75,7 @@ export function home(c) {
         <h2>${t('Projetos', 'Projects')}</h2>
         ${feature(c, 'didata')}
         ${feature(c, 'kyber-crm')}
-        <div class="ix-grid">${['fivem-optimizer', 'tcc', 'memoria', 'codex-dictation'].map(id => card(c, id)).join('')}</div>
+        <div class="ix-grid">${['fivem-optimizer', 'psibase', 'memoria', 'tcc'].map(id => card(c, id)).join('')}</div>
         <a class="button more" href="${links.projects}">${t('Todos os projetos', 'All projects')}${icon('right')}</a>
       </section>
       <section id="sobre" class="about">
@@ -130,6 +129,7 @@ export function footer({t, links, profile}) {
       <span class="visually-hidden" role="status"></span>
     </div>
     <div class="actions">
+      <a class="button" href="${links.email}">${icon('mail')}${t('Enviar e-mail', 'Send email')}</a>
       <a class="button" href="${links.github}">${icon('github')}GitHub</a>
       <a class="button" href="${links.linkedin}">${icon('linkedin')}LinkedIn</a>
       <a class="button" href="${links.cv}" download>${icon('file')}${t('Currículo', 'Résumé')}</a>

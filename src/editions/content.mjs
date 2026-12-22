@@ -24,8 +24,6 @@ export function content(lang) {
   const experience = [
     {company:'Kyber Tech', url:'https://somoskyber.com.br/', period:t('Mar 2026 – atual','Mar 2026 – present'), role:t('Fundador e desenvolvedor full stack','Founder and full-stack developer'),
      description:t('Desenvolvo o Didata, o CRM interno e ferramentas que conectam agentes de IA aos sistemas da empresa.', 'I build Didata, our internal CRM and tools that connect AI agents to company systems.')},
-    {company:'PsiBase',period:t('Ago 2026 – atual','Aug 2026 – present'),role:t('Cofundador e desenvolvedor','Co-founder and developer'),
-     description:t('Trabalho no front-end e na área de IA de um sistema para clínicas de psicologia, em uma equipe de cinco pessoas.', 'I work on the front end and AI features of a system for psychology practices, in a team of five.')},
     {company:'Premium Construções',period:t('Ago 2025 – jul 2026','Aug 2025 – Jul 2026'),role:t('Desenvolvedor full stack, freelancer PJ','Full-stack developer, contractor'),
      description:t('Criei um painel em React e Node.js, um bot de WhatsApp e a leitura de notas fiscais por IA. A equipe de oito pessoas lidava com cerca de 120 notas por mês.', 'I built a React and Node.js dashboard, a WhatsApp bot and AI invoice reading. The team of eight handled around 120 invoices a month.')},
     {company:t('Freelance','Freelance'),period:t('Jun 2023 – jan 2026','Jun 2023 – Jan 2026'),role:t('Desenvolvedor FiveM','FiveM developer'),

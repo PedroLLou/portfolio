@@ -227,6 +227,8 @@ html:has(dialog[open]) { overflow: hidden; }
       url("egeu.webp") right bottom / auto 60% no-repeat;
   }
   .hero { padding-bottom: 34vh; }
+  .hero .actions { width: min-content; margin-inline: auto; display: grid; grid-template-columns: auto auto; }
+  .hero .primary { grid-column: 1 / -1; justify-content: center; }
   .ix-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .feature + .ix-grid { margin-top: 36px; }
   .ix-next img { width: 88px; }

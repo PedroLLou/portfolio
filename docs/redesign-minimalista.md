@@ -42,7 +42,8 @@ O arquivo inclui contribuições de Pedro ao [Hermes Agent](https://github.com/N
 
 ## Alinhamento com GitHub, LinkedIn e currículo (21/12/2026)
 
-- Entraram PsiBase na experiência, formação e cursos, objetivo profissional, Lilessence Móveis, Mirian Paisagismo e a integração Shopify/ERP do CRM.
+- Entraram formação e cursos, objetivo profissional, Lilessence Móveis, Mirian Paisagismo e a integração Shopify/ERP do CRM.
+- PsiBase é apresentado como projeto, não como experiência, por decisão de Pedro em 22/12/2026.
 - Kyber CRM e TCC ganharam espaço na home, como no README do perfil do GitHub.
 - C# e Rust saíram das competências e continuam no estudo do FiveM Optimizer. A base de currículo orienta não os declarar como domínio.
 - Certificados são cursos de conclusão, com data do emissor. Não apresentar como exame profissional.
