@@ -67,6 +67,8 @@ export function home(c) {
       <div class="actions">
         <a class="button primary" href="${links.cv}" download>${icon('file')}${t('Currículo', 'Résumé')}</a>
         <a class="button" href="${links.email}">${icon('mail')}${t('Enviar e-mail', 'Send email')}</a>
+        <a class="button" href="${links.github}">${icon('github')}GitHub</a>
+        <a class="button" href="${links.linkedin}">${icon('linkedin')}LinkedIn</a>
       </div>
     </div></section>
     <div class="veil"><div class="wrap">
