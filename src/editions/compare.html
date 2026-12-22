@@ -33,7 +33,8 @@ body.compact iframe{max-width:390px;border-radius:16px;box-shadow:0 0 0 1px #161
 <header>
   <h1>Portfólio de Pedro</h1>
   <nav aria-label="Versões">
-    <button aria-pressed="true" data-id="indice">Índice</button>
+    <button aria-pressed="true" data-id="egeu">Egeu</button>
+    <button aria-pressed="false" data-id="indice">Índice</button>
     <button aria-pressed="false" data-id="galeria">Galeria</button>
     <button aria-pressed="false" data-id="retrato">Retrato</button>
   </nav>
@@ -42,11 +43,11 @@ body.compact iframe{max-width:390px;border-radius:16px;box-shadow:0 0 0 1px #161
       <button title="Tela inteira" aria-label="Tela inteira" aria-pressed="true" data-size="desktop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg></button>
       <button title="Celular" aria-label="Celular" aria-pressed="false" data-size="mobile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="6" y="1" width="12" height="22" rx="2"/><path d="M10 20h4"/></svg></button>
     </div>
-    <a id="open" href="indice/index.html" target="_blank" rel="noopener" aria-label="Abrir versão em outra aba"><span>Abrir versão</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4 9 15M11 4H4v16h16v-7"/></svg></a>
+    <a id="open" href="egeu/index.html" target="_blank" rel="noopener" aria-label="Abrir versão em outra aba"><span>Abrir versão</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4 9 15M11 4H4v16h16v-7"/></svg></a>
   </div>
 </header>
-<noscript><a href="indice/index.html">Índice</a><a href="galeria/index.html">Galeria</a><a href="retrato/index.html">Retrato</a></noscript>
-<main><iframe src="indice/index.html" title="Portfólio em estilo Índice"></iframe></main>
+<noscript><a href="egeu/index.html">Egeu</a><a href="indice/index.html">Índice</a><a href="galeria/index.html">Galeria</a><a href="retrato/index.html">Retrato</a></noscript>
+<main><iframe src="egeu/index.html" title="Portfólio em estilo Egeu"></iframe></main>
 <script>
 const frame=document.querySelector('iframe');
 const options=[...document.querySelectorAll('[data-id]')];

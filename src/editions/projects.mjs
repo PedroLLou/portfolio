@@ -69,8 +69,8 @@ export function caseStudies(t) {
       year: '2026', status: t('Sistema interno', 'Internal system'),
       summary: t('Vendas, propostas, entregas e suporte da Kyber em um só sistema, com acesso para agentes via MCP.', 'A single system for Kyber sales, proposals, delivery and support, with MCP access for agents.'),
       role: t('Modelei os dados e desenvolvi o painel, as automações e o servidor MCP.', 'I designed the data model and built the dashboard, automations and MCP server.'),
-      proof: t('O painel e as ferramentas dos agentes operam sobre o mesmo histórico comercial.', 'The dashboard and agent tools work from the same sales history.'),
-      stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'MCP'],
+      proof: t('Mais de 90 ferramentas MCP operam sobre o mesmo histórico que o painel (contagem de setembro de 2026).', 'More than 90 MCP tools work from the same history as the dashboard (September 2026 count).'),
+      stack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'MCP'],
       alt: t('Funil do Kyber CRM com empresas fictícias agrupadas por etapa de negociação.', 'Kyber CRM pipeline with fictional companies grouped by deal stage.'),
       caption: t('Componente real do funil renderizado localmente com dados fictícios e cabeçalho de demonstração.', 'The actual pipeline component rendered locally with fictional data and a demo header.'),
       sections: [
@@ -79,7 +79,9 @@ export function caseStudies(t) {
         [t('Um funil que ajuda a decidir', 'A pipeline for decisions'),
          t('O cartão muda de acordo com a etapa. Um contato novo precisa de contexto para a primeira conversa. Uma proposta já enviada precisa de data de retorno. Recolhi as etapas encerradas para dar espaço ao trabalho que ainda exige uma ação.', 'Cards change with each stage. A new contact needs context for a first conversation. A pending proposal needs a follow-up date. I collapsed completed stages to leave room for deals that require action.')],
         [t('O agente e o painel', 'The agent and the dashboard'),
-         t('Implementei um servidor MCP que expõe ações do sistema a assistentes de IA. O contexto de quem faz a solicitação acompanha cada operação. Isso permite reutilizar regras de acesso e consultar o mesmo histórico pela interface ou pelo agente.', 'I built an MCP server that exposes system actions to AI assistants. The requesting user’s context travels with each operation, allowing the dashboard and agents to share access rules and the same history.')]
+         t('Implementei um servidor MCP que expõe ações do sistema a assistentes de IA. O contexto de quem faz a solicitação acompanha cada operação. Isso permite reutilizar regras de acesso e consultar o mesmo histórico pela interface ou pelo agente.', 'I built an MCP server that exposes system actions to AI assistants. The requesting user’s context travels with each operation, allowing the dashboard and agents to share access rules and the same history.')],
+        [t('Loja virtual e ERP na mesma fila', 'Online store and ERP in one queue'),
+         t('Para um cliente da Kyber, integrei a Shopify ao Gestão Click. Os pedidos entram em uma fila, passam por conferência e podem ser reenviados quando uma das pontas falha. Um modo de simulação permite testar o fluxo sem gravar no ERP.', 'For a Kyber client, I connected Shopify to the Gestão Click ERP. Orders enter a queue, go through validation and can be retried when either side fails. A dry-run mode tests the flow without writing to the ERP.')]
       ]
     },
     {
@@ -105,7 +107,7 @@ export function caseStudies(t) {
       summary: t('Um espaço para aprender a vender sites e acompanhar cada negociação até a entrega.', 'A workspace for learning to sell websites and following each deal through delivery.'),
       role: t('Desenhei a jornada, desenvolvi a aplicação e integrei o assistente de IA.', 'I designed the workflow, built the application and integrated the AI assistant.'),
       proof: t('O painel de demonstração permite percorrer tarefas, negociações e propostas.', 'A demo workspace connects tasks, deals and proposals.'),
-      stack: ['React', 'TypeScript', 'Fastify', 'PostgreSQL'],
+      stack: ['React', 'TypeScript', 'Fastify', 'PostgreSQL', 'MCP'],
       alt: t('Tela Hoje do Kyber Copilot com tarefas e negociações de uma conta de demonstração.', 'Kyber Copilot Today view with tasks and deals in a demo account.'),
       caption: t('Ambiente de demonstração com tarefas e valores fictícios.', 'Demo workspace with fictional tasks and figures.'),
       illustrations: {0: ['copilot-map', t('Exploração por região e segmento no ambiente de demonstração.', 'Exploring areas and industries in the demo workspace.')]},
@@ -113,7 +115,7 @@ export function caseStudies(t) {
         [t('Aprender na hora de fazer', 'Learning by doing'),
          t('Uma pessoa que vende o primeiro site precisa entender o que oferecer e como organizar a próxima conversa. Modelei uma jornada em que o conteúdo da trilha acompanha a tarefa comercial, da busca de oportunidades até a proposta.', 'Someone selling a first website needs to know what to offer and how to follow up. I designed a journey that connects each lesson to a sales task, from finding opportunities to preparing a proposal.')],
         [t('O contexto do assistente', 'Context for the assistant'),
-         t('Separei a interface em React da API em Fastify. Defini quais dados de cada etapa chegam ao assistente e como a resposta volta para a tela em que a pessoa está trabalhando.', 'I separated the React interface from the Fastify API. I defined what context each stage gives the assistant and how a response returns to the screen where the user is working.')]
+         t('Separei a interface em React da API em Fastify. Defini quais dados de cada etapa chegam ao assistente e como a resposta volta para a tela em que a pessoa está trabalhando. O login usa Better Auth, e agentes externos se conectam por MCP com autorização OAuth.', 'I separated the React interface from the Fastify API. I defined what context each stage gives the assistant and how a response returns to the screen where the user is working. Sign-in uses Better Auth, and external agents connect through MCP with OAuth authorization.')]
       ]
     },
     {
@@ -175,12 +177,12 @@ export function caseStudies(t) {
       stack: ['NestJS', 'React', 'PostgreSQL', 'GitHub Actions'],
       alt: t('Diagrama das duas contribuições no GitHub, #123 em autenticação e #125 em feedback.', 'Diagram of two GitHub contributions, #123 for authentication and #125 for feedback.'),
       caption: t('Representação das duas correções que entraram no projeto.', 'Illustration of the two fixes merged into the project.'),
-      links: [['GitHub',github+'tcc20261'],['PR #123',github+'tcc20261/pull/123'],['PR #125',github+'tcc20261/pull/125']],
+      links: [['GitHub',github+'tcc20261'],['PR #123',github+'tcc20261/pull/123'],['PR #125',github+'tcc20261/pull/125'],['PR #134',github+'tcc20261/pull/134']],
       sections: [
         [t('Cinco pessoas no mesmo repositório', 'Five people, one repository'),
          t('O grupo desenvolveu uma aplicação em que um líder define critérios e prazos e o RH valida o processo. Estruturei o GitHub Flow, o modelo de pull request e a documentação de contribuição. Meus colegas fizeram a maior parte da API e da interface.', 'Our team built an application where leads define criteria and deadlines and HR approves the process. I set up GitHub Flow, the pull request template and contribution guide. My teammates wrote most of the API and interface.')],
         [t('Duas mudanças no servidor', 'Two server changes'),
-         t('Uma mudança exige a configuração explícita da chave de assinatura na inicialização. A outra verifica se o processo de feedback pertence ao líder que solicitou a exclusão. As revisões e o código estão nas duas pull requests públicas.', 'One change requires the signing key to be explicitly configured at startup. The other verifies that a feedback process belongs to the lead requesting its deletion. Both pull requests include the reviews and code.')]
+         t('Uma mudança exige a configuração explícita da chave de assinatura na inicialização. A outra verifica se o processo de feedback pertence ao líder que solicitou a exclusão. As revisões e o código estão nas duas pull requests públicas. Também propus, na PR #134, que o deploy espere a integração contínua passar antes de migrar o banco.', 'One change requires the signing key to be explicitly configured at startup. The other verifies that a feedback process belongs to the lead requesting its deletion. Both pull requests include the reviews and code. In PR #134, I also proposed making deployment wait for CI to pass before migrating the database.')]
       ]
     },
     {

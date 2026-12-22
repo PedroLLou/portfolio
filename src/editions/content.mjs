@@ -12,7 +12,9 @@ export function content(lang) {
     job: t('Desenvolvedor full stack', 'Full-stack developer'),
     city: t('Goiânia, Brasil', 'Goiânia, Brazil'),
     intro: t('Crio produtos web, ferramentas de IA e aplicativos para Windows.', 'I build web products, AI tools and Windows apps.'),
-    bio: t('Fundei a Kyber Tech e criei o Didata, uma plataforma para professores. Trabalho com TypeScript, React, Node.js e PostgreSQL e estudo Ciência da Computação na PUC Goiás.', 'I founded Kyber Tech and built Didata, a platform for teachers. I work with TypeScript, React, Node.js and PostgreSQL and study Computer Science at PUC Goiás.'),
+    bio: t('Fundei a Kyber Tech e criei o Didata, uma plataforma de IA para professores. Trabalho com TypeScript, React, Node.js e PostgreSQL. Programo com agentes de IA e confiro o resultado com testes e revisão.', 'I founded Kyber Tech and built Didata, an AI platform for teachers. I work with TypeScript, React, Node.js and PostgreSQL. I code with AI agents and check their output through tests and review.'),
+    seeking: t('Vaga júnior em full stack, engenharia de software ou IA aplicada', 'Junior role in full-stack, software engineering or applied AI'),
+    workplace: t('Remoto, ou presencial e híbrido em Goiânia', 'Remote, or on-site and hybrid in Goiânia'),
     email, github, linkedin,
     degree: t('Ciência da Computação', 'Computer Science'),
     school: 'PUC Goiás',
@@ -22,28 +24,39 @@ export function content(lang) {
   const experience = [
     {company:'Kyber Tech', url:'https://somoskyber.com.br/', period:t('Mar 2026 – atual','Mar 2026 – present'), role:t('Fundador e desenvolvedor full stack','Founder and full-stack developer'),
      description:t('Desenvolvo o Didata, o CRM interno e ferramentas que conectam agentes de IA aos sistemas da empresa.', 'I build Didata, our internal CRM and tools that connect AI agents to company systems.')},
-    {company:'Premium Construções',period:t('Ago 2025 – jul 2026','Aug 2025 – Jul 2026'),role:t('Desenvolvedor de sistemas internos','Internal tools developer'),
-     description:t('Criei um painel e automações para uma equipe de oito pessoas que lidava com cerca de 120 notas fiscais por mês.', 'I built a dashboard and automations for eight people handling around 120 invoices a month.')},
+    {company:'PsiBase',period:t('Ago 2026 – atual','Aug 2026 – present'),role:t('Cofundador e desenvolvedor','Co-founder and developer'),
+     description:t('Trabalho no front-end e na área de IA de um sistema para clínicas de psicologia, em uma equipe de cinco pessoas.', 'I work on the front end and AI features of a system for psychology practices, in a team of five.')},
+    {company:'Premium Construções',period:t('Ago 2025 – jul 2026','Aug 2025 – Jul 2026'),role:t('Desenvolvedor full stack, freelancer PJ','Full-stack developer, contractor'),
+     description:t('Criei um painel em React e Node.js, um bot de WhatsApp e a leitura de notas fiscais por IA. A equipe de oito pessoas lidava com cerca de 120 notas por mês.', 'I built a React and Node.js dashboard, a WhatsApp bot and AI invoice reading. The team of eight handled around 120 invoices a month.')},
     {company:t('Freelance','Freelance'),period:t('Jun 2023 – jan 2026','Jun 2023 – Jan 2026'),role:t('Desenvolvedor FiveM','FiveM developer'),
      description:t('Escrevi scripts em Lua e JavaScript e integrei Discord e MySQL para cerca de 15 servidores de roleplay.', 'I wrote Lua and JavaScript scripts and integrated Discord and MySQL for around 15 roleplay servers.')},
-    {company:'Sal da Terra',period:t('2021 – atual','2021 – present'),role:t('Voluntário de suporte técnico','Technical support volunteer'),
-     description:t('Apoio as transmissões ao vivo, cuido da rede e ensino novos voluntários a operar os equipamentos.', 'I support live streams, maintain the network and train volunteers to operate the equipment.')}
+    {company:'Sal da Terra',period:t('2021 – atual','2021 – present'),role:t('Diretor de transmissão e suporte técnico, voluntário','Broadcast and technical support director, volunteer'),
+     description:t('Dirijo as transmissões ao vivo, coordeno três pessoas por culto, treino voluntários e cuido dos computadores e da rede.', 'I direct live streams, coordinate three people per service, train volunteers and look after the computers and network.')}
   ];
   const skills = [
-    {title:'Front-end',items:['React','Next.js','TypeScript','CSS']},
-    {title:t('Back-end e dados','Backend and data'),items:['Node.js','Fastify','PostgreSQL','Prisma']},
-    {title:t('IA e automação','AI and automation'),items:['Python','MCP','RAG','pgvector']},
-    {title:t('Desktop e testes','Desktop and testing'),items:['C#','Rust','Playwright','GitHub Actions']}
+    {title:'Front-end',items:['TypeScript','JavaScript','React','Next.js','Tailwind CSS',t('HTML e CSS','HTML and CSS')]},
+    {title:t('Back-end e dados','Backend and data'),items:['Node.js',t('APIs REST','REST APIs'),'PostgreSQL','Prisma','Supabase','NestJS']},
+    {title:t('IA aplicada','Applied AI'),items:[t('APIs de LLM','LLM APIs'),t('Agentes','Agents'),'MCP','RAG','pgvector','Python']},
+    {title:t('Testes e entrega','Testing and delivery'),items:['Git','GitHub Actions','Vitest','Playwright','Docker','Linux']}
+  ];
+  const education = [
+    {place:profile.school,title:profile.degree,detail:t('Representante de turma desde 2024','Class representative since 2024'),period:t('Jan 2022 – jun 2027 (previsão)','Jan 2022 – Jun 2027 (expected)')}
+  ];
+  // Completion certificates, dated by the issuer. They are courses, not professional exams.
+  const courses = [
+    {place:'Anthropic',title:'Model Context Protocol: Advanced Topics',period:t('Mai 2026','May 2026'),url:'https://verify.skilljar.com/c/5q8m2ffmsvc3'},
+    {place:'Anthropic',title:'Claude Code in Action',period:t('Mai 2026','May 2026'),url:'https://verify.skilljar.com/c/bzjz5pogxoyx'},
+    {place:'Microsoft Learn',title:t('Planejar e preparar-se para desenvolver soluções de IA no Azure','Plan and prepare to develop AI solutions on Azure'),period:t('Mai 2026','May 2026')}
   ];
   const code = [
-    ['Hermes Agent',t('Na PR #150154, propus uma opção para ocultar avisos temporários de recuperação no WhatsApp.', 'In PR #150154, I proposed a setting to hide temporary recovery messages in WhatsApp.'),'Python','https://github.com/NousResearch/hermes-agent/pull/150154'],
     ['agent-handoff',t('CLI que registra a origem de medições, confere o Markdown gerado e avisa quando um dado venceu.', 'CLI that records sources, checks generated Markdown and flags stale measurements.'),'Node.js'],
     ['asaas-webhook-kit',t('Recebe eventos de pagamento em SQLite e trata duplicatas, falhas e entregas fora de ordem.', 'Persists payment events in SQLite and handles retries, duplicates and out-of-order delivery.'),'Node.js'],
+    ['Humanizador',t('Skill para revisar textos em português sem mudar os fatos nem a voz do autor. Versão v1.1.0.', 'Agent skill for editing Portuguese text while keeping the facts and the writer’s voice. Release v1.1.0.'),'Python',github+'/humanizador'],
+    ['Hermes Agent',t('Na PR #150154, propus uma opção para ocultar avisos temporários de recuperação no WhatsApp.', 'In PR #150154, I proposed a setting to hide temporary recovery messages in WhatsApp.'),'Python','https://github.com/NousResearch/hermes-agent/pull/150154'],
     ['numeros-ptbr',t('Compara os números de um texto ou legenda com uma lista de valores de referência.', 'Checks the numbers in a text or subtitle against a set of reference values.'),'JavaScript'],
     ['PersonaFlow',t('Contribuí com a integração de mensagens da Meta para um piloto da Kyber. PR incorporada.', 'Contributed a Meta messaging integration for a Kyber pilot. Merged PR.'),'Meta API','https://github.com/Igorpcferreira/PersonaFlow/pull/1'],
     ['gerador-curriculo',t('Gera versões de um currículo em PDF e DOCX a partir de uma base em Markdown.', 'Generates PDF and DOCX résumés from a Markdown source.'),'Python'],
     ['Pulso',t('Protótipo acadêmico para acompanhar sites e vencimentos pelo celular.', 'Academic mobile prototype for tracking websites and renewal dates.'),'React Native',github+'/pulso'],
-    ['Humanizador',t('Ferramenta para revisar escrita em português preservando fatos e a voz do autor.', 'An editing tool for Portuguese that preserves facts and the writer’s voice.'),'Python',github+'/humanizador'],
     ['Criptolib',t('Biblioteca acadêmica de aritmética modular com verificação independente dos resultados.', 'An academic modular arithmetic library with independent result verification.'),'Python',github+'/criptografia-aplicada-atividade4'],
     ['seja-ambicioso',t('Instruções para agentes planejarem entregas maiores com critérios de validação.', 'Instructions for planning larger agent tasks with explicit verification criteria.'),'Markdown']
   ].map(([title,summary,tech,url])=>({title,summary,tech,url:url || github+'/'+title}));
@@ -52,6 +65,8 @@ export function content(lang) {
     ['infinita','Infinita Saúde','https://www.infinitafisio.com.br/'],
     ['elabela','Ela Bela','https://www.elabelaestetica.com.br/'],
     ['jordanna','Jordanna Santos','https://www.jordannasantostecnica.com.br/'],
+    ['lilessence','Lilessence Móveis','https://lilessencemoveis.com.br/'],
+    ['mirian','Mirian Paisagismo','https://mirianpaisagismo.com.br/'],
     ['encanto','Encanto Gourmet',null]
   ].map(([id,title,url])=>({id,title,url,alt:t('Página inicial de ','Homepage for ')+title}));
   const notes = [
@@ -70,5 +85,5 @@ export function content(lang) {
     ['server-action','didata',t('Por que os uploads ganharam uma rota própria','Why uploads got their own route'),
      t('Ao aumentar o limite de 1 MB das Server Actions, o build remoto falhou na checagem de tipos. Localmente o erro não aparecia. Mudei os uploads para rotas dedicadas e documentei o motivo. Assim, quem revisitar o código pode testar se a restrição ainda existe.', 'Raising the 1 MB Server Actions limit caused a type check failure in the remote build. I could not reproduce it locally. I moved uploads into dedicated routes and documented the reason so a later review can check whether the restriction still applies.')]
   ].map(([id,project,title,body],i)=>({id,project,title,body,date:i<2?'2026-12-15':'2026-08-05'}));
-  return {lang,t,profile,projects:caseStudies(t),experience,skills,code,sites,notes};
+  return {lang,t,profile,projects:caseStudies(t),experience,skills,education,courses,code,sites,notes};
 }

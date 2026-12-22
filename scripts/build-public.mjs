@@ -1,4 +1,4 @@
-import {copyFileSync, existsSync, mkdirSync, readdirSync} from 'node:fs';
+import {copyFileSync, mkdirSync, readdirSync} from 'node:fs';
 import path from 'node:path';
 import {context} from '../src/editions/context.mjs';
 import {generate,selected,styles} from './generate.mjs';
@@ -22,8 +22,7 @@ for(const name of ['favicon.svg','robots.txt','uploads/pedro.webp','uploads/estu
 for(const name of readdirSync('assets/fonts')){
   if(/\.(woff2|txt)$/i.test(name))copy('assets/fonts/'+name);
 }
-for(const name of ['style.css','main.js']){
-  const file='src/editions/'+selected+'/'+name;
-  if(name==='style.css'||existsSync(file))copy(file,'assets/editions/'+selected+'/'+name);
+for(const name of readdirSync('src/editions/'+selected)){
+  if(!name.endsWith('.mjs'))copy('src/editions/'+selected+'/'+name,'assets/editions/'+selected+'/'+name);
 }
 console.log('Public build ready for '+selected+'.');

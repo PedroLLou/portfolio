@@ -78,6 +78,32 @@ async function testEdition(id){
   await nojs.close();
   console.log(id+' OK');
 }
+async function testEgeu(){
+  const p=await browser.newPage({reducedMotion:'reduce',viewport:{width:1440,height:900}});
+  monitor(p);
+  await p.context().grantPermissions(['clipboard-read','clipboard-write']);
+  await p.goto(url('root','pt',''));
+  await p.locator('[data-copy]').click();
+  await p.locator('[data-copied]').waitFor();
+  await p.locator('#menu a[href="#experiencia"]').click();
+  assert(await p.locator('#experiencia h2').evaluate(h=>h.getBoundingClientRect().top>=52&&h.getBoundingClientRect().top<400));
+  await p.locator('.feature').first().click();
+  assert.equal(p.url(),url('root','pt','projetos/didata'));
+  await p.close();
+  // The mobile menu uses the native popover, so it also has to work without JavaScript.
+  for(const javaScriptEnabled of [true,false]){
+    const m=await browser.newPage({javaScriptEnabled,reducedMotion:'reduce',viewport:{width:390,height:844}});
+    monitor(m);
+    await m.goto(url('root','pt',''));
+    assert(await m.locator('#menu').isHidden());
+    await m.locator('[popovertarget]').click();
+    assert(await m.locator('#menu').isVisible());
+    await m.locator('#menu a[href="notas/index.html"]').click();
+    assert.equal(m.url(),url('root','pt','notas'));
+    await m.close();
+  }
+  console.log('egeu interactions OK');
+}
 async function compare(){
   const p=await browser.newPage({viewport:{width:1280,height:900}});
   monitor(p);await p.goto(fileURL('versoes/index.html'));
@@ -112,8 +138,12 @@ async function production(){
   await p.close();
 }
 try {
-  const tasks=[testEdition('root'),...editions.map(testEdition),compare(),production()];
-  const results=await Promise.allSettled(tasks);
+  // Pass part names to run a subset, e.g. "node scripts/test-browser.mjs root interactions".
+  const parts={interactions:testEgeu,compare,production};
+  for(const id of ['root',...editions])parts[id]=()=>testEdition(id);
+  const only=process.argv.slice(2);
+  for(const name of only)assert(parts[name],'unknown part '+name);
+  const results=await Promise.allSettled((only.length?only:Object.keys(parts)).map(name=>parts[name]()));
   for(const r of results)if(r.status==='rejected')failures.add(String(r.reason?.stack||r.reason));
 }finally{await browser.close()}
 console.log('Checked '+tested+' layouts.');

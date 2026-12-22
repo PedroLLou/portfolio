@@ -23,7 +23,7 @@ function noteLinks(c,id){
 export function projectPage(c,p) {
   const {projects,t,links,asset,media}=c;
   const following=projects[(projects.indexOf(p)+1)%projects.length];
-  const sectionIDs=p.id==='tcc'?['sistema','minha-parte']:['fluxo','engenharia','estado'];
+  const sectionIDs=p.id==='tcc'?['sistema','minha-parte']:['fluxo','engenharia','estado','integracao'];
   const section=([heading,body],index)=>{
     const [image,caption]=p.illustrations?.[index] || [];
     const extra=image?figure(c,{...media(image),alt:caption,caption}):'';

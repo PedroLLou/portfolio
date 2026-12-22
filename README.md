@@ -1,8 +1,8 @@
 # pedrolou.dev
 
-## Portfólio bilíngue · 16 de dezembro de 2026
+## Portfólio bilíngue · 21 de dezembro de 2026
 
-**Índice** é o design escolhido para as 28 páginas do portfólio. Abra [a página inicial](index.html) ou [a versão em inglês](en/index.html) diretamente no navegador.
+**Egeu** é o design das 28 páginas do portfólio, baseado no tema Egeu Grafite do T3 Code. Abra [a página inicial](index.html) ou [a versão em inglês](en/index.html) diretamente no navegador.
 
 ### Gerar e verificar
 
@@ -10,10 +10,10 @@
 npm.cmd run build
 ```
 
-O comando gera a Índice na raiz, com links relativos, e em `public/`, com URLs limpas para a Vercel. Valida idiomas, metadados, âncoras, imagens, documentos e links internos. O build usa os módulos nativos do Node.js e os arquivos de mídia já preparados.
+O comando gera a Egeu na raiz, com links relativos, e em `public/`, com URLs limpas para a Vercel. Valida idiomas, metadados, âncoras, imagens, documentos e links internos. O build usa os módulos nativos do Node.js e os arquivos de mídia já preparados.
 
 - `npm.cmd run check` repete a validação da raiz e de `public/`.
-- `npm.cmd run preview:build` atualiza a raiz e gera o comparador local em `versoes/index.html`. As alternativas Galeria e Retrato ficam disponíveis apenas nas prévias.
+- `npm.cmd run preview:build` atualiza a raiz e gera o comparador local em `versoes/index.html`. As versões Índice, Galeria e Retrato ficam disponíveis apenas nas prévias.
 - Após o build, `npm.cmd run test:browser` atualiza as prévias e testa a raiz, as duas línguas, páginas de projeto, vídeo, comparador e o pacote local de publicação. Requer Playwright acessível ao Node e Chromium. A variável opcional `CHROME_PATH` escolhe um Chrome instalado. As capturas ficam em `.experience-build/editions/`.
 
 ### Onde editar
@@ -23,8 +23,8 @@ O comando gera a Índice na raiz, com links relativos, e em `public/`, com URLs 
 | Perfil, carreira, sites, repositórios e notas | `src/editions/content.mjs` |
 | Textos e evidências dos estudos de caso | `src/editions/projects.mjs` |
 | Caminhos, idioma, tamanhos e imagens | `src/editions/context.mjs` |
-| Página inicial, cabeçalho, rodapé e interação | `src/editions/indice/` |
-| Arquivo, notas e estudos | `src/editions/inner.mjs` e `assets/editions/` |
+| Página inicial, cabeçalho, rodapé e interação | `src/editions/egeu/` |
+| Arquivo, notas e estudos | Marcação em `src/editions/inner.mjs`, visual em `src/editions/egeu/style.css` |
 | Prévia local | `src/editions/compare.html` |
 | Metadados, rotas e sitemap | `scripts/generate.mjs` |
 | Currículos e cartões de compartilhamento | `scripts/resume.mjs` e `scripts/social.mjs` |

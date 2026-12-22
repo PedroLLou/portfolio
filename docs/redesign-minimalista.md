@@ -1,12 +1,18 @@
 # Portfólio de Pedro Lourençoni Lima
 
-Pedro escolheu a edição Índice em 16 de dezembro de 2026. As 28 páginas em português e inglês usam esse design, com foco em recrutamento de engenharia.
+Em 21 de dezembro de 2026, Pedro pediu um novo design inspirado no T3 Code dele. A edição Egeu substitui a Índice, escolhida em 16 de dezembro, nas 28 páginas em português e inglês.
+
+## Edição Egeu
+
+- Cores, raios e a gravura de fundo vêm do tema T3 · Egeu Grafite (`egeu-grafite.json` e `.png` nos temas do T3 Code). `src/editions/egeu/egeu.webp` é a conversão da gravura.
+- O T3 Code serve de referência para o design system: cores, superfícies, raios, tipografia e gravura. A estrutura é de portfólio, sem barra lateral, campo de prompt ou conversa. Pedro pediu essa distinção em 21 de dezembro.
+- No celular o menu é um popover nativo, sem depender de JavaScript.
 
 ## Navegação e geração
 
-`npm run build` gera a Índice na raiz e em `public/`. A raiz usa links relativos para abrir os arquivos locais. A pasta pública usa URLs limpas com os caminhos históricos, inclusive em inglês.
+`npm run build` gera a Egeu na raiz e em `public/`. A raiz usa links relativos para abrir os arquivos locais. A pasta pública usa URLs limpas com os caminhos históricos, inclusive em inglês.
 
-`npm run preview:build` gera e valida as três prévias em `versoes/` para consulta local pelo comparador em `versoes/index.html`. Os arquivos antigos em `src/index.html`, `src/projetos/` e `src/notas/` estão fora do fluxo de geração. Todo o conteúdo ativo está em `src/editions/`.
+`npm run preview:build` gera e valida as quatro prévias em `versoes/` para consulta local pelo comparador em `versoes/index.html`. Os arquivos antigos em `src/index.html`, `src/projetos/` e `src/notas/` estão fora do fluxo de geração. Todo o conteúdo ativo está em `src/editions/`.
 
 ## Imagens e fontes de conteúdo
 
@@ -33,3 +39,13 @@ O arquivo inclui contribuições de Pedro ao [Hermes Agent](https://github.com/N
 ## Validação
 
 `npm run check` verifica títulos principais, idiomas, alternância, âncoras, destino do currículo, metadados, dados estruturados e mídia. `npm run test:browser` usa arquivos locais e intercepta as requisições da saída pública em memória. A verificação inclui o comparador, as rotas nos dois idiomas, navegação sem JavaScript, imagens ampliáveis e reprodução do vídeo. A validação local não confirma uma implantação.
+
+## Alinhamento com GitHub, LinkedIn e currículo (21/12/2026)
+
+- Entraram PsiBase na experiência, formação e cursos, objetivo profissional, Lilessence Móveis, Mirian Paisagismo e a integração Shopify/ERP do CRM.
+- Kyber CRM e TCC ganharam espaço na home, como no README do perfil do GitHub.
+- C# e Rust saíram das competências e continuam no estudo do FiveM Optimizer. A base de currículo orienta não os declarar como domínio.
+- Certificados são cursos de conclusão, com data do emissor. Não apresentar como exame profissional.
+- Contagem de ferramentas MCP: 99 registros em 28/09/2026. O site usa "mais de 90" com a data.
+- Capturas de Lilessence, Mirian e da página do FiveM feitas em 21/12/2026, em 1760 x 1100.
+- O LinkedIn ao vivo não foi lido, por falta de sessão. A comparação usou os registros locais.

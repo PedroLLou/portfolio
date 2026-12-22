@@ -4,8 +4,8 @@ import {context, escape, pageFile, pageURL} from '../src/editions/context.mjs';
 import {archive, notesPage, projectPage} from '../src/editions/inner.mjs';
 
 const domain='https://www.pedrolou.dev';
-export const selected='indice';
-export const editions=[selected,'galeria','retrato'];
+export const selected='egeu';
+export const editions=[selected,'indice','galeria','retrato'];
 export const langs=['pt','en'];
 export const routes=['','projetos',...context('pt').projects.map(p=>'projetos/'+p.id),'notas'];
 export const styles=['assets/fonts.css','assets/editions/base.css','assets/editions/inner.css'];
@@ -28,7 +28,8 @@ function metadata(c,p) {
     :profile.bio);
   const url=siteURL(lang,route);
   const author={'@type':'Person','@id':domain+'/#pedro',name:profile.name,jobTitle:profile.job,
-    url:siteURL(lang,''),image:domain+'/uploads/pedro.webp',sameAs:[profile.github,profile.linkedin]};
+    url:siteURL(lang,''),image:domain+'/uploads/pedro.webp',sameAs:[profile.github,profile.linkedin],
+    alumniOf:{'@type':'CollegeOrUniversity',name:profile.school},knowsAbout:c.skills.flatMap(s=>s.items)};
   const schema={'@context':'https://schema.org','@type':p?'Article':route?'CollectionPage':'ProfilePage',
     name:title||profile.name,description,url,inLanguage:loc(lang),author};
   if(p)Object.assign(schema,{image:domain+'/uploads/work/'+p.id+'.webp',headline:title,keywords:p.stack.join(', ')});
@@ -60,7 +61,7 @@ function page(design,id,c) {
   const p=c.projects.find(x=>route==='projetos/'+x.id);
   const render=route==='projetos'?archive:route==='notas'?notesPage:p?projectPage:design.home;
   const dir=(c.preview?'src/editions/':'assets/editions/')+id+'/';
-  const sheets=[...styles.filter(s=>route||!s.includes('inner.css')),dir+'style.css'];
+  const sheets=[...styles.filter(s=>design.standalone?s.includes('base.css'):route||!s.includes('inner.css')),dir+'style.css'];
   const js=[];
   if(existsSync('src/editions/'+id+'/main.js'))js.push(dir+'main.js');
   if(p&&!p.video)js.push('assets/editions/inner.js');
@@ -70,7 +71,7 @@ function page(design,id,c) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${metadata(c,p)}
-<link rel="icon" href="${asset('favicon.svg')}" type="image/svg+xml">
+${design.standalone?'<meta name="theme-color" content="#131416">\n':''}<link rel="icon" href="${asset('favicon.svg')}" type="image/svg+xml">
 ${sheets.map(href=>`<link rel="stylesheet" href="${asset(href)}">`).join('\n')}
 </head>
 <body id="topo" class="${route?'interior':'home'} edition-${id}">
