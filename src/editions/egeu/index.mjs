@@ -23,7 +23,6 @@ export function header({t, links, profile, route}) {
     <a class="name" href="${route ? links.home : '#topo'}">${profile.shortName}</a>
     <nav id="menu" popover aria-label="${t('Principal', 'Main')}">
       <a href="${inProjects ? links.projects : home + '#projetos'}"${inProjects ? ` aria-current="${route === 'projetos' ? 'page' : 'true'}"` : ''}>${t('Projetos', 'Projects')}</a>
-      <a href="${home}#sobre">${t('Sobre', 'About')}</a>
       <a href="${home}#experiencia">${t('Experiência', 'Experience')}</a>
       <a href="${links.notes}"${route === 'notas' ? ' aria-current="page"' : ''}>${t('Notas', 'Notes')}</a>
       <a href="#contato">${t('Contato', 'Contact')}</a>
@@ -61,14 +60,23 @@ function card(c, id) {
 export function home(c) {
   const {t, links, profile, code, experience, skills, education, courses} = c;
   return `<main id="conteudo">
-    <section class="hero" aria-labelledby="name"><div class="wrap">
-      <h1 id="name" aria-label="${profile.name}">${profile.shortName}</h1>
-      <p>${profile.job}. ${profile.intro}</p>
-      <div class="actions">
-        <a class="button primary" href="${links.cv}" download>${icon('file')}${t('Currículo', 'Résumé')}</a>
-        <a class="button" href="${links.github}">${icon('github')}GitHub</a>
-        <a class="button" href="${links.linkedin}">${icon('linkedin')}LinkedIn</a>
+    <section class="hero" id="sobre" aria-labelledby="name"><div class="wrap">
+      <div>
+        <h1 id="name">${profile.shortName}</h1>
+        <p class="job">${profile.job}</p>
+        <p>${profile.bio}</p>
+        <dl>
+          <div><dt>${t('Busco', 'Looking for')}</dt><dd>${profile.seeking}<br>${profile.workplace}</dd></div>
+          <div><dt>${t('Local', 'Location')}</dt><dd>${profile.city}</dd></div>
+          <div><dt>${t('Idiomas', 'Languages')}</dt><dd>${profile.languages}</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="button" href="${links.cv}" download>${icon('file')}${t('Currículo', 'Résumé')}</a>
+          <a class="button" href="${links.github}">${icon('github')}GitHub</a>
+          <a class="button" href="${links.linkedin}">${icon('linkedin')}LinkedIn</a>
+        </div>
       </div>
+      <img src="${profile.photo}" width="640" height="636" alt="${profile.name}" fetchpriority="high">
     </div></section>
     <div class="veil"><div class="wrap">
       <section id="projetos">
@@ -77,18 +85,6 @@ export function home(c) {
         ${feature(c, 'kyber-crm')}
         <div class="ix-grid">${['fivem-optimizer', 'psibase', 'memoria', 'tcc'].map(id => card(c, id)).join('')}</div>
         <a class="button more" href="${links.projects}">${t('Todos os projetos', 'All projects')}${icon('right')}</a>
-      </section>
-      <section id="sobre" class="about">
-        <img src="${profile.photo}" width="640" height="636" alt="${profile.name}" loading="lazy">
-        <div>
-          <h2>${t('Sobre', 'About')}</h2>
-          <p>${profile.bio}</p>
-          <dl>
-            <div><dt>${t('Busco', 'Looking for')}</dt><dd>${profile.seeking}<br>${profile.workplace}</dd></div>
-            <div><dt>${t('Local', 'Location')}</dt><dd>${profile.city}</dd></div>
-            <div><dt>${t('Idiomas', 'Languages')}</dt><dd>${profile.languages}</dd></div>
-          </dl>
-        </div>
       </section>
       <section id="experiencia">
         <h2>${t('Experiência', 'Experience')}</h2>
